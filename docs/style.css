@@ -72,3 +72,7 @@ details.about[open] summary { margin-bottom: .3em; }
 }
 /* the Hebrew title first, then the English, as in the Taḥkemoni reader */
 .title-he { font-family: "Noto Serif Hebrew", serif; font-size: 1.7rem; font-weight: 600; text-align: right; margin: .3em 0 0; line-height: 1.3; }
+
+/* home page: the contents list is styled by the shared os.css (.os-toc) */
+header.home { max-width: 760px; }
+.caution { font-size: .92rem; color: var(--muted); margin: 0 0 18px; }
