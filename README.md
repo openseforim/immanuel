@@ -12,7 +12,7 @@ Immanuel ben Solomon of Rome (about 1261 to about 1335) wrote 28 *maḥberot* in
 |---|---|
 | 1 (the poet's ruin, the Prince, Time, his books, his wife) | Draft, 13-Nov-2026. 1,212 lines. Allusions not verified. 9 uncertain renderings. |
 | 2 (Tamar and Beriah) | Pilot, 13-Nov-2026. 350 lines. Allusions not verified. 8 uncertain renderings. |
-| 3–20 | Machine translation, 05-Dec-2026: Gemini 4 Argon (Google, via OpenRouter), close and literal, one English line per Hebrew line; uncertain renderings marked ⚠ with notes. Bible references compared automatically with the verse (`data/refcheck/`); not yet reviewed line by line. |
+| 3–21 | Machine translation, 05-Dec-2026: Gemini 4 Argon (Google, via OpenRouter), close and literal, one English line per Hebrew line; uncertain renderings marked ⚠ with notes. Bible references compared automatically with the verse (`data/refcheck/`); not yet reviewed line by line. |
 | 21–28 | Not started (the run was paused; the pieces will be run later) |
 
 ## Sources

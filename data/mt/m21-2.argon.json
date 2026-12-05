@@ -1,0 +1,149 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 45.7,
+ "cost": 0.078188,
+ "usage": {
+  "prompt_tokens": 4162,
+  "completion_tokens": 3077,
+  "total_tokens": 7239,
+  "cost": 0.078188,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.078188,
+   "upstream_inference_prompt_cost": 0.016648,
+   "upstream_inference_completions_cost": 0.06154
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  100,
+  104
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 100,
+   "kind": "prose",
+   "en": [
+    "And the Prince rejoiced over all the good [Exod 18:9]",
+    "that he saw in the pleasant poem,",
+    "and he called its name Hephzibah [Isa 62:4]; ⚠1",
+    "and he said: Were I to sleep now, I would be at rest [Job 3:13],",
+    "for the lines have fallen for me in pleasant places [Ps 16:6],",
+    "and this was my portion from all my labor [Eccl 2:10]. ⚠2",
+    "And he swore in his faithfulness [Ps 89:50]",
+    "that he would not exchange it or substitute it [Lev 27:10]",
+    "for all his treasure house [2 Kings 20:13]."
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "prose",
+   "en": [
+    "And it came to pass after this that the Prince said to me: I have seen you all your days making ready your strings [Ps 21:13],",
+    "and lamenting over every prince and ruler who parts from this world,",
+    "and comforting every languishing and mourning heart;",
+    "and with your poems, which are engraved upon the heart of Time,",
+    "and with the rafters of your cypress-like rhetoric [Song 1:17], ⚠3",
+    "you glorify the living and the dead,",
+    "and he whom you do not glorify in your poems is not glorified,",
+    "and you cut off from him offspring and posterity, and name and remnant [Isa 14:22];",
+    "for I know that he whom you bless is blessed, and he whom you curse is cursed [Num 22:6].",
+    "And the discerning of the age have cast their burden upon you [Ps 55:23],",
+    "and they say that you will comfort them from their sorrow [Gen 5:29],",
+    "and they take hold of your skirt [Zech 8:23] for you to speak to their heart.",
+    "And when their dead pass away from this world,",
+    "they pursue your utterance like a whirlwind,",
+    "to be a help to them in their distress,",
+    "and to set a crown upon the head of their dead.",
+    "And behold, when the cloud comes,",
+    "and you pass away from this world and are pierced through [Ps 73:21],",
+    "and you dwell in the covert of the Most High and abide in the shadow of the Almighty [Ps 91:1],",
+    "who is the poet and the rhetorician that will run with outstretched neck [Job 15:26] and make himself ready,",
+    "and who will understand how to recount your excellence and the thunder of your mighty deeds [Job 26:14]?",
+    "How greatly will Time sin, a great and grievous sin,",
+    "if at your death it does not make the vision of poems widespread [1 Sam 3:1],",
+    "and if one runner does not run to meet another runner [Jer 51:31],",
+    "and if every tongue is not sharpened [Exod 11:7]",
+    "to tell of you tremendous things,",
+    "just as you have wrought wondrous things over the nobles of the peoples [Ps 47:10]!"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "prose",
+   "en": [
+    "And now I will give you counsel, and may God be with you [Exod 18:19]:",
+    "you already know, as I do, that the people of your nation",
+    "are naked of poems and rhetoric,",
+    "and while you are yet alive, they wall up the breaches [Ezek 22:30] with your poems and your rhetoric;",
+    "and when they call you on high [Hos 11:7], they will know that they are naked [Gen 3:7] of poems,",
+    "and then they will sew fig leaves together and make themselves loincloths [Gen 3:7].",
+    "And now, while you are yet alive,",
+    "send a proclamation throughout all the camp [Exod 36:6] of your poems and your rhetoric,",
+    "and let them be gathered to you united as one man [Judg 20:11],",
+    "and choose from the pearls of the utterances,",
+    "and establish your excellence and your honor in a book;",
+    "and let the work of your hands lament over you, and the work of our hands lament for him! ⚠4"
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "prose",
+   "en": [
+    "And the words of the Prince were pleasing in my eyes,",
+    "and I arose lightly, swiftly, and girded up my loins [1 Kings 18:46],",
+    "and I stirred up my thoughts",
+    "at the pace of the work that was before me [Gen 33:14],",
+    "and I composed forceful laments,",
+    "gathered from the pearls of utterances,",
+    "which speak of me and concerning me honorable virtues,",
+    "ten times [Dan 1:20] more than what is in me;",
+    "for such is the way of the poets among all the faiths,",
+    "to exaggerate in praise and in blame;",
+    "and therefore the sage, into whose heart God put wisdom [Exod 36:2], said:",
+    "The best of poetry is its falsehood.",
+    "And I made them in the manner as though a kinsman of mine, or a man who is my fellow [Zech 13:7],",
+    "were speaking them over me by way of exaggeration after my death."
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "prose",
+   "en": [
+    "And these are the words of the lament",
+    "which my hand has established:"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "חפצי בה",
+   "note": "Literally, 'My delight is in her'."
+  },
+  "2": {
+   "he": "וזה היה חלקי מכל עמלי",
+   "note": "Alluding to the epitaph composed for the Prince in the preceding poem."
+  },
+  "3": {
+   "he": "וברהיטי מליצותיך ברותים",
+   "note": "Or 'and with the flow of your choice rhetoric'."
+  },
+  "4": {
+   "he": "ומעשה ידיך קוננה עליך ומעשה ידינו קוננהו",
+   "note": "A pun on Ps 90:17, 'and establish (כוננה) the work of our hands upon us; yea, the work of our hands, establish it (כוננהו)', replacing כ with ק to mean 'lament'."
+  }
+ }
+}

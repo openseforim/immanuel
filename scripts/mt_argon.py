@@ -73,11 +73,11 @@ Rules:
   "saying" (a short set saying or inscription).
 {titles}
 Return ONLY a JSON object:
-{{{title_key}"blocks": [{{"b": 12, "kind": "prose", "lines": [{{"id": "12.1", "en": "English of 12.1"}},
-   {{"id": "12.2", "en": "English of 12.2"}}, ...]}}, ...],
+{{{title_key}"blocks": [{{"b": 12, "kind": "prose", "en": ["12.1 English of 12.1", "12.2 English of 12.2", ...]}}, ...],
  "notes": [{{"n": 1, "he": "the Hebrew words", "note": "the note"}}, ...]}}
-Give every line id of the input exactly once, in the order of the input, each with its English. "notes" is an
-empty list when there is no ⚠.
+Begin every English line with the id of its Hebrew line and one space, as in the input ("12.1 ..."). Give every
+line id of the input exactly once, in the order of the input. "notes" is an empty list when there is no ⚠.
+Compact JSON: no line breaks and no indentation.
 
 The Hebrew text:
 {text}"""
@@ -321,10 +321,9 @@ def schema(first):
     """Strict JSON schema of an answer (OpenRouter structured output). The first piece also gives the titles."""
     def obj(props):
         return {"type": "object", "properties": props, "required": list(props), "additionalProperties": False}
-    line = obj({"id": {"type": "string"}, "en": {"type": "string"}})
     props = {"blocks": {"type": "array", "items": obj({"b": {"type": "integer"},
                                                          "kind": {"type": "string", "enum": list(KINDS)},
-                                                         "lines": {"type": "array", "items": line}})},
+                                                         "en": {"type": "array", "items": {"type": "string"}}})},
              "notes": {"type": "array", "items": obj({"n": {"type": "integer"}, "he": {"type": "string"},
                                                        "note": {"type": "string"}})}}
     if first:
@@ -340,9 +339,15 @@ def from_ids(n, k, d):
     want = [f"{i + 1}.{j + 1}" for i in idx for j in range(len(he["blocks"][i]))]
     got, kind = [], {}
     for b in d.get("blocks", []):
-        for ln in (b.get("lines") or []) if isinstance(b, dict) else []:
-            got.append((str(ln.get("id", "")).strip(), ln.get("en")))
-            kind.setdefault(got[-1][0].split(".")[0], b.get("kind"))
+        if not isinstance(b, dict):
+            continue
+        pairs = [(str(ln.get("id", "")).strip(), ln.get("en")) for ln in b.get("lines") or []]   # pilot form (m21)
+        for x in b.get("en") or []:                   # compact form: "12.3 English"; no id -> "" -> rejected
+            m = re.match(r"\s*(\d+\.\d+)[\s|:]*(.*)", x, re.S) if isinstance(x, str) else None
+            pairs.append((m.group(1), m.group(2)) if m else ("", x))
+        for i, e in pairs:
+            got.append((i, e))
+            kind.setdefault(i.split(".")[0], b.get("kind"))
     ids, bad = [g[0] for g in got], []
     if ids != want:
         seen = set(ids)
@@ -370,7 +375,7 @@ def accept(n, k, raw):
     d = parse(raw)
     if not d:
         return None, ["no JSON"]
-    if any(isinstance(b, dict) and "lines" in b for b in d["blocks"]):
+    if isinstance(d.get("notes"), list) or any(isinstance(b, dict) and "lines" in b for b in d["blocks"]):
         ans, bad = from_ids(n, k, d)
         if bad:
             return None, bad
@@ -495,6 +500,7 @@ def call_piece(n, k, key, out):
                                        "cost": cost, "usage": u, "finish_reason": finish,
                                        "block_range": [idx[0] + 1, idx[-1] + 1], **ans},
                                       ensure_ascii=False, indent=1), encoding="utf-8")
+            (MT / f"{name(n, k)}.raw.txt").write_text(raw, encoding="utf-8")     # as sent, for cost analysis
             print(f"{name(n, k)}: ok, {len(ans['blocks'])} blocks, {len(ans.get('notes', {}))} notes, "
                   f"{time.time() - t:.0f} s, ${cost:.3f}", flush=True)
             return

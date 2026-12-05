@@ -10,3 +10,4 @@ data/refcheck/suggest-*.tsv
 HANDOFF-*.md
 logs/
 REVIEW-PLAN-*.md
+data/mt/*.raw.txt

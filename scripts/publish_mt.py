@@ -27,7 +27,7 @@ for n in nums:
     t = json.loads((M.MT / f"m{n:02d}.titles.json").read_text(encoding="utf-8"))
     title = f"The {M.ORD[n]} Maḥberet"
     sub = (t.get("title_en") or "").split(":", 1)[1].strip() if ":" in (t.get("title_en") or "") else ""
-    sub = sub or t.get("short_en") or ""
+    sub = (sub or t.get("short_en") or "").strip().strip("[]").rstrip(".")     # no brackets, no full stop
     subprocess.run([sys.executable, str(ROOT / "scripts" / "check_refs.py"), str(n)], check=True)
     r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build_page.py"), str(n), title, sub],
                        capture_output=True, text=True, encoding="utf-8")

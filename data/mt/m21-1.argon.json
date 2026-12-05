@@ -1,0 +1,946 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 173.3,
+ "cost": 0.332232,
+ "usage": {
+  "prompt_tokens": 11738,
+  "completion_tokens": 14264,
+  "total_tokens": 26002,
+  "cost": 0.332232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.332232,
+   "upstream_inference_prompt_cost": 0.046952,
+   "upstream_inference_completions_cost": 0.28528
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  1,
+  99
+ ],
+ "title_en": "The Twenty-First Maḥberet: [Epitaphs and Laments for Himself, for the Prince, and for His Son Moses]",
+ "short_en": "Immanuel and the Prince visit royal tombs and recite epitaphs for themselves.",
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said Immanuel the author: I was with the fortunate Prince for days, months, and years,",
+    "nurtured in the bosom of friendship,",
+    "and in the courts of his house we were full of sap and green [Ps 92:14–15].",
+    "At times we would speak words of love,",
+    "and at times with pleasant songs and sweet figures of speech,",
+    "and at times we would rise and go about the city, in the streets and in the squares [Song 3:2],",
+    "and at times we would visit the palaces of the former kings,",
+    "new as well as old [Song 7:14]."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And it came to pass one day that we entered the great sanctuary of the Christians,",
+    "and around the sanctuary were the graves of the mighty kings,",
+    "and the prefects and the nobles [Neh 4:8].",
+    "Written upon each one of them were clear figures of speech and sweet laments,",
+    "hewn from the rock of the intellect [Isa 51:1],",
+    "taken from the pearls of sayings",
+    "and woven from the diamonds of words,",
+    "speaking of their owners,",
+    "chastening the heart of those who see them,",
+    "and terrifying those who hear them.",
+    "Because of them, the hearing hearts are humbled,",
+    "and they make the eyes of the heart weep,",
+    "and proud spirits are humbled,",
+    "and knees fall down and bow.",
+    "And whenever we read them, we forgot the desire for princesses and maidens,",
+    "and we thought to be holy after death; ⚠1",
+    "desire turned in our eyes to abhorrence,",
+    "and we left off all pride and arrogance [Prov 8:13]."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How humbled are the hearts",
+    "by what those that look through the windows see [Eccl 12:3]!",
+    "As I live, the laments which we have seen have removed our pride,",
+    "and have humbled our heart with trouble [Ps 107:12].",
+    "How greatly we sin—we, the congregation of the Hebrews—",
+    "in that we do not write laments and admonitions",
+    "in our house of prayer or in the places of the graves,",
+    "to receive the discipline of wisdom, righteousness, justice, and equity [Prov 1:3]!"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Know, my lord the Prince, that I have gone to distant places",
+    "and have trodden distant islands,",
+    "and in all the places where I have walked [2 Sam 7:7]",
+    "I have found upon the graves of the rabbis",
+    "and the princes and the prefects",
+    "figures of speech and laments [Ezek 2:10],",
+    "some of them written in kinds of colors",
+    "and some of them engraved upon tablets of stone [Exod 24:12].",
+    "And I saw in them the choicest of clear expressions,",
+    "and the finest of figures of speech and discourses;",
+    "by the electrum of their splendor, hearts catch fire [Ezek 1:4].",
+    "And behold, some twenty years ago I composed two laments",
+    "to be placed upon my grave:",
+    "they shall speak at the time when I am mute,",
+    "and they shall chasten him who hides himself;",
+    "and the things that befall the congregation of the dead—to the living, through them, I shall reveal them;",
+    "every proud and lofty one [Isa 2:12] shall see them and be ashamed of his counsel [Hos 10:6]."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: Is this your kindness to your friend [2 Sam 16:17]?",
+    "Why have you not shown me the work of your carvings [2 Chr 3:10]?",
+    "And now, tell me please the great things that you have done [2 Kings 8:4],",
+    "and the precious things that you have hidden from me!"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And I said: Know, O Prince, that I hid them from you and did not make them known to you,",
+    "and until today I have not let you hear them,",
+    "lest death terrify your delights,",
+    "and those that make you tremble awake [Hab 2:7]."
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And the Prince my lord said:",
+    "Let not the delight of my eyes [Ezek 24:16] say so!",
+    "For he whose tongue's indignation frightens me",
+    "until he guides me to the resting place",
+    "is better than he who makes me feel secure",
+    "and makes me forget to see what shall be hereafter [Eccl 3:22]."
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "He whose tongue's indignation frightens you,",
+    "until he guides you to the resting place,"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "verse",
+   "en": [
+    "is more praiseworthy than he who makes you feel secure, until",
+    "he casts you down, a corpse in a pit."
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And I said to the Prince: See, your words are good and right [2 Sam 15:3],",
+    "and behold, I will tell you the praiseworthy poems:",
+    "they shall bring down the people who crave in flight, ⚠2",
+    "and they shall exchange palaces of pleasure [Isa 13:22] for caves and strongholds [1 Sam 13:6],",
+    "when they see that the kings of the earth and officers and judges [Josh 24:1]",
+    "are taken away to death and tottering to the slaughter [Prov 24:11]—",
+    "not one is missing [Isa 40:26],",
+    "and the elder and the honorable man [Isa 9:14] is not respected [Lam 5:12].",
+    "And behold the first cherished lament,",
+    "filleted with the fine gold of the intellect;",
+    "and now, go, write it on a tablet before them, and inscribe it in a book [Isa 30:8]."
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "Consider me, O peoples [Num 23:18], and do not be haughty [Jer 13:15];",
+    "you who pass by, be astonished and amazed [Hab 1:5];"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "cast yourselves down and lift up supplication for a prisoner",
+    "of death, who recounts what has befallen him [Gen 42:29]."
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "Judged before the supreme King of kings,",
+    "who set for him a statute and an ordinance, and there tested him [Exod 15:25]—"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "how shall be the case of one who is judged before",
+    "Him who tests his kidneys [Jer 11:20] and causes it to overtake him [Job 34:11]!"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "Yesterday the desire of the soul was for his name and his remembrance [Isa 26:8]—",
+    "and today Time has blotted him out;"
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "yesterday he was exalted upon the heights of a cloud [Isa 14:14]—",
+    "treacherous Time despised him and terrified him;"
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "yesterday he was at ease in his house, flourishing [Dan 4:1]",
+    "within palaces of pleasure [Isa 13:22] that were very high—"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "today, like a man astonished [Jer 14:9] andin deep sleep, he dwells",
+    "within a pit of darkness [Ps 88:7], which Time has dug for him;"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "his hands were not bound, and his feet were brought",
+    "to the fetters [2 Sam 3:34], and his eyes grew dim [Gen 27:1]. ⚠3"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "His heart was foolish regarding the day of death, until",
+    "treacherous Time came and made him wise;"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "verse",
+   "en": [
+    "his soul did not reckon, before the evil days came [Eccl 12:1],",
+    "for the day of judgment, and he did not provision himself [Josh 9:12]. ⚠4"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "Against whom are his murmurings [Exod 16:8]—when his own eye brought grief [Lam 3:51],",
+    "and his heart was enticed [Job 31:27] until it turned him aside?"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "verse",
+   "en": [
+    "His Time called to him—and he kept silent toward it, until",
+    "his heart called to it and it did not answer him."
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "verse",
+   "en": [
+    "He shall find no advocate for his soul, except what",
+    "his hand wrought yesterday and brought forth;"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "verse",
+   "en": [
+    "watching for the end of days [Dan 12:13], waiting day by day",
+    "for the coming of the anointed of God and Elijah!"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: You were right in praising the first one,",
+    "because the teaching of kindness is on her tongue [Prov 31:26].",
+    "And now, tell me please the second one,",
+    "and by it I shall know whether it is for poems the seal of perfection [Ezek 28:12]."
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "And I said: Open your eyes, O Prince, and see the beauty of the second one,",
+    "and then you will say: What was your mother? A lioness [Ezek 19:2]!",
+    "And over both of them you will proclaim: Two fawns, twins of a gazelle [Song 4:5]!"
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "My companions and my acquaintances of old,",
+    "lift up supplications for me!"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "Yesterday I was alive like you—",
+    "today within a heap of stones [Josh 7:26];"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "verse",
+   "en": [
+    "I was at ease in my yesterday—",
+    "and presumptuous sins shattered me [Job 16:12];"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "yesterday my garment was embroidered work,",
+    "scarlet and fine linen and delights [2 Sam 1:24]—"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "verse",
+   "en": [
+    "today with worn-out clouts [Jer 38:11]",
+    "I cover myself and am sated with griefs."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "verse",
+   "en": [
+    "Nettles cover my face,",
+    "upon my cheeks are thistles [Prov 24:31];"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "verse",
+   "en": [
+    "I dwell like one distraught among a people",
+    "who seem as though they are asleep;"
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "verse",
+   "en": [
+    "they do not eat, they do not smell [Deut 4:28],",
+    "they do not utter a sound with their throats [Ps 115:7];"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "verse",
+   "en": [
+    "they do not feel with a hand, and ears",
+    "they have—yet they do not listen [Ps 135:17];"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "whether the generation of their sons come to honor",
+    "or are brought low—they do not perceive [Job 14:21];"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "verse",
+   "en": [
+    "and my Time has made me",
+    "the derision and contempt of those at ease [Ps 123:4]."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "verse",
+   "en": [
+    "My friends, who yesterday desired me",
+    "and were faithful to my love—"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "have estranged themselves, have been incensed against me [Song 1:6],",
+    "as though I were a ghost or familiar spirits [Lev 20:6]."
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "Who would have believed, on the day I was alive,",
+    "jubilant and on the wing of joyous cries [Job 39:13],"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "verse",
+   "en": [
+    "when I wore white linen [Esth 8:15] and embroidery,",
+    "laughing at snares and thorns [Prov 22:5],"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "when my steps were washed in cream [Job 29:6],",
+    "when those favored by me were favored— ⚠5"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "verse",
+   "en": [
+    "that I would dwell in a pit of darkness [Ps 88:7]",
+    "for days, months, and years,"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "verse",
+   "en": [
+    "that all my bones would be scattered",
+    "at the mouth of Sheol [Ps 141:7], dwelling there!"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "Their light and their brightness have darkened,",
+    "they resemble smoking firebrands [Isa 7:4]—"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "yesterday they were purer than snow,",
+    "indeed they were ruddier than rubies,"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "verse",
+   "en": [
+    "they were like turquoise and sapphire,",
+    "brought up on fine linen and scarlet [Lam 4:5–7]."
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "O that I were as in months of old [Job 29:2],",
+    "as in the days when I was upon joys,"
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "verse",
+   "en": [
+    "the day they waited for me as for rain [Job 29:23],",
+    "as for the showers and the latter rain of the clouds;"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "I would tread the corners of the earth,",
+    "Tema and the caravans of Dedanim [Isa 21:13–14],"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "I would encompass the north, and the chambers",
+    "of the south [Job 9:9], and behind and before [Ps 139:5],"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "I would sit at the head of the people like a king",
+    "and like one who comforts mourners [Job 29:25]."
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "Where are my lads around me [Job 29:5]?",
+    "Where are the palaces of ivory [Ps 45:9] and ebony [Ezek 27:15]?"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "verse",
+   "en": [
+    "Where is the fruit of the ground?",
+    "Where is the yield of the vines [Hab 3:17]?"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "Where are the timbrel and dance and harp,",
+    "lyre and pipe and strings [Ps 150:3–4]?"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "Where are the resounding cymbals [Ps 150:5],",
+    "songs and the feast of rich things [Isa 25:6]?"
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "Where is the wine of Senir and Amana [Song 4:8]?",
+    "Where are the honeycomb and the sweetness of figs [Judg 9:11]?"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "verse",
+   "en": [
+    "Where are the headbands [Isa 3:18] and the crowns",
+    "of brides and the canopies of bridegrooms [Joel 2:16]?"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "verse",
+   "en": [
+    "Where are the birds that were prepared for me,",
+    "where are the choice sheep [Neh 5:18] and the fatlings [1 Sam 15:9]?"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "I did not believe yesterday that",
+    "my God would change the times [Dan 2:21];"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "had I believed it and understood it—",
+    "I would have understood more than the aged [Ps 119:100],"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "I would have prepared for the day of parting",
+    "provision of upright deeds."
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "verse",
+   "en": [
+    "O you who seek me! Search out the secret of my words,",
+    "if your heart is the heart of the discerning;"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "verse",
+   "en": [
+    "wait a little and I will declare [Job 36:2]",
+    "what befalls the sons of death [Ps 79:11]:"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "with me is a host of corpses—",
+    "yesterday they were full of sap and green [Ps 92:15];"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "verse",
+   "en": [
+    "today they are a treading-place for you—",
+    "yesterday they were lords over you;"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "verse",
+   "en": [
+    "they have become food for the worm—",
+    "those who ate delicacies [Lam 4:5];"
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "the poor and the nobleman are not distinguished [Job 34:19],",
+    "the prefects are not honored;"
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "verse",
+   "en": [
+    "they have bowed down like one despoiled [Judg 5:27] in the clefts",
+    "of the rock [Song 2:14] and the holes of cobras [Isa 11:8],"
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "verse",
+   "en": [
+    "which strip off from upon them",
+    "their skin [Mic 3:2] on every side and face."
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "verse",
+   "en": [
+    "Had your soul reckoned with this—",
+    "it would moan [Ps 55:18] and wail like jackals [Mic 1:8],"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "it would curse the days of parting,",
+    "it would curse the days of old age,"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "it would strip off its robes of glory,",
+    "the splendour of the necklace of the neck [Song 4:9],"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "verse",
+   "en": [
+    "the mantles and the rings",
+    "of the nose and the crescents [Isa 3:18–22]."
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "verse",
+   "en": [
+    "If you ask after my name—know",
+    "that I am a son of the lords,"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "verse",
+   "en": [
+    "my heart was broad of reach,",
+    "at six years old like one of eighty;"
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "verse",
+   "en": [
+    "he built his songs with hewn stone,",
+    "when the bricks had fallen,"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "verse",
+   "en": [
+    "when figures of speech were cut down—",
+    "he replaced them with treasured verses [Isa 9:9]."
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "verse",
+   "en": [
+    "Seventy and four tens",
+    "are placed at the head of my name,"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "verse",
+   "en": [
+    "five tens and six",
+    "designate the middle of my name,"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "verse",
+   "en": [
+    "one and three tens",
+    "are indeed the last in my name. ⚠6"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the poem and its goodness,",
+    "he despised his idols of silver and his idols of gold [Isa 31:7],",
+    "and when he saw that my name was within it,",
+    "he laughed in his heart [Gen 17:17],",
+    "and he said: This poem has given me pleasure,",
+    "and has shown me the blossoms of Time.",
+    "And were it not for your name hinted in it, which held me back,",
+    "I would have taken it from you,",
+    "and engraved it upon the tablet of my grave;",
+    "for it is to poems as a king ready for the onslaught [Job 15:24],"
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "prose",
+   "en": [
+    "and like it there has never been, nor after it shall there be again to the years of many generations [Joel 2:2]."
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "prose",
+   "en": [
+    "And the Prince asked me and said: Tell please the truth:",
+    "have you composed the words of the grave, just as you composed the words of the dead man?"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I have composed it,",
+    "and with the compass of my intellect I have marked it out [Isa 44:13].",
+    "Hear it and be astonished,",
+    "for it is full of the spirit of wisdom and understanding [Isa 11:2],",
+    "and it cannot be valued with pure gold [Job 28:19]."
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "verse",
+   "en": [
+    "I am considered an Ark for the tablets of the covenant,",
+    "for a cherub and a seraph I shall be a memorial;"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "verse",
+   "en": [
+    "Time has troubled its sons, in that it hid within",
+    "my midst the wedge of gold and the mantle [Josh 7:21–25]. ⚠7"
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: As I live, this poem is mistress over all poems,",
+    "and crowned with the crowns of the intellect;",
+    "and to the poems of the poets of the age it is the topmost bough [Ezek 17:3],",
+    "and to the figures of the rhetoricians of the age it is a bowl and a capital [1 Kings 7:41]!",
+    "And behold, I swear by Him who meted out heaven with the span [Isa 40:12],",
+    "and made your mouth the sword of the great slain one that penetrates [Ezek 21:19],",
+    "that we shall not return to our houses until you compose another one for my sake,",
+    "which shall be engraved upon my grave for a crown of glory [Isa 28:5]."
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "prose",
+   "en": [
+    "And I tarried a moment to fulfill the command of the Prince my companion,",
+    "and the Lord put a word in my mouth [Num 23:5],",
+    "and I said to the Prince: Take for yourself my honeycomb [Song 5:1],",
+    "and write for yourself a poem that I have woven for your name,",
+    "and brought up from the tablet of my heart [Prov 3:3],",
+    "and composed from the sapphires of words;",
+    "and you will be astonished at its beauty",
+    "and the glory of its ornament [Ezek 7:20].",
+    "And so it was with the Prince: I pronounced these words to him from my mouth, while he wrote them in the book with ink [Jer 36:18]."
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "verse",
+   "en": [
+    "I am an Ark and a mercy-seat,",
+    "and in me is might and to me is preeminence; ⚠8"
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "verse",
+   "en": [
+    "I am to a cherub like a mercy-seat,",
+    "to the tablets of the covenant—an Ark;"
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "verse",
+   "en": [
+    "and in me are Isaac and Abraham,",
+    "I am the cave of Ephron [Gen 23:17];"
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "verse",
+   "en": [
+    "I am like Nebo [Deut 32:49] and Mount Hor [Num 20:25],",
+    "and in me is Moses and in me is Aaron."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "קדושים אחרי מות",
+   "note": "Alluding to the consecutive Torah portions Aharei Mot and Kedoshim (Lev 16–20), read here literally as 'holy ones after death'."
+  },
+  "2": {
+   "he": "העם המתאוים בריחים",
+   "note": "Or 'with millstones' (see Num 11:8, 11:34); בריחים can mean 'fugitives' (Isa 43:14), 'bars' (Jonah 2:7), or 'with millstones'."
+  },
+  "3": {
+   "he": "ידיו אסורות הם",
+   "note": "In 2 Sam 3:34 ידיך לא אסרות ('your hands were not bound'); here without the negation: 'his hands are bound'."
+  },
+  "4": {
+   "he": "ולא צדהו",
+   "note": "From צידה ('provision'); or from צוד ('and he did not hunt for it / lie in wait for it')."
+  },
+  "5": {
+   "he": "חניני חנונים",
+   "note": "Vocalized חֲנוּנֵי חֲנוּנִים ('the favored of the favored', or 'those favored by me were favored')."
+  },
+  "6": {
+   "he": "שבעים וארבע עשרות ... חמש עשרות וששה ... אחד ושלש עשרות",
+   "note": "Gematria of עמנואל (Immanuel): עמ = 70 + 40; נו = 50 + 6; אל = 1 + 30."
+  },
+  "7": {
+   "he": "ארון ... לשון זהב והאדרת",
+   "note": "Puns on ארון ('coffin' and 'Ark of the Covenant') and לשון זהב ('tongue of gold', i.e. eloquent tongue, and Achan's 'wedge of gold' in Josh 7:21)."
+  },
+  "8": {
+   "he": "עצמה",
+   "note": "Puns on עָצְמָה ('might') and עֶצֶם ('bone')."
+  }
+ }
+}

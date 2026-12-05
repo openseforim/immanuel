@@ -1,0 +1,199 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 42.5,
+ "cost": 0.080968,
+ "usage": {
+  "prompt_tokens": 3982,
+  "completion_tokens": 3252,
+  "total_tokens": 7234,
+  "cost": 0.080968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.080968,
+   "upstream_inference_prompt_cost": 0.015928,
+   "upstream_inference_completions_cost": 0.06504
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  106,
+  120
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 106,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince saw the lamentation which I had composed over myself,",
+    "and which with the compass of my intellect I had traced out [Isa 44:13],",
+    "and in which I had almost passed the boundary of lamentations,",
+    "he swore by his Creator and his Sustainer,",
+    "and by the soul of his father who begot him [Prov 23:22],",
+    "that the like of it he had never seen in all his life."
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: Have you composed lamentations over your son, your firstborn,",
+    "who was among those who trouble you [Judg 11:35]",
+    "when he journeyed from the world of vanity and went to the perfect light,",
+    "which is kept for those who fear the Lord and who esteem His name [Mal 3:16]?"
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let my lord know that over him my flesh shuddered [Ps 119:120],",
+    "and my face was reddened from weeping [Job 16:16],",
+    "and there was no day like that day unto me, a bitter day [Amos 8:10],",
+    "for the Almighty dealt very bitterly with me [Ruth 1:20]—",
+    "a day of darkness and gloom [Joel 2:2],",
+    "a day of cloud and thick darkness [Joel 2:2],",
+    "a day when the haughtiness of my heart was bowed down and brought low [Isa 2:17].",
+    "And when my spirit moved me [Exod 35:21] to compose lamentations over him according to what was in my heart [1 Sam 14:7],",
+    "my heart grew hot within me [Ps 39:4],",
+    "and no breath was left in me [1 Kings 17:17],",
+    "and all my bones shook [Jer 23:9],",
+    "and my groanings were poured out like water [Job 3:24],",
+    "and all the fountains of my tears burst forth [Gen 7:11],",
+    "and I watered my hills from their overflow [Ezek 32:6].",
+    "And had I remained composing lamentations, I would have been cut off, ⚠1",
+    "and the evil would have overtaken me, and I would have died [Gen 19:19].",
+    "So I managed to compose over him only two small lamentations,",
+    "which make the heart of those who see them weep and be afflicted."
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I adjure you by the Creator of the heavens and the One who stretched them out [Isa 42:5]",
+    "to tell me those lamentations."
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Behold the first lamentation",
+    "which my mourning soul composed over him,",
+    "with an afflicted soul [Isa 58:10]",
+    "and with weeping eyes that drop like rain [Deut 32:2],",
+    "that gush waters and overflow like streams [Ps 78:20]:"
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "verse",
+   "en": [
+    "Would that my son were alive, and this very day",
+    "my bones would go down to the bars of Sheol [Job 17:16]!"
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "verse",
+   "en": [
+    "Behold, I am like a fire that consumes fire—yet he has gone ⚠2",
+    "to the resting place and to the inheritance [Deut 12:9]."
+   ]
+  },
+  {
+   "b": 113,
+   "kind": "prose",
+   "en": [
+    "And this is the second lamentation",
+    "which I composed over him while my eye was weeping [Lam 1:16]",
+    "in mourning and lamentation [Lam 2:5]:"
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "verse",
+   "en": [
+    "Moshe, my holy one and restorer of my soul [Ruth 4:15],",
+    "my festival and my new moon [Hos 2:13], a crown to my head,"
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "verse",
+   "en": [
+    "my honeycomb and my honey, and the lifter of my head [Ps 3:4],",
+    "my moon and my sun, and joy and light [Esth 8:16]!"
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "verse",
+   "en": [
+    "How can I retain strength, and how can I have a heart",
+    "that is quiet and at ease, when for me there is no reward for tidings [2 Sam 18:22]!"
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "verse",
+   "en": [
+    "I shed tears, dyed with the blood of my heart,",
+    "to water the hills, while I dwell in parched places [Jer 17:6]!"
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "verse",
+   "en": [
+    "If the ransom of a father could be of help to you,",
+    "I would hasten your ransom, my son, swiftly and speedily [Joel 4:4];"
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "verse",
+   "en": [
+    "yet the hands of a father and the hand of a brother are too short [Isa 50:2]",
+    "for redemption and for exchange [Ruth 4:7]!"
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard this, his eyes flowed with tears [Jer 9:17] and he sighed sighs from his heart,",
+    "and he said: May the Lord, the God of the spirits [Num 27:16],",
+    "who has shown you many and sore troubles [Ps 71:20],",
+    "command salvations for you [Ps 44:5]",
+    "and fullness of joys [Ps 16:11],",
+    "and lead you beside still waters [Ps 23:2];",
+    "and may God send portions of peace from His presence to you [Gen 43:34]",
+    "to fill the breadth of your land, O Immanuel [Isa 8:8]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ולולי נשארתי מחבר קינות",
+   "note": "Literally 'had I not remained composing lamentations', used here in the sense of 'had I continued to compose lamentations' (or 'had I not left off composing lamentations')."
+  },
+  "2": {
+   "he": "כאש אוכלה אש",
+   "note": "Drawing on the rabbinic phrase in b. Yoma 21b (describing a fire that consumes fire)."
+  }
+ }
+}
