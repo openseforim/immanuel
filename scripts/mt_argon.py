@@ -328,6 +328,25 @@ def run_one(n, k, key):
     print(f"{name(n, k)}: FAILED after 3 attempts (${cost:.3f})", flush=True)
 
 
+def review_refs(n, lines):
+    """Apply the decisions of the reference review (data/ref-review.tsv: maḥberet, line, old reference, new reference
+    or empty to delete, reason). The line number is that of check_refs.py: the English lines, counted without the
+    @kind lines and the empty lines. A row whose old reference is not in its line is reported and not applied."""
+    import csv
+    p = DATA / "ref-review.tsv"
+    if not p.exists():
+        return lines
+    rows = [r for r in list(csv.reader(open(p, encoding="utf-8-sig"), delimiter="\t"))[1:] if r and int(r[0]) == n]
+    at = [i for i, s in enumerate(lines) if s.strip() and not s.startswith("@")]
+    for _, ln, old, new, *_ in rows:
+        i = at[int(ln) - 1]
+        if old not in lines[i]:
+            print(f"maḥberet {n} line {ln}: {old} not found; review row not applied")
+            continue
+        lines[i] = lines[i].replace(old, new) if new else re.sub(r" ?" + re.escape(old), "", lines[i]).strip()
+    return lines
+
+
 def assemble(n):
     he = hebrew(n)
     ps = pieces(n)
@@ -353,6 +372,7 @@ def assemble(n):
         elif lines:
             lines.append("")
         lines += [s if s else "—" for s in en]
+    lines = review_refs(n, lines)
     (DATA / f"mahberet-{n:02d}.en.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (DATA / f"mahberet-{n:02d}.notes.json").write_text(json.dumps(notes, ensure_ascii=False, indent=1),
                                                        encoding="utf-8")

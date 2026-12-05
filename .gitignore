@@ -1,2 +1,10 @@
 source/
 __pycache__/
+# local working files of the MT run (raw answers for salvage, prompts, backups, handoff notes)
+data/mt/*.prompt.txt
+data/mt/*.rejected-*.json
+data/mt/*.failed.json
+data/mt/backup-swallowed/
+data/mt/old-m03/
+data/refcheck/suggest-*.tsv
+HANDOFF-*.md
