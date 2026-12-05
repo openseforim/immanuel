@@ -1,0 +1,1176 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 465.9,
+ "cost": 0.761097,
+ "usage": {
+  "prompt_tokens": 31479,
+  "completion_tokens": 15275,
+  "total_tokens": 46754,
+  "cost": 0.319601,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 29425,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.319601,
+   "upstream_inference_prompt_cost": 0.014101,
+   "upstream_inference_completions_cost": 0.3055
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "title_en": "The Fourteenth Maḥberet",
+ "short_en": "Immanuel cheers the grieving Prince with the tale of the stolen inheritance, and poems on wisdom.",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said Immanuel the author: While I was in the house of the Prince, fat and sleek,",
+    "lying upon beds of ivory [Amos 6:4],",
+    "and sending forth my tooth into his delicacies [Gen 49:12, Gen 49:20],",
+    "I was swallowing up the streets of joys [Job 39:24],",
+    "and going round the springs of delights with the circling of one who is thirsty.",
+    "And it came to pass one day that I was diseased in my feet [1 Kings 15:23],",
+    "and I remained seven days and did not see the face of the Prince,",
+    "and wine and strong drink I did not drink [Lev 10:9].",
+    "And when I had regained my strength and gone out from the entrance of my house,",
+    "I lifted up my eyes and saw, and behold, the mother of the Prince was coming to meet me.",
+    "And I ran to meet her, and said: Is it well with you, my lady?",
+    "Is it well with the Prince? Is it well with the children [2 Kings 4:26], that you have come hither [Judg 18:3]?",
+    "And she said: It is well [2 Kings 4:26]!",
+    "Indeed, the Prince has heard a report and trembled a great trembling [Gen 27:33],",
+    "and pangs have seized him like the pangs of a woman in labor [Isa 13:8],",
+    "storming like the roaring of the sea with its waves,",
+    "and his sleep has gone from him [Dan 2:1].",
+    "And now, O faithful friend,",
+    "who takes pity on him and is merciful,",
+    "why do you stand afar off and hide yourself in times of trouble [Ps 10:1],",
+    "while sorrows camp upon the Prince, each man by his standard with the ensigns [Num 2:2]?",
+    "Come to him into the chamber, and lead him beside still waters [Ps 23:2],",
+    "and at seeing your face he shall have fullness of joys [Ps 16:11];",
+    "and take up for him your gladdening riddles:",
+    "they will quench the fire of sorrows",
+    "and light the lamps of delights.",
+    "And I answered and said: Here I am, my lady!",
+    "And I rose swiftly, quickly, leaning upon my staff,",
+    "and went to the Prince from chamber to chamber [1 Kings 22:25], and found him moaning and storming,",
+    "and rebuking all the pleasant things of Time,",
+    "while his heart burned in the fire of sorrows.",
+    "And with him was the company of his acquaintances,",
+    "and his kinsmen and his friends.",
+    "And when they saw me from afar,",
+    "and the staff in my hand, they began to laugh,",
+    "and said: Who brought you hither [Judg 18:3]—when you have need of a staff?",
+    "And I answered and said: The faithful love of the Prince.",
+    "And they said: Do you know a gladdening riddle,",
+    "from which the Prince, on hearing it, will have relief,",
+    "so that he not die and go down to the pit [Job 33:24]?",
+    "And I answered and said: I know one, but I cannot tell it.",
+    "And now, take pity on my perishing soul,",
+    "to restore it and to sustain it—",
+    "do you not yet know that it is lost [Exod 10:7]?",
+    "Do you not see my bones, which have grown sparse,",
+    "and the buttocks, which have wasted away?",
+    "Yet you ask for the riddle!",
+    "Why then do you indulge in such vanity [Job 27:12]?",
+    "Give me my wages; and if not, forbear [Zech 11:12]!",
+    "And the Prince laughed and said: And what shall the wages be?",
+    "And I answered and said: I will preach to you of wine and strong drink [Mic 2:11]! ⚠1",
+    "Then the pleasant Prince commanded,",
+    "and they brought royal wine in abundance [Esth 1:7].",
+    "And I said: Blessed be the LORD my Rock, who trains my hands for war [Ps 144:1]!",
+    "And I rose and drank wine to satisfaction,",
+    "for I had not drunk of it for seven days.",
+    "And it came to pass, when I was sated with the wine,",
+    "that the sorrows of the Prince were as nothing in his eyes,",
+    "and he said: How long will you hold back your riddle within your palate [Job 20:13]?",
+    "Propound your riddle, that we may hear it [Judg 14:13]!"
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Give ear, my acquaintances, and let me speak;",
+    "and that which I have seen, I will declare [Job 15:17]: There was a man in the land of Rome, whose name was Moses [Job 1:1],",
+    "accepted by the multitude of his brothers and seeking the good of his people [Esth 10:3].",
+    "And the name of his wife was Rosola,",
+    "for whom he went down mourning to Sheol [Gen 37:35].",
+    "And the name of his son was Daniel, a fool of lips [Prov 10:8],",
+    "a strong-boned ass crouching between the sheepfolds [Gen 49:14].",
+    "He found no rest in his house,",
+    "only terror and dread and snare [Isa 24:17],",
+    "hail, and fire flashing continually [Exod 9:24],",
+    "for day by day they were striving—",
+    "behold, the fire and the wood [Gen 22:7]!",
+    "They would rise up against one another as at Mount Perazim [Isa 28:21].",
+    "And the man cried out to the LORD because of those who oppressed him [Judg 6:7],",
+    "for his son stretched out his hand with scorners [Hos 7:5],",
+    "and his wife shot arrows of disgrace into his heart,",
+    "and the taskmasters were urgent [Exod 5:13].",
+    "And the man said in his heart: I am terrified of dwelling with them any longer,",
+    "lest the evil overtake me and I die [Gen 19:19].",
+    "There is nothing better for me than to leave these wretched ones,",
+    "and to go into exile at the head of the exiles [Amos 6:7];",
+    "perhaps the LORD will come to meet me [Num 23:3],",
+    "and I shall find a place where my rest shall be. And it came to pass one day that the man took his wealth and his possessions,",
+    "and arose and went for his life [1 Kings 19:3].",
+    "And he happened by chance upon one of the lands of Greece, where there were men of faithfulness,",
+    "who were in covenant with the intellect [Neh 10:1],",
+    "known and faithful among the tribes of Israel;",
+    "and the name of the city was Sibmah.",
+    "And the man saw that a resting place was good, and that the land was pleasant [Gen 49:15],",
+    "and he pitched the tents of his palace there [Dan 11:45],",
+    "and forgot there the distress of his wife and his son.",
+    "And he said: This is the land that I have loved,",
+    "that I have desired, that I have coveted;",
+    "this is my resting place forever; here I will dwell, for I have desired it [Ps 132:14].",
+    "And the men of the place loved him for his uprightness,",
+    "and for the pleasantness of his deeds and the glory of his wealth,",
+    "for he was perfect in his splendor.",
+    "And they said: Let him come in with joy [Ps 126:6], the crown of our glory,",
+    "who satisfies our ornament with good [Ps 103:5],",
+    "who renews our honor;",
+    "this one shall comfort us from our work and from the toil of our hands [Gen 5:29].",
+    "And the man was content to dwell with them [Exod 2:21],",
+    "and his heart rejoiced in their company.",
+    "And he was there about twenty years, great among the Jews [Esth 10:3] and beloved,",
+    "very rich in cattle, in silver, and in gold [Gen 13:2];",
+    "for God his Maker prospered him,",
+    "and gave him profit in all his works.",
+    "And it came to pass one day that he fell sick with his sickness of which he was to die [2 Kings 13:14],",
+    "and when he saw that his pang and his pain grew great,",
+    "he called to the men of his place,",
+    "whom he knew to be seekers of his welfare,",
+    "and said: Hear me, men of my peace [Ps 41:10]!",
+    "Behold, I am being gathered to my people [Gen 49:29],",
+    "and I have no heir or redeemer",
+    "save one son in Rome, whose name is Daniel.",
+    "I entreat you, O nobles, that my wealth remain in your hand for safekeeping;",
+    "and inform my son of my death by a letter,",
+    "and when he comes here with clear testimony,",
+    "give him my remaining inheritance;",
+    "and whoever comes without testimony and memorial",
+    "shall be accounted as a thief found breaking in [Exod 22:1].",
+    "And the men answered and said: Our lord, crown of the living,",
+    "as you have commanded your servants, so shall it stand.",
+    "And it came to pass, when he had finished speaking with the men of his peace,",
+    "that he gathered his feet into the bed, and breathed his last and died, and was gathered to his people [Gen 49:33].",
+    "And all the men of his place came to bemoan him and to mourn him:",
+    "Alas, lord! and Alas, his majesty [Jer 22:18]!",
+    "And they buried him in the upper part of their sepulchers [2 Chr 32:33] for his righteousness,",
+    "and they did him honor at his death [2 Chr 32:33]."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the men remembered the command of the man, and sent a letter to Rome,",
+    "telling of the death of the man,",
+    "and the glory of his riches [Esth 5:11] which he had left to his heirs,",
+    "and that all who claimed it should come with true testimony,",
+    "and thus all who sought it would not weary themselves.",
+    "And it came to pass, when the report reached the city,",
+    "and the matter became known to great and small alike,",
+    "there was found then in Rome a certain man of the seed of the Jews,",
+    "whose name was Ephraim, one who feeds on wind and pursues the east wind [Hos 12:2],",
+    "a glutton and a drunkard [Deut 21:20],",
+    "who all day long multiplies falsehood and desolation [Hos 12:2],",
+    "a violent beast [Isa 35:9],",
+    "evil toward Heaven and evil toward creatures [m. Qiddushin 1:10],",
+    "crooked of heart [Jer 17:9] and a man of deceits,",
+    "having a tongue that speaks great things [Ps 12:4].",
+    "The man was a master of guile and cunning,",
+    "and his heart devised iniquity and deceit;",
+    "he surpassed in deceits and fraud all who were before him [1 Kings 16:25],",
+    "and yet his word was a word fitly spoken [Prov 25:11].",
+    "And when he heard the report, he devised an evil plan [Ezek 38:10],",
+    "to practice ungodliness and to utter error [Isa 32:6],",
+    "and he took counsel in his soul [Ps 13:3]",
+    "to take the dead man's money and to inherit him.",
+    "And from that day forward another spirit was with him [Num 14:24],",
+    "and he did not dress his feet nor trim his mustache [2 Sam 19:25],",
+    "and he wore black as though mourning for the dead [2 Sam 14:2],",
+    "to show the peoples and the princes [Esth 1:11] that he was truly his son.",
+    "And he took his gold and his silver,",
+    "and put his life in his hand [1 Sam 19:5],",
+    "and passed through deserts and parched lands,",
+    "walking among the wild beasts,",
+    "and he boarded ships,",
+    "until he reached his desired haven [Ps 107:30],",
+    "to the place of the dead man and to his land. And it came to pass, when he reached the inn, that he called to the lad, young in years,",
+    "and said: Call for me ten men from the notables of the city,",
+    "whom you know to be the elders of the people and its judges,",
+    "who teach the statutes of God and His judgments [Exod 18:20],",
+    "and say to them: There has arrived here the grieving Daniel,",
+    "who draws the blood of his liver in weeping;",
+    "he desires to perform the duty of a son upon the death of his father.",
+    "And his entreaty is before the dominion of your excellency",
+    "and the splendor of the glory of your greatness [Esth 1:4],",
+    "to go with him to the grave of his holy father,",
+    "his chariot and his horsemen [2 Kings 2:12],",
+    "for there he will pour out upon him the bitterness of his soul. And the lad went and gathered about twenty of the elders of the city and their notables,",
+    "all of them men who were heads of the thousands of Israel [Num 1:16].",
+    "And they went with the lad to the inn where he was encamped,",
+    "and behold, there was the sound of a tumult like the sound of a camp [Ezek 1:24];",
+    "and they found him wallowing in the blood of his tears [2 Sam 20:12],",
+    "and his voice making the hinds calve [Ps 29:9],",
+    "saying: My father, my father [2 Kings 2:12], great creator [Prov 26:10],",
+    "who brings forth the precious from the vile [Jer 15:19]!",
+    "How have you fallen from heaven, O morning star [Isa 14:12]?",
+    "And when he saw the elders, he rose in humility and chastisement,",
+    "as though bound in the cords of grief and anxiety,",
+    "and said: O that my entreaty might come before you, teachers of the Torah and the Law,",
+    "who are fit for kingship:",
+    "deal kindly with me [2 Kings 18:31],",
+    "and come with me to the Valley of Weeping [Ps 84:7],",
+    "and show me the resting place of the righteous man, my father,",
+    "and I will do there as is in my heart [1 Sam 14:7].",
+    "And the men said to him: Behold, we will do all your desire,",
+    "and may the LORD your God accept you [2 Sam 24:23]. And they went with him and showed him the burial place;",
+    "and when he saw the grave he cried out bitterly [Ezek 27:30],",
+    "and said: My father, my father, the chariot of Israel and its horsemen [2 Kings 2:12]!",
+    "The stature of its cedars, the choicest of its cypresses [2 Kings 19:23],",
+    "who ruled with God and was faithful with the Holy Ones [Hos 12:1]!",
+    "Who would have believed [Isa 53:1] that you would die in a foreign land [Exod 2:22],",
+    "and leave the wife of your bosom [Deut 13:7] in mourning and lamentation [Isa 29:2],",
+    "weeping sore in the night, with her tears upon her cheek [Lam 1:2]?",
+    "My father, my father, crown of my head [Lam 5:16]!",
+    "Have I not come to pour out upon you the bitterness of my soul?",
+    "Who has purposed this against you [Isa 23:8], my father, my father!",
+    "Why is my pain perpetual and my wound incurable [Jer 15:18]?",
+    "Have pity on me, have pity on me, O you my friends, for the hand of God has touched me [Job 19:21]! And the man wept avehement weeping,",
+    "until he broke through the bounds of weeping,",
+    "for the matter of the money put in his mouth a widespread vision [1 Sam 3:1] ⚠2,",
+    "and whenever they held him back from weeping, then he would bestir himself [2 Sam 5:24],",
+    "and he did not spare himself from striking his face and his bosom,",
+    "and he plucked out his hairs and took them in his hand.",
+    "And all the men who were there rose to comfort him, but he refused to be comforted [Gen 37:35],",
+    "and he said: For I and my mother Rosola will go down",
+    "to my father mourning to Sheol [Gen 37:35]! And it came to pass, when the men perceived the sound of his weeping, as though God were raging",
+    "and thundering with a voice like His [Job 40:9],",
+    "and that he was rending his garments with his hands,",
+    "the men took hold of both his hands",
+    "so that he should not rend his clothes any more.",
+    "And the man cried out and said: Behold, I swear by the soul of my father",
+    "that if you prevent me from rending my clothes, I will rend my heart [Joel 2:13]!",
+    "And the man wept until his throat was parched [Ps 69:4],",
+    "and he swore that he would choose to die over his father,",
+    "and would not delay from doing thus day by day,",
+    "and tomorrow shall be as this day [Isa 56:12].",
+    "And he fell upon the grave at his full length [1 Sam 28:20],",
+    "and licked its dust and its soil.",
+    "And the men, seeing the distress of his soul [Gen 42:21], were astonished,",
+    "and said: This is none other than a man of God!"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when he had finished weeping to the full desire of his soul,",
+    "and plucking out the hair of his head [Ezra 9:3],",
+    "that he said: O my entreaty before you, O elders who know the distress of my heart,",
+    "to recite the Justification of the Judgment over the grave of my father—",
+    "perhaps my pain will be assuaged [Job 16:6].",
+    "And the men were quick to recite it,",
+    "and they did not know that he was acting with utter craftiness [1 Sam 23:22],",
+    "and that he would yet make a Purim over the death of this man.",
+    "And it came to pass, when the reader recited 'Guardians of the treasures of the Garden of Eden' and mentioned the name of the deceased,",
+    "he sighed a great sigh, to show the opposite of the truth;",
+    "and he returned to his house mourning and with his head covered [Esth 6:12].",
+    "Worry camped upon his face, while in his heart he plowed iniquity,",
+    "thinking that instead of the thornbush the cypress would come up [Isa 55:13].",
+    "And the elders and all the people escorted him to his house,",
+    "warning him and commanding him not to weep any more.",
+    "And the man remained in his house, occupied with his mourning,",
+    "while troops of joys camped in his heart, each man by his standard [Num 1:52];",
+    "and all the people returned, every man to his tent. And the man said in his heart—",
+    "a wicked man who brings shame and stench [Prov 13:5],",
+    "may the iniquity of his fathers be remembered before the LORD, and the sin of his mother not be blotted out [Ps 109:14]—:",
+    "It is a time to scatter today, and tomorrow I shall rejoice;",
+    "behold, I am doing a new thing; now it shall spring forth [Isa 43:19]! ⚠3",
+    "And he sent and slaughtered sheep and oxen [1 Kings 1:9],",
+    "to make for the poor of the land light and gladness and joy and honor [Esth 8:16];",
+    "and he distributed to all the people, both man and woman,",
+    "a portion of meat and a cake of raisins [2 Sam 6:19],",
+    "and said that he was doing this as an atonement for the holy soul of his father.",
+    "And he sent to the distributors of charity for the wretched",
+    "thirty shekels of silver [Zech 11:12],",
+    "to distribute them to the needy and the poor,",
+    "and portions to be sent to the widows and the orphans;",
+    "and he observed a mourning of seven days for his father [Gen 50:10]. And the man took counsel in his soul [Ps 13:3]",
+    "to set up a monument upon the grave of the man [2 Kings 23:17] whom he planned to inherit,",
+    "and to build his sanctuary like the high heavens [Ps 78:69],",
+    "thinking that thereby he would attain his request.",
+    "And he said in his heart: Though my wealth today passes away and is spent [1 Sam 9:7],",
+    "and I am robbing my own labor and the toil of my hands",
+    "to send it away to Azazel [Lev 16:10],",
+    "instead of silver I will bring gold, and instead of bronze I will bring silver, and instead of stones, iron [Isa 60:17]! ⚠4",
+    "And he sent and called for the craftsmen and the builders,",
+    "and gave the silver into their hands like stones [1 Kings 10:27],",
+    "and said to them: It is in my heart [1 Chr 22:7]",
+    "to build a monument over the grave of my father,",
+    "for glory and for splendor [Exod 28:2],",
+    "and to write at the edge of the joining [Exod 26:4]",
+    "with an iron pen and lead [Job 19:24]",
+    "the name of the righteous man my father, and the name of his father and his mother,",
+    "and his brothers and the gate of his place [Ruth 4:10].",
+    "And the men said: By your life, we will not ask and we will not test [Isa 7:12];",
+    "according to all that you command your servants, so will we do!",
+    "And at the command of the man they built a wondrous monument upon the grave—",
+    "it could not be valued with pure gold [Job 28:16]—",
+    "and they set up a great pillar upon it",
+    "for a name and for praise [Zeph 3:20].",
+    "And the man wrote there with his own hand",
+    "this inscription, to conceal his secret:",
+    "'Here lies the crown of the pious",
+    "and the glory of the nobles,",
+    "Moses son of So-and-so, from the city of Rome;",
+    "and this monument was built for his name and for his honor",
+    "by the dark and grieving Daniel, his only son,",
+    "who loved him with all his heart and with all his soul and with all his might [Deut 6:5],",
+    "and refused to be comforted as long as he lived,",
+    "because he was not present before him at his parting",
+    "to bemoan him and to mourn him:",
+    "Alas, father! and Alas, lord! and Alas, his majesty [Jer 22:18]!' And the man remained there a month of days [Gen 29:14],",
+    "like a man mourning for the dead, grieved and appalled,",
+    "and he never asked about his father's inheritance,",
+    "lest his secret be revealed and he turn back crushed and ashamed [Ps 74:21].",
+    "And day by day he went up to the house of prayer to conceal his secret,",
+    "putting on righteousness as his garment [Job 29:14],",
+    "with phylacteries on his head and fringes on his garment [b. Menachot 43b],",
+    "until the hearts trusted in him,",
+    "and he was wondrous in the eyes of their thoughts."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the men of the community saw that this man trembled over the dead with a great trembling,",
+    "and did not cease from weeping and mourning,",
+    "and from reciting 'By the rivers of Babylon' [Ps 137:1],",
+    "and did not ask for the dead man's money, as though he had not gone there to receive it,",
+    "and that he scattered all his possessions",
+    "to give them as an atonement for his soul,",
+    "and that he set up a pillar of stone upon his grave [Gen 35:14],",
+    "they did not think that his heart was gathering iniquity [Ps 41:7].",
+    "And they said one to another: Why are we keeping silent [2 Kings 7:9]?",
+    "Behold, this man is the seed of holy ones!",
+    "There is no need for a man such as this of testimony or document;",
+    "this heap is a witness, and the pillar is a witness [Gen 31:52]!",
+    "Blessed be the LORD, who has not left his father without a redeemer,",
+    "and may his name be called in Israel [Ruth 4:14]!",
+    "And now, let us give him his inheritance,",
+    "since we have come to know his holiness.",
+    "And they did not know that they had been caught in his net. So the men sent and called for him,",
+    "while he was still holding fast to his mourning,",
+    "and they said to him: Our lord, cluster of henna and bundle of myrrh [Song 1:13-14]!",
+    "Your father commanded before his death, saying:",
+    "The silver which I have placed in your hand for safekeeping—",
+    "give it to Daniel my son, and he shall inherit it,",
+    "on condition that he bring proof or testimony from the land of his birth,",
+    "and be aided by the testimony of the elders of his community,",
+    "so that no stranger may draw near [Num 17:5].",
+    "Yet we have seen awesome things in you,",
+    "and before all our people you have done wonders over the death of your father,",
+    "and the sign and the portent have come to pass [Deut 13:3];",
+    "for your honorable deeds,",
+    "and your princely words [Prov 8:6],",
+    "and your sighs and your tears are like a hundred witnesses [b. Makkot 5b];",
+    "and by the monument which you built upon his grave,",
+    "and by the affliction with which you afflicted yourself over him,",
+    "you have acquired all that belonged to your father;",
+    "besides which, you have surpassed the men of the generation in the goodness of your speech,",
+    "and the stars of humility have shone upon your forehead.",
+    "And now arise, O prince, to your resting place [2 Chr 6:41]!",
+    "Behold your calyxes and your blossoms [Exod 25:33]—",
+    "go up, take possession [Deut 1:21],",
+    "and drive out the sighs from your heart,",
+    "for there is no redeemer or heir beside you [Ruth 4:4]! And the man bowed his head and prostrated himself [Gen 24:48],",
+    "and his eyes wept while his limbs rejoiced,",
+    "and his thoughts flourished like a leaf [Prov 11:28],",
+    "and his musings were in the gardens of gladness and grazed in the reed-grass [Gen 41:2].",
+    "And he said to the men: May the LORD answer your welfare,",
+    "and may your name be remembered for good!",
+    "How precious is your kindness [Ps 36:8]",
+    "which you have shown to your servant [Gen 19:19]—",
+    "and what am I?",
+    "May the LORD repay your deed, and may your reward be full [Ruth 2:12]!",
+    "And now, O nobles and grandees,",
+    "send from among you men well-known to your tribes [Deut 1:15],",
+    "and let them roam through the streets of the city [Jer 5:1],",
+    "and ask great and small",
+    "whether my father owed any money",
+    "to any man of all the multitude,",
+    "in selling or in buying:",
+    "let him come and take it!",
+    "And whoever is the man that attended him in his illness,",
+    "or occupied himself with his burial,",
+    "behold, his reward is with him, and his recompense [Isa 40:10];",
+    "and whatever man to whom I myself have become indebted for anything, let him take it from me",
+    "before I go hence and am no more [Ps 39:14]. And the men answered him:",
+    "May you be blessed of God, O seed of holy ones,",
+    "for you have indeed honored us,",
+    "and have not defrauded us nor crushed us [1 Sam 12:4],",
+    "and we have suffered no word of grief from you or from your father;",
+    "we have received everything in full.",
+    "Blessed be He who brought you hither;",
+    "our brother, go in peace! And the man took the wealth from their hand,",
+    "and said in his heart: Indeed I have become rich, I have found wealth for myself [Hos 12:9]!",
+    "God has heard the voice of my weeping [Ps 6:9];",
+    "is not my name rightly called Ephraim? For God has made me fruitful in the land of my affliction [Gen 41:52],",
+    "and has turned my mourning into dancing [Ps 30:12],",
+    "in that He brought me to inherit the inheritance of others.",
+    "Blessed is He who distinguishes between the holy and the profane [b. Pesachim 104a]! And it came to pass, when the money reached his hand,",
+    "he feared lest someone come there and lay bare his secret,",
+    "and he said: There is nothing better for me than to board a ship",
+    "and return to my desired haven [Ps 107:30],",
+    "and go to my own place and to my own land [Gen 30:25],",
+    "lest his true son come,",
+    "or send here a man in readiness [Lev 16:21],",
+    "and they take out what I have swallowed from my mouth [Jer 51:44],",
+    "and my prey from between my teeth,",
+    "and I be appalled by reason of my shame [Ps 40:16]",
+    "if they take from me that which I have caught in my net—",
+    "the silver and the gold which I took with my sword and with my bow [Gen 48:22]! ⚠5",
+    "So he hastened and harnessed the mules of departure,",
+    "and took the journey as his provision,",
+    "and returned to his house swiftly, quickly, like an eagle hastening to devour [Hab 1:8],",
+    "in joy and gladness of heart for the abundance of everything [Deut 28:47]. And it came to pass at the end of two full years [Gen 41:1]",
+    "that Daniel, the son of the deceased, set his heart to sail the seas,",
+    "and to extract the silver and the gold which his father had left from between the horns of the wild oxen [Ps 22:22];",
+    "and he did not know that Ephraim",
+    "had taken his blessing [Gen 27:35] and set him down between the oven and the stove. ⚠6",
+    "And Daniel took from the elders of the community of Rome testimony and proof",
+    "that he was the son of So-and-so who had died in a foreign land;",
+    "and signed upon the document were the elders of the community of Rome and its notables,",
+    "men designated at the forefront of wisdom and known to her.",
+    "And he went on his journeys [Gen 13:3] and came to the coast of Aram-zobah ⚠7,",
+    "and he found a ship, and paid her fare, and went aboard her [Jonah 1:3],",
+    "and went to and fro [2 Kings 4:35]",
+    "until he reached the city of his father's sepulchers [Neh 2:3].",
+    "And when he arrived there, he did not ask about his father or concerning him,",
+    "nor whether he was buried in the graves of Israel or in a dung-heap,",
+    "nor whether they had done him honor at his death or disgrace;",
+    "he did not weep and he did not mourn, neither good nor bad [Gen 31:24],",
+    "he did not pluck his head and he did not rend his clothes,",
+    "but only asked in whose hand his father had left his wealth",
+    "and his acquired property [Gen 36:6],",
+    "for he was his strength and the firstfruits of his vigor [Gen 49:3],",
+    "and to him belonged the right of inheritance [Jer 32:8]—",
+    "woe to that disgrace, woe to that shame [b. Bava Batra 110a]!"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And the men answered him a word,",
+    "and said: What is it with you, O simpleton, that you meddle in a strife not your own [Prov 26:17]?",
+    "And now, what has the straw to do with the wheat [Jer 23:28],",
+    "that you come with guile and cunning,",
+    "like a man of insolence and deceit,",
+    "to ask for the inheritance of righteous men,",
+    "uncovering yourself as one of the vain fellows uncovers himself [2 Sam 6:20],",
+    "and you have not remembered 'Cursed be he who does not uphold' [Deut 27:26]?",
+    "And now, forbear, you fool and despised one,",
+    "lying down and raving [Isa 56:10],",
+    "and speak to us no more of this matter [Deut 3:26]! When the man heard the answer of the men, he stood trembling [Dan 10:11],",
+    "and took a letter out of his bosom and said: Behold, this will testify for me",
+    "that I am Daniel, the son of So-and-so the deceased,",
+    "and that I do not come to you in deceit, but in truth!",
+    "And the men read the letter,",
+    "and behold, it spoke concerning this very man,",
+    "and signed upon the document were the elders of the community of Rome and its rabbis,",
+    "its nobles, its prefects, and its chiefs.",
+    "And the men looked in astonishment at one another [Gen 42:1],",
+    "and a great assembly gathered there, all the people from every quarter [Gen 19:4];",
+    "and all the people were at strife [2 Sam 19:10],",
+    "saying: The man who took the inheritance was a man of contention,",
+    "and came upon us by way of deceit and insolence!",
+    "While some of them thought evil of this latter one,",
+    "and said: How very great is this blindness,",
+    "that we did not conduct ourselves with gravity,",
+    "in giving that money without proof or testimony",
+    "to a man whom we did not know, nor the grace of his frame [Job 41:4]!",
+    "And they spoke, one saying thus and another saying thus [1 Kings 22:20]. Then the man said to the men:",
+    "I see you whispering together [Ps 41:8];",
+    "have you given my inheritance to another?",
+    "And they said: We have given it, current with the merchant [Gen 23:16]! ⚠8",
+    "And the man trembled a great trembling [Gen 27:33],",
+    "and cried out a cry like the sound of a tumult,",
+    "and said: Who is he that has multiplied my confusion,",
+    "and come hither and taken my blessing [Gen 27:33-35]? And they said: There came here a valiant man of many deeds [2 Sam 23:20], whose heart was wounded within him [Ps 109:22],",
+    "weeping and mourning and wallowing in the blood of his tears,",
+    "and he swooped down upon the spoil [1 Sam 15:19]! ⚠9",
+    "He asked for your father's grave, and streams of water ran down from his eyes [Ps 119:136];",
+    "he rent his garments and put sackcloth upon his loins [Gen 37:34],",
+    "and plucked out the hairs of his head,",
+    "and distributed many gold pieces as an atonement for his soul,",
+    "and every Sabbath [Isa 66:23] he had him remembered for good.",
+    "He mourned over him as one mourns for an only son, and wept bitterly over him as one weeps bitterly for a firstborn [Zech 12:10];",
+    "he built a monument upon his grave from his own wealth—such a thing had never been done before—",
+    "and he scattered and gave to the needy [Ps 112:9],",
+    "and stood grieved and pained,",
+    "drawing his tears from the blood of his liver,",
+    "and did what no son had ever done for a father.",
+    "He never asked for an inheritance,",
+    "only his pain over his father's death was perpetual and his wound incurable [Jer 15:18],",
+    "and fringes were ever upon his garment and phylacteries upon his head [b. Menachot 43b];",
+    "and he acquired your father's wealth and his possessions",
+    "by the hairs that he tore from his head,",
+    "and by the gold pieces that he distributed as an atonement for his soul,",
+    "and all his acquired property",
+    "by the tears that he shed from his eyes. And if you are his son, as you have brought witnesses to testify,",
+    "and according to the riddle that you have propounded,",
+    "where is the trembling that you trembled over him,",
+    "and the tears that you shed from your eyes,",
+    "and the mourning that you mourned for him?",
+    "Where are your clothes that you rent,",
+    "and your head that you let go disheveled,",
+    "and the bitternesses with which you were sated over him [Lam 3:15]?",
+    "And even if the words of your letters are true,",
+    "why did the wheels of your chariots tarry [Judg 5:28]?",
+    "Your brother came with deceit and took away your blessing [Gen 27:35]! And the man said: How great is this confusion!",
+    "There is no healing or remedy for my wound [Jer 30:13, Jer 8:22]!",
+    "Have you not reserved a blessing for me [Gen 27:36]? And they said: We have reserved for you the blessing that is on Mount Ebal [Deut 11:29],",
+    "and your flesh shall be in pain and your soul shall mourn [Job 14:22];",
+    "for over the death of your father you do not grieve,",
+    "while to seek his inheritance you station yourself upon the rampart [Hab 2:1]!",
+    "And now, tell us, O mole and mouse and lizard [Lev 11:29]:",
+    "who will believe that you are his son?",
+    "And who is the son whose eye does not pity his father?",
+    "And even if you are the son of his wife, hear your reproach:",
+    "your mother played the harlot; she who conceived you acted shamefully [Hos 2:7]!",
+    "And therefore your compassions were not stirred [Hos 11:8] over his death,",
+    "but you only seek his wealth, to your shame and to the shame of your mother's nakedness [1 Sam 20:30]!",
+    "And now, do not let your voice be heard among us, that you may find relief—",
+    "lest angry men fall upon you [Judg 18:25]!"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And the man said: My wrong be upon you [Gen 16:5], O men of the holy community!",
+    "Why did you hasten to give the inheritance to a stranger?"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And the people answered him harshly [1 Kings 12:13],",
+    "and said: We surely saw the distress of his soul [Gen 42:21],",
+    "and the phylacteries that were upon his head,",
+    "and how he fell upon your father's grave and occupied himself with his mourning,",
+    "until we thought that he would not live after his falling [2 Sam 1:10]—",
+    "not as you have done, Ofool taking root [Job 5:3],",
+    "a son who brings shame and stench [Prov 19:26]!",
+    "For he did not keep silent from crying 'My father, my father!'",
+    "He cried woe and alas, and roared like a lion;",
+    "and we gave him everything before you came, and he didn't even ask 'Where is it?'",
+    "And we blessed him—yes, and he shall be blessed [Gen 27:33]! And the man said: Cursed be he from everlasting to everlasting [Ps 41:14],",
+    "the man who mourned over my father, and hardened himself against me and prevailed [Job 9:4],",
+    "and took my blessing, and sends me back to my house crushed and ashamed [Ps 74:21]!",
+    "And he parted from them, ashamed and struck dumb,",
+    "and he had everlasting reproach [Ps 78:66].",
+    "And he hastened and boarded ships,",
+    "and returned to his house empty-handed.",
+    "And his mother asked him concerning the matter of the inheritance;",
+    "and he said: Behold, I am sent to you with harsh news [1 Kings 14:6];",
+    "it is not the sound of shouting for mastery, Passionate, but the sound of crying for defeat [Exod 32:18]!",
+    "For a worthless man went there,",
+    "and committed a trespass against us—",
+    "may God not seek him from above [Job 3:4]!",
+    "He wept and mourned over my father,",
+    "and took my silver and my gold [Joel 4:5];",
+    "he tore out the hairs of his head,",
+    "and distributed money as an atonement for his soul,",
+    "and inherited all his possessions;",
+    "he set up a pillar upon his grave,",
+    "and made cakes to portray her [Jer 44:19] ⚠10,",
+    "and built a monument beside him—",
+    "and to know who this scoundrel was requires investigation!",
+    "I went there to receive wealth,",
+    "and I was struck with madness and with blindness and with bewilderment [Deut 28:28];",
+    "I received a reproach gathered from all reproaches,",
+    "and they cursed me with a grievous curse [1 Kings 2:8];",
+    "they laid charges against me [Deut 22:14],",
+    "and sought to hold my life in contempt,",
+    "and to warm it with rods [Gen 30:41] ⚠11,",
+    "and of you they spoke as of one of the shameless women [Job 2:10]!",
+    "And as for me—this is my comfort [Ps 119:50], now that evil has overtaken me:",
+    "that I did not shed a tear over my father,",
+    "and I did not rend my clothes and I did not mourn,",
+    "and I did not tremble a trembling over him;",
+    "I carried a letter and brought witnesses to testify,",
+    "and I spread my net, yet I caught nothing;",
+    "and if I am bereaved, I am bereaved [Gen 43:14]! When his mother heard his reproach and her own reproach,",
+    "and saw that she had waited in vain and her hope was lost [Ezek 19:5],",
+    "she removed the garments of her widowhood from upon her [Gen 38:14],",
+    "and said that she too would keep silent from weeping over him,",
+    "since she would not inherit of his wealth.",
+    "And this served them as a comfort,",
+    "and together they walked in disgrace."
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the sound of the riddle knocking,",
+    "he could not control himself [Gen 45:1],",
+    "and then his mouth was filled with laughter [Ps 126:2],",
+    "and joy opened his mouth wide without measure [Isa 5:14],",
+    "and the sound was heard afar off [Ezra 3:13],",
+    "as though the deep uttered its voice [Hab 3:10]",
+    "and the God of glory thundered [Ps 29:3] from His habitation [Hab 3:11].",
+    "And the men of the city heard the voice of the Prince as he shouted [Exod 32:17],",
+    "and the Egyptians heard, and the house of Pharaoh heard [Gen 45:2];",
+    "and the men were astonished at the laughter of the Prince,",
+    "for beforehand they had been fearful and terrified for him.",
+    "And the Prince said: God has made laughter for me;",
+    "everyone who hears will laugh with me [Gen 21:6],",
+    "for God has made me forget all my trouble [Gen 41:51]! And it came to pass, when all the people had finished laughing to their heart's content,",
+    "the Prince said: Do you know what Ephraim the traitor did with his wealth?",
+    "And I answered and said: This is its interpretation [Gen 40:12]:",
+    "Ephraim was a cake not turned [Hos 7:8];",
+    "he did not leave a blessing behind him [Joel 2:14],",
+    "for he was known in his wickedness,",
+    "a kinsman and acquaintance to every evil and worthless man.",
+    "Strangers devoured his strength, and he did not know it [Hos 7:9];",
+    "and afterward he joined himself with men of scorn [Prov 29:8],",
+    "and treacherous dealers [Isa 24:16] came up with acceptance upon his altar [Isa 60:7],",
+    "slaying oxen and slaughtering sheep [Isa 22:13],",
+    "drinking wine to satisfaction,",
+    "and approaching every beast to lie with it [Lev 20:16],",
+    "until his toil and his labor passed away,",
+    "and there dwelt in his tent that which was none of his [Job 18:15],",
+    "and he was left with his staff and his wallet [b. Shabbat 63a].",
+    "For the robber—this is his judgment [1 Kings 20:40],",
+    "and the matter of extortion—thus is its prospect:",
+    "as he swallows it, so he spews it out [Prov 23:8, Job 20:15]. And the Prince said: Even though one must laugh at this event,",
+    "it is an evil affair [Eccl 1:13],",
+    "that an ungodly and evildoing man [Isa 9:16] should come,",
+    "whose mouth is smoother than butter, but whose heart is war [Ps 55:22],",
+    "who makes his heart hot like an oven while he lies in wait [Hos 7:6],",
+    "and takes that for which he did not labor [Jonah 4:10]!",
+    "I think that this evil was not the first that Ephraim did,",
+    "but that his plague had spread in the skin of many [Lev 13:8]. And I answered and said: By your life! Ephraim was a burdensome stone [Zech 12:3],",
+    "and a snare he was to many, and a net spread out [Hos 5:1];",
+    "all who burdened themselves with it were gashed [Zech 12:3],",
+    "and they were snared and caught [Isa 8:15] by his deeds;",
+    "the land could not bear [Amos 7:10] his outrages.",
+    "And with him was a company of violent men,",
+    "an assembly of treacherous men [Jer 9:1] and blasphemers,",
+    "sitting in the seat of scorners [Ps 1:1],",
+    "besides the abominations and the detestable things;",
+    "and they made a covenant with drunkenness,",
+    "day and night they did not cease [Gen 8:22].",
+    "And it is a wonder how a decreed destruction [Isa 10:22] did not come upon the time,",
+    "for the great dissoluteness of the generation!",
+    "For many are the servants who break away from their masters [1 Sam 25:10],",
+    "and the archers with the bows of slander and the masters of arrows [Gen 49:23],",
+    "in whose hands is depravity,",
+    "and whose right hand is full of guile and cunning [Ps 26:10];",
+    "and understanding is confounded and wisdom is ashamed,",
+    "for guile has reigned in the wrath of insolence,",
+    "and stretched out its hand with the javelin [Josh 8:18],",
+    "and seized the kingdom by flatteries [Dan 11:21]!",
+    "And the breasts of deceit give suck,",
+    "while the breasts of understanding have become shriveled [Hos 9:14],",
+    "and the face of the intellect turns pale,",
+    "and there is no standing ground save for flattering tongues,",
+    "and for those who kindle fire and gird themselves with firebrands [Isa 50:11];",
+    "and the ugly and gaunt cows have swallowed up [Gen 41:4]",
+    "him who speaks uprightly and walks in righteousness,",
+    "and despises the gain of oppressions [Isa 33:15];",
+    "and men of naught have become the head,",
+    "along with the sister of Tubal-cain [Gen 4:22] ⚠12,",
+    "those who drink from bowls of wine [Amos 6:6].",
+    "And when I saw that in their skirts was found the lifeblood of the innocent needy [Jer 2:34],",
+    "and that righteous men were given as food to the creatures of the desert [Ps 74:14],",
+    "I chose death rather than life [Job 7:15]!",
+    "And if only the fools and the senseless would keep silent,",
+    "and the drunkards would keep a muzzle to their mouth [Ps 39:2],",
+    "or empty their pitcher into the trough [Gen 24:20] ⚠13,",
+    "then the waters of the sea of strife would dry up [Isa 19:5]!"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "verse",
+   "en": [
+    "Alas, that from the breast of deceit the world drinks its fill—",
+    "while the breasts of understanding are shriveled [Hos 9:14],"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "and the face of the rabble is like a slice of pomegranate [Song 4:3],",
+    "while the faces of the princes turn pale!"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "How can the world endure, on the day there arise",
+    "factions that dispute against righteousness,"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "who have robbed from Jeroboam the calves of",
+    "gold [1 Kings 12:28], and even from Omri his statutes [Mic 6:16],"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "and their tongue is a sword [Ps 57:5], and their hands",
+    "are full of blood [Isa 1:15] like the altar-basins [Zech 9:15]!"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "He has become the head—the man who devises evil,",
+    "who bears gall [Deut 29:17], the man of oppressions; ⚠14"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "there is no standing ground save for the whisperers,",
+    "or for the flattering tongues,"
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "and for the hostile man, who chooses royal",
+    "wine to give drink in vessels of gold [Esth 1:7]."
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "My soul, at seeing all that has befallen [Josh 2:23]—",
+    "its thoughts desire death."
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "Were not the fear of God before my face [Exod 20:17],",
+    "my own hands would strangle me;"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "for what desire is there any longer in life,",
+    "when the streams of understanding are dried up? ⚠15"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "The height of understanding is brought low, and folly",
+    "has seized the kingdom by flatteries [Dan 11:21]."
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "verse",
+   "en": [
+    "Why is it that the goodly cows—",
+    "the lean ones swallow them up [Gen 41:4]?"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "What has the intellect to do with lost sheep [Jer 50:6],",
+    "nursing ewes andmilch camels [Gen 32:16, Ps 78:71]?"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "verse",
+   "en": [
+    "How does the foolish man not keep silent, he who",
+    "stirs up strife [Prov 26:21] and girds himself with firebrands [Isa 50:11]?"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "verse",
+   "en": [
+    "If only the man who does not know would keep silent—",
+    "then all disputes would cease!"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard my poems and their replies,",
+    "his eyes brightened [1 Sam 14:27]",
+    "and his thoughts rejoiced,",
+    "and he said to those standing before him:",
+    "Have you seen a word fitly spoken [Prov 25:11]?",
+    "As I live, he scatters his jacinths and his rubies",
+    "as though he sucked the breasts of understanding,",
+    "and wisdom were his portion!",
+    "And behold, while distress is his nurse,",
+    "and he rises and walks outside upon his staff [Exod 21:19],",
+    "pained and faint [Lam 1:13],",
+    "and lacking for his soul all that it desires [Eccl 6:2]—",
+    "the mountains of understanding melt before him like wax [Ps 97:5],",
+    "and his lightnings light up the world [Ps 97:4], and he delights in the breasts of understanding [Isa 66:11]!",
+    "What then would he do if he had wheat of Minnith and pannag [Ezek 27:17]?",
+    "As I live, then he would do wonders in poetry,",
+    "and his right hand would teach us awesome things [Ps 45:5],",
+    "and his words would be words of prophecy! And I answered and said to my lord:",
+    "Let not the crown of my time say so;",
+    "for the rank of wealth and might was not created",
+    "for the need of men of wisdom,",
+    "just as crowns and robes were not created",
+    "save to cover the nakedness of fools;",
+    "for without wealth, strangling would be better for them [Job 7:15]!",
+    "And there is no need of wealth for him who sucks the breasts of understanding;",
+    "for when the neck is white, there is no need for a necklace. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "verse",
+   "en": [
+    "On the day there were scattered from my mouth jacinths of",
+    "understanding, as I sucked the breasts of wisdom,"
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "verse",
+   "en": [
+    "they said: If only this man would grow rich—",
+    "then he would lift himself up and leap forth like a lion [Num 23:24, Deut 33:22]!"
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "verse",
+   "en": [
+    "I answered: When the neck",
+    "is white, there is no need for a necklace!"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I see you today among those who cleave",
+    "to the Torah and to the testimonies and to the statutes,",
+    "whereas formerly you were the bearer of the standard of lovers,",
+    "pitching the tent of desire and setting up its curtains,",
+    "and harrowing the valleys after it [Job 39:10]!"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: You have spoken rightly, and the matters are ancient [1 Chr 4:22];",
+    "indeed, I have grown old and gray [1 Sam 12:2].",
+    "And if you prolong your days, you too will turn back from that from which I have turned back;",
+    "for I have taken thought to look to what shall be after me,",
+    "since the end has come to awake from the sleep of youth,",
+    "and to destroy the high places of young manhood,",
+    "and to remove the wheels of desire and vanity",
+    "from my thoughts and meditation—",
+    "and if not now, when [m. Avot 1:14]? And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "verse",
+   "en": [
+    "The end has come to awake from the sleep of",
+    "youth, and to destroy my high places,"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "and to remove the wheels of desire—",
+    "for if not now, when [m. Avot 1:14]?"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I adjure you by Him who forms the spirit of man within him [Zech 12:1]",
+    "to tell me what was the greatest wonder that you saw in the sea of desire while you were in it."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I will acknowledge my sin to you, and my iniquity I have not hid [Ps 32:5]:",
+    "the great wonder that I saw in it",
+    "is that I ruled over it,",
+    "and sank like lead in its mighty waters [Exod 15:10]—and yet escaped!"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "verse",
+   "en": [
+    "On the day I came out of the sea of desire,",
+    "they said: What wonder was seen in it?"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "verse",
+   "en": [
+    "I answered: The greatest wonder",
+    "is that I escaped from within it!"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Behold, I swear by my pride [Amos 8:7]",
+    "that I fear lest I drown in the sea of desire!",
+    "For I know that I am compounded of body and of soul,",
+    "and the soul is spiritual while the body is mire and mud [Isa 57:20];",
+    "and though the soul inclines after the intellect, the body goes after matter—",
+    "one lot for the LORD and one lot for Azazel [Lev 16:8]—",
+    "and the daughters of grace draw me as the lodestone draws iron [b. Sanhedrin 107b].",
+    "And wherewith shall I spend my silver and my gold,",
+    "and quench the desire of my heart,",
+    "if not in building myself a spacious house,",
+    "and wide [Jer 22:14] and honorable upper chambers,",
+    "and in the delights of the sons of men, lady and ladies [Eccl 2:8]? ⚠16"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Take heed and be quiet [Isa 7:4], O Prince, lest lusts send you back crushed and ashamed [Ps 74:21]!",
+    "And even if the floods of youth have lifted up their voice [Ps 93:3],",
+    "and the floods of the natural impulses have lifted up their pounding waves [Ps 93:3],",
+    "do not exchange the enduring for the perishing;",
+    "wave the hand of your intellect over the river of lusts in its scorching heat [Isa 11:15],",
+    "and let it rule from sea to sea [Ps 72:8]!",
+    "And do not trust in fools, even when folly is set in the high places [Eccl 10:6];",
+    "and spend your silver on matters of wisdom, and you will find in exchange for it the gold of the intellect."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "Draw near to a people of understanding [Isa 27:11] and turn aside from daughters of",
+    "grace, for the splendor of their majesty will swiftly perish."
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "From the delights of Time turn aside faithfully;",
+    "cleave only to the truth, and turn aside from guile."
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "verse",
+   "en": [
+    "Do not trust in foolish knaves,",
+    "even when folly is set in the high places [Eccl 10:6]."
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "Spend your silver on precious books—",
+    "you will find in exchange for it the gold of the intellect!"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And it belongs to the excellence of wisdom that she is the delight of souls,",
+    "and those who inherit her inherit two worlds,",
+    "and through her they become holy after death.",
+    "She is the ladder to ascend to the LORD and to His goodness [Hos 3:5],",
+    "upon which the angels of God ascend and descend [Gen 28:12];",
+    "and she is the one who gives power to the faint, and to him who has no might increases strength [Isa 40:29];",
+    "and a father has bequeathed to a son nothing better than wisdom."
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "Though fathers bequeath great wealth",
+    "to their sons, along with a lofty inheritance,"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "or build for them a tower of strength [Ps 61:4],",
+    "or a dwelling house within a walled city [Lev 25:29]—"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "verse",
+   "en": [
+    "give you to your sons prudence,",
+    "and to the youth knowledge and discretion [Prov 1:4];"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "for a father has bequeathed to a son",
+    "nothing more precious than wisdom!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "אטיף לך ליין ולשכר",
+   "note": "In Mic 2:11 the prophet mocks false prophets who 'preach of wine and strong drink'; Immanuel uses it to mean 'my preaching (riddle) is in exchange for wine and strong drink'."
+  },
+  "2": {
+   "he": "חזון נפרץ",
+   "note": "In 1 Sam 3:1 'no frequent vision'; here 'a vision (performance) breaking all bounds'."
+  },
+  "3": {
+   "he": "עת לפזר היום",
+   "note": "Echoing Eccl 3:5 ('a time to cast away') and Prov 11:24 ('there is one who scatters and yet increases'): spending money now to reap the inheritance tomorrow."
+  },
+  "4": {
+   "he": "תחת הכסף אביא זהב",
+   "note": "Isa 60:17 (slightly varied in order); Ephraim means that for every silver coin he spends on the tomb, he will get back gold from the estate."
+  },
+  "5": {
+   "he": "בחרבי ובקשתי",
+   "note": "Gen 48:22; the Targum renders this 'by my prayer and my supplication', which fits Ephraim's pious fraud."
+  },
+  "6": {
+   "he": "בין תנור וכירים",
+   "note": "A rabbinic phrase (e.g. m. Shabbat 3:1) used figuratively for leaving someone in a lowly, soot-blackened place."
+  },
+  "7": {
+   "he": "ארם צובה",
+   "note": "Biblical name (commonly identified with Aleppo in Syria), here used for a port on the way from Italy to Greece (Yarden suggests Ancona)."
+  },
+  "8": {
+   "he": "עובר לסוחר",
+   "note": "Gen 23:16 ('current money with the merchant'); here also a pun: 'passed over to the trader (who came and took it)'."
+  },
+  "9": {
+   "he": "ויעט אל השלל",
+   "note": "1 Sam 15:19; the elders use the phrase ironically—or from Daniel's point of view—since Ephraim's mourning was in fact a pouncing on the spoil."
+  },
+  "10": {
+   "he": "לבעציבה",
+   "note": "In Jer 44:19 'to portray her' (the Queen of Heaven); here used in the sense of 'to show grief over it'."
+  },
+  "11": {
+   "he": "וליחמנה במקלות",
+   "note": "In Gen 30:41 'that they might conceive among the rods'; here a pun: 'to warm my body with beatings of rods'."
+  },
+  "12": {
+   "he": "ואחות תובל קין",
+   "note": "Naamah (Gen 4:22), taken in midrashic and medieval tradition as the patroness of song and revelry."
+  },
+  "13": {
+   "he": "יערו כדם אל השקת",
+   "note": "Gen 24:20 ('she emptied her pitcher into the trough'); here a pun on כדם: 'their pitcher' or 'like blood' (i.e., if their blood were poured out)."
+  },
+  "14": {
+   "he": "היה אל ראש ... הפורה ראש",
+   "note": "Pun on ראש: 'head/chief' and 'gall/poisonous herb' (Deut 29:17)."
+  },
+  "15": {
+   "he": "שוקקות",
+   "note": "Meaning 'thirsty, dried up' (Isa 29:8), or 'raging/wandering'."
+  },
+  "16": {
+   "he": "שדה ושדות",
+   "note": "Eccl 2:8, an obscure phrase variously rendered 'concubines', 'chests/carriages', or 'cupbearers'."
+  }
+ }
+}

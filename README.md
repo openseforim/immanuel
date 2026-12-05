@@ -12,7 +12,8 @@ Immanuel ben Solomon of Rome (about 1261 to about 1335) wrote 28 *maḥberot* in
 |---|---|
 | 1 (the poet's ruin, the Prince, Time, his books, his wife) | Draft, 13-Nov-2026. 1,212 lines. Allusions not verified. 9 uncertain renderings. |
 | 2 (Tamar and Beriah) | Pilot, 13-Nov-2026. 350 lines. Allusions not verified. 8 uncertain renderings. |
-| 3–28 | Not started |
+| 3–20 | Machine translation, 05-Dec-2026: Gemini 4 Argon (Google, via OpenRouter), close and literal, one English line per Hebrew line; uncertain renderings marked ⚠ with notes. Bible references compared automatically with the verse (`data/refcheck/`); not yet reviewed line by line. |
+| 21–28 | Not started (the run was paused; the pieces will be run later) |
 
 ## Sources
 
@@ -37,6 +38,10 @@ More links are on the site.
 | `data/mahberet-NN.notes.json` | Notes for the uncertain renderings (⚠) |
 | `scripts/extract_hebrew.py` | Cuts one maḥberet from the dump and splits it into lines |
 | `scripts/build_page.py` | Checks the alignment and writes `docs/mahberet-NN.html` |
+| `scripts/mt_argon.py` | Machine translation by pieces (OpenRouter), with JSON repair and salvage of rejected answers |
+| `scripts/check_refs.py` | Compares each Bible reference with the Hebrew line (`data/refcheck/`) |
+| `scripts/publish_mt.py` | Assembles, checks and builds the finished maḥberot |
+| `data/mt/` | The model's answers, one file per piece, with cost |
 | `docs/` | The GitHub Pages site |
 | `notes/` | Working notes, including a verse attempt at the first sonnet |
 

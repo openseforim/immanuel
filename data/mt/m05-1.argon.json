@@ -1,0 +1,2206 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 186.7,
+ "cost": 0.370556,
+ "usage": {
+  "prompt_tokens": 22349,
+  "completion_tokens": 14058,
+  "total_tokens": 36407,
+  "cost": 0.370556,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.370556,
+   "upstream_inference_prompt_cost": 0.089396,
+   "upstream_inference_completions_cost": 0.28116
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "title_en": "The Fifth Maḥberet: The Similes",
+ "short_en": "A contest of epigrams and similes between Immanuel and the Prince on Purim.",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Immanuel the author said: I was with the Prince on the day of Purim,",
+    "with an assembly of nobles and princes,",
+    "and with them was a company of poets,",
+    "who had come from a distant land [Isa 39:3],",
+    "and their heart laughs at every fortress [Hab 1:10].",
+    "And we were in their eyes as grasshoppers [Num 13:33];",
+    "they considered our songs to be lustful songs [Ezek 33:32]. ⚠1",
+    "And the Prince said to me: Let us make a name for ourselves, as at this day [Jer 32:20, Neh 9:10],",
+    "so that all the poets may know that their speech is despised and lean,",
+    "and their intellect is lying down and raving [Isa 56:10],",
+    "and there is none to compare to us [Ps 40:6] in all the earth,",
+    "and we have broken a breach through the boundary of eloquence.",
+    "And this is the thing that we shall do: we shall speak on various subjects;",
+    "I shall speak first, and your words shall answer my words,",
+    "and each one of us shall mention his riddle.",
+    "Once we shall speak on the subject of the sluggard, and once on the subject of the drunkard,",
+    "and once we shall speak on the subject of the horned one [Dan 8:6], ⚠2",
+    "and once on the subject of the harlot who is at Enaim [Gen 38:21], ⚠3",
+    "and once we shall speak on the subject of the miser, and once on the subject of tallness,",
+    "and once on the subject of fear, and once on the subject of need,",
+    "and once on the subject of love and hatred,",
+    "and once on the subject of jealousy,",
+    "so that the sons of Asnah and the sons of Senaah [Ezra 2:50, 2:35] may know, ⚠4",
+    "and the people and their poets,",
+    "that they are naked [Gen 3:7],",
+    "and to us belong the hidden riddles,",
+    "and the lofty figures of eloquence",
+    "they have called by their own names upon the lands [Ps 49:12]."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Amen! Here I am, I shall gird up my loins [1 Kings 18:46],",
+    "and to go out to the battle line I shall stir up my thoughts,",
+    "and I shall bind my pearls around the neck [Prov 1:9, 3:3] of your words,",
+    "according to the pace of the work that is before me [Gen 33:14]."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the Prince said before the eyes of the elders and the nobles:",
+    "Hear now, you rebels! [Num 20:10] ⚠5",
+    "I have a lazy son;",
+    "like a servant he longs for the shade [Job 7:2],",
+    "and in whatever he sins, he excuses himself;",
+    "and I desire to disparage his deeds.",
+    "Is there a man here who will volunteer to answer regarding what I shall mention about him?",
+    "And I answered and said: Here I am, yearning to answer your sayings;",
+    "speak, even though you are Asaph!"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son, they call him with a voice of tumult like the noise of a camp [Ezek 1:24]."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: He is not dismayed by their voice, nor does he answer [Isa 31:4] their multitude. ⚠6"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son, in whatever he sins, he excuses himself."
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Even if the locust possesses all his trees and the fruit of his ground [Deut 28:42]."
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: If sleep is one-thirtieth of death,"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Death is one-sixtieth [b. Berakhot 57b] of your son's sleep."
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son falls into the pit [Isa 24:18] and despairs of coming up from it."
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Like the donkey that will be burned and will not flee from the fire."
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son is lazier than the sphere of Saturn."
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And of the weekdays he says: These are my Sabbaths."
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I say to my son's sleep: You have surpassed [Prov 31:29] everything."
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: For it is among the things that have no end."
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: These are the things that have no fixed measure: the corner of the field, the first-fruits, and the appearance-offering [m. Peah 1:1]."
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And your son's sleep is supreme above everything."
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son's sleep is an accidental death."
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: For it has a beginning, and it has no end."
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: If the end-time of the Messiah were dependent on the end of my son's sleep and his slumber,"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The Jews would already have despaired of his coming."
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son eats and is sated and grows fat [Deut 31:20],"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he is awake, but his heart is asleep [Song 5:2]."
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son sleeps until the fourth hour inside the shrouds,"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he says: All Israel are the sons of kings [b. Shabbat 67a]. ⚠7"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son sees the merchandise and its beauty,"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he says: Who will cross over for us to the other side of the sea? [Deut 30:13]"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son lacks a garment to wear and bread to eat [Gen 28:20],"
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he says: God has favored me, and I have everything [Gen 33:11]."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son—his joy is on festivals and appointed seasons,"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Because joy and rest ride in pairs [Isa 21:7]."
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son sees his wife given into the hand of a lover,"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he does not rescue the oppressed from the hand of the oppressor [Jer 21:12]."
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son's sleep is longer than the Day of Remembrance, ⚠8"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he keeps silent toward those who call him, even if they cry aloud with the throat [Isa 58:1]."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son says: I have slept; then I would be at rest [Job 3:13],"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And this was my portion from all my labor [Eccl 2:10]."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son says: If there is no sleep in Eden, the garden of God [Ezek 28:13],"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: My soul will not be fat in it."
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son sees the merchandise and its praises,"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he says: Who will go up for us to heaven, and take it? [Deut 30:12]"
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My son sees the lips of his beloved grow red as scarlet [Isa 1:18],"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he does not come to see the holy thing for a moment [Num 4:20]."
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The sages of truth have already tested,"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: That if they were to leave the sluggard in his sleep, they would find him dead."
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when we had finished describing the matter of laziness,",
+    "and we had mentioned madness and folly [Eccl 1:17] concerning it,",
+    "and the princes and the poets heard the words of the Prince and what I answered him,",
+    "the menwere amazed, each one to his neighbor [Isa 13:8, Gen 11:3].",
+    "And the Prince said to me: Behold now, I have taken it upon myself to speak [Gen 18:27];",
+    "you have helped me, O companion,",
+    "to disparage laziness.",
+    "And I have a brother, a master of madness,",
+    "and he is a drunken drinker [1 Kings 20:16].",
+    "Will you help me further to mention his disgrace?"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! I do not know how to flatter [Job 32:22].",
+    "Call, and I shall answer [Job 13:22],",
+    "and set me up as a target [Job 16:12, Lam 3:12] for the arrows of your words,",
+    "or let me speak, and answer me [Job 13:22]."
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Speak yourself, and I shall listen,",
+    "and to your sayings I shall be a responder."
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "prose",
+   "en": [
+    "And I said: Your brother, O Prince, drinks for his thirst the waves of the sea,"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: And he waves his hand over the River with his scorching wind [Isa 11:15]."
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "And I said: As I live, I do not speak lies about your brother,"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Indeed, I saw him praying at the time of hail: Do not forget the grapes! ⚠9"
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "And I said: There is no joy like seeing your brother defiling his mouth,"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: He is like one who lies down in the heart of the sea, and like one who lies down on the top of a mast [Prov 23:34]."
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "prose",
+   "en": [
+    "And I said: There is nothing so good in Time as seeing your brother drunk,"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: He drinks and forgets his poverty, and remembers his misery no more [Prov 31:7]."
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "prose",
+   "en": [
+    "And I said: Your brother, when he awakes from his wine [Gen 9:24]—"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: He says that a fire has broken out in his throat."
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "prose",
+   "en": [
+    "And I said: Your brother—wine makes him forget all his toil and all his father's house [Gen 41:51],"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: And had the Sea of Reeds been wine, we would not have needed the staff of Moses."
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "prose",
+   "en": [
+    "And I said: Your brother says: There is none upright among mankind [Mic 7:2],"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: Except those who drink from bowls of wine [Amos 6:6]."
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "prose",
+   "en": [
+    "And I said: The wise man is thirsty, and he goes out to the water [Exod 7:15],"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: While my brother is drunk, set on the earth, and his head reaches to heaven [Gen 28:12]."
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "prose",
+   "en": [
+    "And I said: Your brother says: Wine is the delight of the world, and its opposite!"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: And the land cannot be expiated for the wine that is spilled in it, except by the blood of him who spills it [Num 35:33]."
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "prose",
+   "en": [
+    "And I said: Your brother says: Would that in my life I might drink and be sated,"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: And in my death I might drown in the midst of wine!"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "prose",
+   "en": [
+    "When the princes heard our riddles, they were amazed,",
+    "and the poets feared and were terrified [Isa 44:8],",
+    "and their tongue cleaved to their palate [Ps 137:6]; they were weary of committing iniquity [Jer 9:4],",
+    "for that which had not been told them they saw [Isa 52:15].",
+    "And the Prince said: As I live, we shall speak of the eunuch",
+    "who has horns and hooves [Ps 69:32], ⚠10",
+    "and of his wife who grinds for another [Job 31:10],",
+    "and with my figures of eloquence I shall seek their faces."
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "prose",
+   "en": [
+    "And I said to the Prince: Begin,",
+    "for here I am, waiting to answer your sayings."
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so, they ask about her: Where is the harlot who was at Enaim? [Gen 38:21]"
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And her husband is the ram that you saw, the horned one [Dan 8:20, 8:6]."
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The generosity of So-and-so exceeds all generosities,"
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: For she gives herself freely to all, with her soul and with her body."
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so has gathered every base trait,"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And after her no one has whored [Ezek 16:34]. ⚠11"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How could So-and-so despair of lust,"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: When beneath her it is turned up as by fire [Job 28:5]?"
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so, if he were to gore with his horns,"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: No beasts could stand before him [Dan 8:4]."
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so, we have known him from yesterday and the day before as a goring ox [Exod 21:29],"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And his horns are the horns of a wild ox; with them he gores the peoples [Deut 33:17]."
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so, if he saw his horns, he would mourn,"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: For seventy thousand burden-bearers [1 Kings 5:29, 2 Chr 2:1] could not carry them."
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so is fifty years old and does not perform service [Num 8:25], ⚠12"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And his wife expounded: 'His horn shall be exalted in honor' [Ps 112:9]."
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so sits in the tent of study and in its dwellings,"
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And his wife studies: 'And you shall make its horns on its four corners' [Exod 27:2]."
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so is my threshed one and the son of my threshing floor [Isa 21:10], ⚠13"
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And her husband stole from the Song of Hannah: 'My horn is exalted' [1 Sam 2:1]."
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How fat and sleek So-and-so would be,"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: If his horns were horns of ivory [Ezek 27:15]!"
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so has a neighbor who dwells in the covert of his tent [Ps 27:5],"
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And he has horns from his hand [Hab 3:4]."
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The horns of So-and-so—had Zedekiah the son of Chenaanah seen them,"
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: He would have said to Ahab: With these you shall gore Aram until they are consumed [1 Kings 22:11]."
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so would be a man in the form of his face,"
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Were it not that there is a conspicuous horn between his eyes [Dan 8:5]."
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Concerning the horns of So-and-so the congregation says:"
+   ]
+  },
+  {
+   "b": 100,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: These are the horns that have scattered Judah [Zech 2:4]."
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so, if he came into the forest and passed among its trees,"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: He would be caught in the thicket by his horns [Gen 22:13]."
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so by her deeds justifies her husband,"
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: To fulfill: 'The horns of the righteous shall be exalted' [Ps 75:11]."
+   ]
+  },
+  {
+   "b": 105,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is the way of oxen to gore the peoples [Deut 33:17],"
+   ]
+  },
+  {
+   "b": 106,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: But So-and-so gores Lebanon and Sirion like a young wild ox [Ps 29:6]."
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so, if the he-goats saw his horns, they would bless him,"
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And if the rams met him, they would make him king!"
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when we had finished disparaging the horned one [Dan 8:6],",
+    "and his wife Gomer the daughter of Diblaim [Hos 1:3],",
+    "with figures of eloquence desirable to make one wise, and a delight to the eyes [Gen 3:6],",
+    "the mouth of the princes and the people was filled with laughter [Ps 126:2],",
+    "and they opened wide their mouths without measure [Isa 5:14] against the poets,",
+    "and the poets saw it, and trembled, and stood afar off [Exod 20:18]."
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me further: Shall we not speak about the miser?"
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Whoever is on the Lord's side, come to me! [Exod 32:26]"
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "prose",
+   "en": [
+    "And I said: The miser—everything that is inside him is unclean [Lev 11:33],"
+   ]
+  },
+  {
+   "b": 113,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: For he is afraid to relieve himself [Judg 3:24, 1 Sam 24:4] lest he become thirsty. ⚠14"
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "prose",
+   "en": [
+    "And I said: How abominable is the miser!"
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: For he fears to clear his bowels [b. Tamid 27b] lest he become hungry."
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when we had finished the matter of the miser,",
+    "the Prince said to me:",
+    "I have a tall, foolish neighbor [b. Niddah 25b],",
+    "who speaks rashly like the thrusts of a sword [Prov 12:18],",
+    "and here I am, directing my figures of eloquence against him to disparage him,",
+    "until he wraps himself with shame as with a robe [Ps 109:29]."
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Please, O Prince, begin, for here I am striking with the staff,",
+    "and from completing your words I shall not turn aside to the right or to the left [Deut 5:32]."
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of Og king of Bashan,"
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the sciences and their commentary."
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the vav of Vaizatha [Esth 9:9, b. Megillah 16b], ⚠15"
+   ]
+  },
+  {
+   "b": 121,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the gallows of Haman the son of Hammedatha [Esth 7:9, 8:5]."
+   ]
+  },
+  {
+   "b": 122,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the exile-end of the Jews,"
+   ]
+  },
+  {
+   "b": 123,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the days of the anxious."
+   ]
+  },
+  {
+   "b": 124,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the stories of women,"
+   ]
+  },
+  {
+   "b": 125,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of cypress trees."
+   ]
+  },
+  {
+   "b": 126,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the days of prisoners,"
+   ]
+  },
+  {
+   "b": 127,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the Day of Atonement."
+   ]
+  },
+  {
+   "b": 128,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the stature of the Anakim,"
+   ]
+  },
+  {
+   "b": 129,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the sigh of lovers."
+   ]
+  },
+  {
+   "b": 130,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the days of parting,"
+   ]
+  },
+  {
+   "b": 131,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the wings of the stork."
+   ]
+  },
+  {
+   "b": 132,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the treatises of Samuel ibn Tibbon,"
+   ]
+  },
+  {
+   "b": 133,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the days of famine."
+   ]
+  },
+  {
+   "b": 134,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the books of Rabbenu Saadia,"
+   ]
+  },
+  {
+   "b": 135,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the curses in Jeremiah."
+   ]
+  },
+  {
+   "b": 136,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the life of the World to Come,"
+   ]
+  },
+  {
+   "b": 137,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of knowing the Cause of all existing things."
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the shadows at the turn of the day,"
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the term of prisoners hoping for ransom."
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the tower of the Generation of the Dispersion [m. Sanhedrin 10:3],"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the days of worry."
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the days of Methuselah,"
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the Salt Sea."
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The length of So-and-so is the length of the fast of the fourth month [Zech 8:19], ⚠16"
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The length of the ninth sphere."
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I have a wife who is very fearful,",
+    "and I desire to describe fear on her account."
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, I shall not hide my eyes from doing your desire;",
+    "I shall begin, and you shall complete."
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "prose",
+   "en": [
+    "And I said: So-and-so is fearful with the fear of a woman sitting on the birthstool,"
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: The fear of the ship that was about to break up [Jonah 1:4]."
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "prose",
+   "en": [
+    "And I said: The fear of a man who speaks before a king,"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: The fear of the adulteress lest she conceive."
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "prose",
+   "en": [
+    "And I said: The fear of the Hebrew before the Christian,"
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: The fear of the serpent before the theriac. ⚠17"
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "prose",
+   "en": [
+    "And I said: The fear of the hawk upon the dove,"
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: The fear of the wind upon the men of the ship."
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "prose",
+   "en": [
+    "And I said: The fear of the lamb before the wolves,"
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: The fear of the hare before the dogs."
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "prose",
+   "en": [
+    "And I said: The fear of Isaac at the time of the Binding,"
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "prose",
+   "en": [
+    "And the Prince answered: The fear of the sinning soul that goes up onto the pyre."
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I have a friend, and he is in need of me,",
+    "and I wish to describe need on his account in my parables."
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Take up now, O Prince, your parables and your songs,",
+    "and I shall come after you and confirm your words [1 Kings 1:14]."
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so is in need of me with the need of the wife for the husband,"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The need of the bare foot for the shoe."
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The need of the horse for the whip,"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The need of the ship for the oar."
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The need of the sick man for the bed,"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The need of the borrower for the Sabbatical year."
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The need of the ship for the captain,"
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The need of the pierced servant for the Jubilee [Exod 21:6, b. Qiddushin 21b]."
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The need of the dream for the interpretation,"
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The need of Abraham for Ephron."
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The need of the dead man for the grave,"
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The need of the hungry man for grain."
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I have a servant, and I hate him,",
+    "and were it not for the fear of my God, I would have killed him to my face.",
+    "You shall describe hatred,",
+    "and behold, my reply comes after you."
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "prose",
+   "en": [
+    "And I said: So-and-so, I hate him with the hatred of the weak man for dizziness,"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the spider for the fly."
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of lovers for the moon,"
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the sluggard for the rising sun."
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the stomach for fat,"
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the wolf for the dog."
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the rich man for the poor man,"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the fornicator for a slanderous man."
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the drunkard for the Nazirite,"
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the Ishmaelite for the pig."
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the scabby man for flies,"
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the miser for the generous."
+   ]
+  },
+  {
+   "b": 187,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of water for fire,"
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the diligent man for the despairing."
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the woman for one who is crushed or maimed [Lev 22:24],"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the divorced woman for a bill of divorce [Deut 24:1]."
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the donkey for the vintage,"
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the sluggard for the time of the harvest."
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the prisoner for the fetter,"
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the thief for the rope."
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the mouse for scorpions,"
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of wine for the sorrowful."
+   ]
+  },
+  {
+   "b": 197,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the nose for dung,"
+   ]
+  },
+  {
+   "b": 198,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of mourners for those who pluck to the sound of the harp [Amos 6:5]."
+   ]
+  },
+  {
+   "b": 199,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the naked man for winter,"
+   ]
+  },
+  {
+   "b": 200,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of one who walks in the scorching heat for his many garments."
+   ]
+  },
+  {
+   "b": 201,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the ugly woman for the mirror,"
+   ]
+  },
+  {
+   "b": 202,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the wayward man for the words of prophecy."
+   ]
+  },
+  {
+   "b": 203,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the woman for the eunuch,"
+   ]
+  },
+  {
+   "b": 204,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the ox for the tenant farmer, and of the head for asplit-bean poultice. ⚠18"
+   ]
+  },
+  {
+   "b": 205,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the lover for the woman who resists,"
+   ]
+  },
+  {
+   "b": 206,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the Feast of Unleavened Bread for leavened food."
+   ]
+  },
+  {
+   "b": 207,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the ox for the goad,"
+   ]
+  },
+  {
+   "b": 208,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the ignoramus for a rabbi [b. Pesahim 49b]."
+   ]
+  },
+  {
+   "b": 209,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the glutton and drunkard [Deut 21:20] for fasts,"
+   ]
+  },
+  {
+   "b": 210,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the melancholic for dreams."
+   ]
+  },
+  {
+   "b": 211,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the poor man for a daughter,"
+   ]
+  },
+  {
+   "b": 212,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of lice for the sun and the Sabbath. ⚠19"
+   ]
+  },
+  {
+   "b": 213,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the honorable man for the rabble [Job 30:12],"
+   ]
+  },
+  {
+   "b": 214,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the fish for the hook."
+   ]
+  },
+  {
+   "b": 215,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the noble man for the churl,"
+   ]
+  },
+  {
+   "b": 216,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the wicked for Mount Ebal [Deut 27:13]."
+   ]
+  },
+  {
+   "b": 217,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the scabby man for salted tunny,"
+   ]
+  },
+  {
+   "b": 218,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of Abraham for one who breaks the covenant."
+   ]
+  },
+  {
+   "b": 219,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the cat for mice,"
+   ]
+  },
+  {
+   "b": 220,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of graceful daughters for the sons of Nazirites."
+   ]
+  },
+  {
+   "b": 221,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of the wise for a hollow [Job 11:12] and empty man,"
+   ]
+  },
+  {
+   "b": 222,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of boys for washing the head and the comb."
+   ]
+  },
+  {
+   "b": 223,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of young women for men of gray hair,"
+   ]
+  },
+  {
+   "b": 224,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of men of counsel for those who spread a bad report."
+   ]
+  },
+  {
+   "b": 225,
+   "kind": "prose",
+   "en": [
+    "And I said: The hatred of roosters for the Day of Trumpeting [Num 29:1], ⚠20"
+   ]
+  },
+  {
+   "b": 226,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The hatred of the servant and the pupil for the rod and the strap."
+   ]
+  },
+  {
+   "b": 227,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: As I live, by this you shall be tested [Gen 42:15],",
+    "whether you will find favor in the eyes of the poets:",
+    "I shall describe love in my parables,",
+    "and you shall reply to me to describe hatred."
+   ]
+  },
+  {
+   "b": 228,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let all your needs be upon me! [Judg 19:20]"
+   ]
+  },
+  {
+   "b": 229,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the father for the son,"
+   ]
+  },
+  {
+   "b": 230,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the tailor for the hunchback."
+   ]
+  },
+  {
+   "b": 231,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the sluggard for sleep,"
+   ]
+  },
+  {
+   "b": 232,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the young man for the old woman."
+   ]
+  },
+  {
+   "b": 233,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the Ishmaelites for oil,"
+   ]
+  },
+  {
+   "b": 234,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of old men for going up the mountain."
+   ]
+  },
+  {
+   "b": 235,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of man for seeing a wonder,"
+   ]
+  },
+  {
+   "b": 236,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the prisoner for a prison house."
+   ]
+  },
+  {
+   "b": 237,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of a man for wealth,"
+   ]
+  },
+  {
+   "b": 238,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the deceiver for uprightness."
+   ]
+  },
+  {
+   "b": 239,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the tippler for wine,"
+   ]
+  },
+  {
+   "b": 240,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the pious for weapons of war."
+   ]
+  },
+  {
+   "b": 241,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the beloved woman for her lover,"
+   ]
+  },
+  {
+   "b": 242,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of fools for Torah and for testimony [Isa 8:20]."
+   ]
+  },
+  {
+   "b": 243,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the bald man for the hat,"
+   ]
+  },
+  {
+   "b": 244,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the owner of grain for plenty."
+   ]
+  },
+  {
+   "b": 245,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the drunkard for Purim,"
+   ]
+  },
+  {
+   "b": 246,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the glutton and drunkard [Deut 21:20] for the Day of Atonement."
+   ]
+  },
+  {
+   "b": 247,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the woman for her daughter,"
+   ]
+  },
+  {
+   "b": 248,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the daughter-in-law for her mother-in-law [Mic 7:6]."
+   ]
+  },
+  {
+   "b": 249,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The love of the fox for going up into the breaches [Ezek 13:5],"
+   ]
+  },
+  {
+   "b": 250,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The hatred of the barefoot man for the mud of the streets [Zech 9:3, Ps 18:43]."
+   ]
+  },
+  {
+   "b": 251,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I have a female neighbor who puts the sun to shame [Isa 24:23] with her radiance,",
+    "while her husband is gloom of anguish and darkness [Isa 8:22];",
+    "let us speak of the two of them after the manner of the case,",
+    "and let us speak good of the good, and bad of the bad."
+   ]
+  },
+  {
+   "b": 252,
+   "kind": "prose",
+   "en": [
+    "And I said to the Prince: Here I am,",
+    "and incline me to whatever you desire."
+   ]
+  },
+  {
+   "b": 253,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so puts the moon to shame [Isa 24:23], while her husband is like an antelope in a net [Isa 51:20],"
+   ]
+  },
+  {
+   "b": 254,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: And in the two of them is the vision of the evening and the morning that was told [Dan 8:26]."
+   ]
+  },
+  {
+   "b": 255,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so is the work of the hands of a master craftsman [Song 7:2],"
+   ]
+  },
+  {
+   "b": 256,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: While her husband—charcoal would make no mark on him."
+   ]
+  },
+  {
+   "b": 257,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so would not be recognized among the angels if she mingled with them,"
+   ]
+  },
+  {
+   "b": 258,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: While her husband, if he had wings, we would take him for a raven."
+   ]
+  },
+  {
+   "b": 259,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so—they would not despise one who gave his soul and his substance for her love [Song 8:7],"
+   ]
+  },
+  {
+   "b": 260,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: While her husband—they say about him: The labor of Egypt, and the merchandise of Cush! [Isa 45:14]"
+   ]
+  },
+  {
+   "b": 261,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I almost made warp and woof [Lev 13:48], ⚠21"
+   ]
+  },
+  {
+   "b": 262,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Upon seeing that the lady is day and her husband is evening."
+   ]
+  },
+  {
+   "b": 263,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I almost made woof and warp,"
+   ]
+  },
+  {
+   "b": 264,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Upon seeing that the lady is wise and her husband is a simpleton."
+   ]
+  },
+  {
+   "b": 265,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I have a companion whose company is pleasant to me,",
+    "and my heart burns with his love.",
+    "And now let us compare the sweetness of companionship,",
+    "for which solid gold cannot be given in exchange, nor silver be weighed as its price [Job 28:15]."
+   ]
+  },
+  {
+   "b": 266,
+   "kind": "prose",
+   "en": [
+    "And I said to the Prince: Put forth your riddle, that I may hear it [Judg 14:13],",
+    "and I shall set my answers in order and answer it."
+   ]
+  },
+  {
+   "b": 267,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The sweetness of honeycomb and butter,"
+   ]
+  },
+  {
+   "b": 268,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The sweetness of the lips of the comely woman."
+   ]
+  },
+  {
+   "b": 269,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The sweetness of a lover with his beloved,"
+   ]
+  },
+  {
+   "b": 270,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The sweetness of seeing Sisera with the tent peg in his temple [Judg 4:21, 4:22]."
+   ]
+  },
+  {
+   "b": 271,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The sweetness of cold water to a faint soul [Prov 25:25],"
+   ]
+  },
+  {
+   "b": 272,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The sweetness of the company of the beautiful woman."
+   ]
+  },
+  {
+   "b": 273,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I know that all the men who see our virtues",
+    "are jealous of us;",
+    "and now let us describe jealousy."
+   ]
+  },
+  {
+   "b": 274,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Put forth your riddle [Judg 14:13], and behold, my figure of eloquence comes after it."
+   ]
+  },
+  {
+   "b": 275,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The jealousy of the virgin toward the married woman,"
+   ]
+  },
+  {
+   "b": 276,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The jealousy of the ugly woman toward the comely woman."
+   ]
+  },
+  {
+   "b": 277,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The jealousy of the sick man toward the healthy man,"
+   ]
+  },
+  {
+   "b": 278,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The jealousy of the hungry man toward one who slaughters an ox and a fatling [Isa 1:11, 1 Kings 1:19]."
+   ]
+  },
+  {
+   "b": 279,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The jealousy of the ignoramus toward the rabbis,"
+   ]
+  },
+  {
+   "b": 280,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The jealousy of the barren woman toward the mother of many children [1 Sam 2:5]."
+   ]
+  },
+  {
+   "b": 281,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The jealousy of the wife of the simpleton toward the wife of a man of many deeds [2 Sam 23:20],"
+   ]
+  },
+  {
+   "b": 282,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The jealousy of the wife of the weak man toward the wife of one who marshals strength [Eccl 10:10]. ⚠22"
+   ]
+  },
+  {
+   "b": 283,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the princes heard the pleasantness of our parables,",
+    "they fled at our voice [Num 16:34],",
+    "and our electrum-flames [Ezek 1:4] almost burned them.",
+    "And the rest of the people and the princes,",
+    "and the prefects and the nobles [Neh 4:8],",
+    "said: This day we have seen awesome things,",
+    "and we have heard wonderful things;",
+    "these are nothing other than words of prophecy!",
+    "And they blessed us in the name of the Lord of Hosts.",
+    "And afterward the congregations parted,",
+    "speaking only of our praised riddles;",
+    "and I went with the Prince to his camping place,",
+    "and all the people went each man to his house [1 Sam 10:25, 1 Kings 12:24]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "שירי עגבים",
+   "note": "In Ezek 33:32, a pleasant love song; in medieval usage, also jesting or erotic verse."
+  },
+  "2": {
+   "he": "בעל הקרנים",
+   "note": "Literally 'the possessor of the two horns' (Dan 8:6); in medieval usage, the cuckold."
+  },
+  "3": {
+   "he": "בעינים",
+   "note": "In Gen 38:21, the place-name Enaim; also 'openly, before the eyes'."
+  },
+  "4": {
+   "he": "בני אסנה ובני סנאה",
+   "note": "Biblical family names chosen for their play on the root שנא ('hate') in the preceding line."
+  },
+  "5": {
+   "he": "המורים",
+   "note": "In Num 20:10 'you rebels'; also 'the teachers/instructors'."
+  },
+  "6": {
+   "he": "לא יענה",
+   "note": "In Isa 31:4 'is not cowed/humbled'; here used in the sense 'does not answer'."
+  },
+  "7": {
+   "he": "עד שעה רביעית ... בני מלכים",
+   "note": "Playing on m. Berakhot 1:2, where sleeping until the third hour is the way of kings, and b. Shabbat 67a ('All Israel are the sons of kings'), while 'shrouds' (תכריכים) stands for bedsheets."
+  },
+  "8": {
+   "he": "יום הזכרון",
+   "note": "Rosh Hashanah, whose liturgy is exceptionally long; also recalls the 'long day' of Rosh Hashanah (אריכתא)."
+  },
+  "9": {
+   "he": "אל תשכח ענבים",
+   "note": "He prays that the hail destroy the water-sources or grain, or else that it spare the grapes, or rather that the hail itself not forget to strike the water, or conversely that God not forget to spare the grapes."
+  },
+  "10": {
+   "he": "מקרין מפריס",
+   "note": "In Ps 69:32 'that has horns and hooves'; here meaning a cuckold."
+  },
+  "11": {
+   "he": "ואחריה לא זנה",
+   "note": "In Ezek 16:34 'none solicited you to play the harlot'; here 'after her, no harlotry can surpass hers'."
+  },
+  "12": {
+   "he": "ולא יעבד",
+   "note": "In Num 8:25, retiring from Levitical service at fifty; here, failing to perform his marital duty."
+  },
+  "13": {
+   "he": "מדשתי ובן גרני",
+   "note": "In Isa 21:10, Israel crushed like grain; here, sexual double entendre ('trodden/threshed by all')."
+  },
+  "14": {
+   "he": "להסך את רגליו",
+   "note": "Biblical euphemism for relieving oneself (here, urinating)."
+  },
+  "15": {
+   "he": "וו ויזתא",
+   "note": "In Torah scrolls and Esther scrolls, the letter vav in the name Vaizatha (Esth 9:9) is written elongated."
+  },
+  "16": {
+   "he": "צום הרביעי",
+   "note": "The Fast of the Seventeenth of Tammuz, falling in midsummer when the days are longest."
+  },
+  "17": {
+   "he": "הצרי",
+   "note": "Biblical 'balm' (Gen 37:25); in medieval Hebrew, theriac, the antidote made from and used against snake venom."
+  },
+  "18": {
+   "he": "והראש לגריס",
+   "note": "Probably referring to a painful poultice applied to the scalp for scabs or ringworm."
+  },
+  "19": {
+   "he": "לשמש ושבת",
+   "note": "In the sun one searches garments for lice; on the Sabbath one puts on clean clothes (though killing lice on the Sabbath is forbidden, b. Shabbat 12a)."
+  },
+  "20": {
+   "he": "ליום התרועה",
+   "note": "Rosh Hashanah, on the eve of which (or before Yom Kippur) roosters are slaughtered for the Kapparot ritual."
+  },
+  "21": {
+   "he": "שתי וערב",
+   "note": "Warp and woof (forming a cross), i.e., 'I almost crossed myself / converted to Christianity' in astonishment (and reversed in 263.1)."
+  },
+  "22": {
+   "he": "רב פעלים ... מגבר חילים",
+   "note": "Double entendre for sexual vigor."
+  }
+ }
+}

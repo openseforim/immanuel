@@ -1,0 +1,751 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 120.4,
+ "cost": 0.192968,
+ "usage": {
+  "prompt_tokens": 12832,
+  "completion_tokens": 7082,
+  "total_tokens": 19914,
+  "cost": 0.192968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.192968,
+   "upstream_inference_prompt_cost": 0.051328,
+   "upstream_inference_completions_cost": 0.14164
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "blocks": [
+  {
+   "b": 137,
+   "kind": "prose",
+   "en": [
+    "And what caused those fools",
+    "to hold my rank low in their eyes",
+    "was their seeing the bundles of their money in their sacks [Gen 42:35],",
+    "while they saw my sack empty,",
+    "empty, and void, and waste [Nah 2:11],",
+    "and my soul craving [Isa 29:8].",
+    "And the sage said: The lack of wealth conceals an abundance of uprightness,",
+    "and likewise folly—wealth conceals it. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "verse",
+   "en": [
+    "The sage said: There is a lack",
+    "of wealth that conceals an abundance of uprightness,"
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "verse",
+   "en": [
+    "so too there is folly with madness",
+    "that an abundance of wealth conceals."
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "prose",
+   "en": [
+    "And the fools forgot that they did not acquire wealth by their own intelligence;",
+    "rather, it is a wheel that revolves in the world [b. Shabbat 151b].",
+    "And even if the diligent man acts diligently,",
+    "and trembles and runs to acquire wealth,",
+    "he will not succeed in his deed,",
+    "and the way of understanding will not avail him;",
+    "while wealth will reach easily the hand of a wayward man,",
+    "with madness and with blindness and with astonishment of heart [Deut 28:28]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "verse",
+   "en": [
+    "Why do you act diligently, O diligent man—when I see Time",
+    "shine the face of his grace upon stranger and offshoot [Lev 25:47]?"
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "verse",
+   "en": [
+    "If the decree comes down from above—",
+    "if so, the diligence of men is a lie!"
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "prose",
+   "en": [
+    "And the sages in their intelligence compared",
+    "this world to a ladder:",
+    "this one goes down it and that one goes up,",
+    "this one is at ease and that one goes into exile,",
+    "this one is honored and that one is lightly esteemed;",
+    "and its happenings thrust with side and with shoulder [Ezek 34:21].",
+    "Add year to year, let the festivals come round [Isa 29:1],",
+    "and the refuge of lies and the hiding place, waters shall sweep away [Isa 28:17];",
+    "and its men, at his word, shall be pursued like the whirlwind,",
+    "like a garment he shall change them, and they shall pass away [Ps 102:27]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "verse",
+   "en": [
+    "See the happenings of treacherous Time,",
+    "O frail mortal, and be amazed,"
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "verse",
+   "en": [
+    "and a matter hidden from you",
+    "I uncover to your ear [1 Sam 20:12],"
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "verse",
+   "en": [
+    "its details I shall not expound, for",
+    "my time would be spent before recounting it:"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "verse",
+   "en": [
+    "Time will pour out distress upon you",
+    "and withhold the good from you,"
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "verse",
+   "en": [
+    "and its men pass away day by day,",
+    "and man wears out like a garment [Isa 51:6],"
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "verse",
+   "en": [
+    "and who shall become poor, and who shall become rich [b. Rosh Hashanah 16b],",
+    "and who shall go down, and who shall go up,"
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "and who a king, and who a wanderer,",
+    "and who honored, and who lightly esteemed,"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "and who exalted, and who needy,",
+    "and who at ease, and who in exile,"
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "and who torn by beasts, and who burned,",
+    "and who stoned, and who hanged—"
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "verse",
+   "en": [
+    "a few in number I have written them for you,",
+    "and there is yet more besides these!"
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "prose",
+   "en": [
+    "And Solomon said in his wisdom once and twice:",
+    "To everything there is a season, and a time to every purpose under the heaven [Eccl 3:1].",
+    "And therefore, he who fears the word of the Lord among His servants [Exod 9:20]",
+    "will cleanse his path [Ps 119:9] and make straight his deeds,",
+    "and for the cause of truth and meekness and righteousness [Ps 45:5] he will watch,",
+    "and his deeds he will seek out and examine;",
+    "for Time sets the faces of the flock toward the streaked [Gen 30:40],",
+    "and under his glory a burning shall be kindled [Isa 10:16],",
+    "tearing the arm, yea, the crown of the head [Deut 33:20],",
+    "for there is a time to mourn, and a time to dance [Eccl 3:4]."
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "verse",
+   "en": [
+    "See, O gazelle, a season and a time,",
+    "and for the cause of truth keep watch;"
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "verse",
+   "en": [
+    "there is a season and a time for every creature,",
+    "and a time to mourn and a time to dance [Eccl 3:4]."
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I had finished speaking",
+    "and composing the poems of my exultation,",
+    "that the Prince said: You have made known to me how your soul has long been sated [Ps 123:4] with sorrows,",
+    "and with hearing the scorn of those who are at ease,",
+    "and the contempt of the proud [Ps 123:4], who did not show favor to your rank.",
+    "And now make known to me whether you found a generous man in the generation",
+    "who would wall up the breach of Time [Ezek 22:30]? And I answered and said: I met one who rejoices and does righteousness [Isa 64:4],",
+    "a generous man who repairs the breach [2 Kings 12:8],",
+    "blameless in his generations [Gen 6:9];",
+    "the gifts of his rains drop like rain [Deut 32:2],",
+    "and he distilled upon me of the dew of his generosities,",
+    "and I ate in his house choice fishes",
+    "and good kids of the goats [Gen 27:9],",
+    "and I composed sweet poems about them. And the Prince my lord said:",
+    "How was the matter, my son [1 Sam 4:16]?"
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: There was in my city an honorable man,",
+    "and to give generously was not hard for him—",
+    "a king served for his generosity,",
+    "and I thought that all generosity would perish at his death.",
+    "And it fell on a day [2 Kings 4:8] that he found me burning in the fire of sorrows,",
+    "and rebuking all the delights of Time,",
+    "for the sea of hardships was growing more and more tempestuous [Jonah 1:11].",
+    "And the man said to me: What do you see,",
+    "that you stand today gazing in wonder [Gen 24:21]?"
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! I stood trembling [Dan 10:11],",
+    "for today I have not dined,",
+    "and I wept and mourned,",
+    "for I saw great fishes and I desired to sit in their shade [Song 2:3],",
+    "and if I do not eat of them—behold, I perish, I am lost [Num 17:27]!",
+    "And the man said: By my life! If you vow to compose joyous poems about them,",
+    "the fishes and two kids of the goats [Gen 27:9] shall be yours.",
+    "Then I said: It is time to make rhymes!",
+    "Then I went with the man to the court of the garden of the palace [Esth 1:5],",
+    "and he showed me a great fish, fit for Saul and Jonathan,",
+    "and when I saw it I thought it to be Leviathan,",
+    "and I said to my heart: I consider myself today a bridegroom!",
+    "And I said to the honorable man: If you make for me sweet delicacies [Gen 27:4],",
+    "I will compose today poems hewn from the rock of intelligence.",
+    "And the man said: Be ready, and prepare [Ezek 38:7] the poems for yourself,",
+    "for the delicacies will be delightful and precious.",
+    "And it came to pass, when the time of the meal arrived,",
+    "we sat down, I and the honorable man, the prince of testimony."
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "prose",
+   "en": [
+    "And the prince said: Let them bring the pleasant lambs,",
+    "and bring near the delicacies [Gen 27:4],",
+    "and let us brace our bones with them [Isa 58:11],",
+    "for the lamb is worthy of the height of praises,",
+    "and therefore God set it first among the constellations of the zodiac. ⚠1"
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, my lord! My soul melts away for grief [Ps 119:28],",
+    "and there is no remedy like fish for worry, ⚠2",
+    "for the one word falls upon the other word [Gen. Rab. 18:4],",
+    "and foolish were those who say: Aries is first. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "verse",
+   "en": [
+    "Set, O beloved, over against worry, a fish,",
+    "for it alone is healing unto the sorrowful."
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "verse",
+   "en": [
+    "How brutish were those who say: Aries",
+    "is first of the constellations, and not Pisces! ⚠3"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "prose",
+   "en": [
+    "And the man said: By your life! The scholars of astronomy have already agreed,",
+    "and throughout all the tribes of Israel it is made known as a sure thing,",
+    "that the standard of Aries sets forward first [Num 10:14]",
+    "and the standard of Pisces last.",
+    "And behold, I swear that no fish shall come before us",
+    "until in your wisdom you show us",
+    "the superiority of Pisces over Aries;",
+    "and if you reveal this secret,",
+    "I have wherewith to cause those who love me to inherit substance, and I will fill their treasuries [Prov 8:21].",
+    "And I answered and said: Know, my lord, that Aries has no advantage",
+    "by reason of its being first of the constellations and Pisces last;",
+    "for because of the high rank of Pisces and its delicate stars,",
+    "it was placed at the rear as the rearward of all the camps [Num 10:25].",
+    "Joined to this is the fact that the stars—though they be as numerous as the sand—",
+    "the stars that are in the twelve constellations praise the name of God in a dance [Ps 149:3];",
+    "for going round and round, the constellations go [Eccl 1:6]",
+    "by day and by night,",
+    "in the likeness of men who dance in dances.",
+    "And it is the way of men of the dance to wheel around like the constellations,",
+    "and in the dance the last is the most beloved. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "verse",
+   "en": [
+    "The Everlasting God set the constellations",
+    "like the likeness of a dance going round and round,"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "verse",
+   "en": [
+    "therefore Pisces was set last,",
+    "for in the dance the last is the most beloved."
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "prose",
+   "en": [
+    "And the man said: You have spoken well in what you have said [Deut 5:25],",
+    "and behold, I fulfill the word that you have decreed [Job 22:28].",
+    "And he commanded to bring the fishes first,",
+    "and we were eating and drinking and keeping festival [1 Sam 30:16].",
+    "And after the fishes they brought the roasted lambs, dripping liquid myrrh [Song 5:5],",
+    "as though plucked from the lilies,",
+    "or snatched from the lips of the graceful does,",
+    "and sweeter than honey and the drippings of the honeycomb [Ps 19:11].",
+    "And the spiced confections and all kinds were upon the table like stones,",
+    "and they gave drink in vessels of gold, the vessels being diverse one from another [Esth 1:7],",
+    "and royal wine in abundance [Esth 1:7],",
+    "sweet to the soul [Prov 16:24] and pleasant to the palate.",
+    "And we ate and drank until we could not tell east from west.",
+    "And I said: I have enough [Gen 33:9];",
+    "blessed be the Lord my Rock, who trains my hands for battle [Ps 144:1]!",
+    "And the man said: Cursed be the man who is not drunk today,",
+    "until he cannot distinguish between a lethekh and a kor,",
+    "and utters 'Observe' and 'Remember' in a single utterance [b. Rosh Hashanah 27a],",
+    "and cannot distinguish between the door of hope and the valley of Achor [Hos 2:17],",
+    "so that we may remember this day all the days of our lives!",
+    "And I said to the man: If you exempt me today from reciting another poem,",
+    "I shall say: Blessed be the Lord, for I have become rich [Zech 11:5]!",
+    "For after I have become drunk,",
+    "I will no longer remember how to compose a poem.",
+    "And the man said: You have composed two poems—and how will you keep silent from poetry?",
+    "Have you not already taught us: 'And a threefold cord is not quickly broken' [Eccl 4:12]?",
+    "And therefore compose a third poem,",
+    "and weigh it in your balances,",
+    "and after this set your face to getting drunk",
+    "until your head grows heavy upon you.",
+    "And I arose and did the commandment of the honorable man."
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "verse",
+   "en": [
+    "Sweet to my palate were lambs and fishes",
+    "that the hands of the hosts set in order before me."
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "verse",
+   "en": [
+    "In Time they are manna to their taste, and behold, I",
+    "give thanks to the Holy One, the Lord of hosts,"
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "verse",
+   "en": [
+    "when He sets Aries at the head of all His troops,",
+    "and Pisces as the rearward of all the hosts. ⚠4"
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I had completed the song,",
+    "we went and sat in the cool upper chamber [Judg 3:20],",
+    "and there was set before us a table of carved work,",
+    "and full cups and bowls [Jer 35:5],",
+    "and I was full of delights,",
+    "and we executed judgments upon the wine.",
+    "And when I came to rise, I found my belly a heap of wheat [Song 7:3],",
+    "and I could not rise, as though I were bound in the tresses [Song 7:6].",
+    "And the man also assayed to rise,",
+    "and when he saw that he could not, and that all the living things on earth could not raise him up,",
+    "he said: The Lord has delivered me into hands from which I am not able to rise up [Lam 1:14],",
+    "for my head goes hither and thither,",
+    "and the wine from on high has sent fire into my bones, and it prevails against them [Lam 1:13].",
+    "And I answered and said: Behold, I swear by the life of Nahor",
+    "that I long to drink the waters of the Shihor [Jer 2:18],",
+    "for the wine put forth its hand by the hole [Song 5:4],",
+    "and spread a net for my feet, it turned me back [Lam 1:13],",
+    "and I cannot tell white from black.",
+    "And when the men of the house saw the mighty hand of drunkenness,",
+    "they made in the house a still small voice [1 Kings 19:12],",
+    "and a deep sleep fell upon us [Gen 2:21] and we slept a deep sleep,",
+    "until the sun turned to set along the way of its border,",
+    "and the drunkenness was over and gone [Song 2:11].",
+    "And I stayed three days with the honorable man, the joy of my gladness [Ps 43:4],",
+    "and this was my portion from all my labor [Eccl 2:10]."
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Generous was the honorable man,",
+    "and with a good dowry he endowed you [Gen 30:20].",
+    "And now, did the ladies resemble him in generosity?"
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By my life, they gathered together with generosity",
+    "all sweetness and all esteem;",
+    "for they stood to minister to me with fair faces",
+    "and with bared arms,",
+    "like betrothed maidservants [Lev 19:20],",
+    "as perfumers and as cooks and as bakers [1 Sam 8:13],",
+    "and they did not cease from preparing the sick-fare and making heart-cakes [2 Sam 13:6],",
+    "and the couches were decked with striped linen of Egypt [Prov 7:16].",
+    "And they wept at my parting once and twice,",
+    "as though the windows of the heavens were opened [Gen 7:11].",
+    "They said: How long, O prince, will you take us captive?",
+    "Behold, your wandering will rend the enclosure of our heart [Hos 13:8]! And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "'Where are the encampments of your heart?'—friends ask,"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "verse",
+   "en": [
+    "and I answer them: In Camerino!"
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "verse",
+   "en": [
+    "There is the desire of the soul, and there we gathered [Song 5:1]"
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "verse",
+   "en": [
+    "myrrh and aloes, with all the chief spices [Song 4:14] that were exalted."
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "verse",
+   "en": [
+    "There prisoners were redeemed from death,"
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "verse",
+   "en": [
+    "there we truly strove with God [Gen 32:29],"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "verse",
+   "en": [
+    "with two cakes of manna, of which we ate [2 Sam 13:6]"
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "verse",
+   "en": [
+    "with graceful does who cried aloud for the majesty of the Lord [Isa 24:14]."
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "verse",
+   "en": [
+    "May my soul be the ransom for the tear I saw upon the cheek"
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "verse",
+   "en": [
+    "of graceful does and beloved ones, who moan for me like flutes [Jer 48:36],"
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "verse",
+   "en": [
+    "who say: How long, O gazelle, will you take us captive!"
+   ]
+  },
+  {
+   "b": 187,
+   "kind": "verse",
+   "en": [
+    "Why do you moan, O my soul, and why are you disquieted [Ps 42:12]?"
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "verse",
+   "en": [
+    "Greet in peace the gazelles, who declared:"
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "verse",
+   "en": [
+    "Woe for the wandering—it will rend the enclosure of our heart [Hos 13:8]!"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Did you lack anything at all in the house of the honorable man?"
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By my life! I lacked a thing that weighed very heavily upon me.",
+    "For I saw in the house of the prince garlics",
+    "as though they were cut from the Urim and the Thummim,",
+    "and praised onions",
+    "that would put the celestial spheres to shame by their beauty,",
+    "and their skins were thick,",
+    "and the manna was hidden within them,",
+    "and their appearance and their work were as it were a wheel within a wheel [Ezek 1:16];",
+    "and the leek was thick and precious,",
+    "like the staff of Elisha, and its beauty was unsearchable.",
+    "And I said to the honorable man: This is the magnificent value [Zech 11:13]!",
+    "The fish and the meat are secondary, and the garlic and the onion and the leek [Num 11:5] are the main thing!",
+    "Bring me the staff of the leek, for it is my desire to perform wonders with it,",
+    "and I have heard people say that it is good for the work of flat cakes [1 Chr 9:31]!",
+    "And the man said: By your life! In my house you shall not eat garlic and onion and leek,",
+    "for I am weary of bearing their smell, and I cannot [Jer 20:9];",
+    "and this is the table that is before the Lord [Ezek 41:22],",
+    "and nothing offensive shall come near it!",
+    "When I heard this, I became food for sorrows,",
+    "besides the fact that the honorable man held me for a fool.",
+    "And I said: Today the delight of my eyes has been taken from me [Ezek 24:16],",
+    "for the garlic and the onion and the leek are the choice of my delicacies,",
+    "and now let me fall into the hand of the Lord [2 Sam 24:14]! And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "verse",
+   "en": [
+    "I myself see the manna and I see the quail,"
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "verse",
+   "en": [
+    "yet they say to me: Turn aside, and do not come near hither [Exod 3:5]!"
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "verse",
+   "en": [
+    "All delicacies are in my eyes like a dream;"
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "verse",
+   "en": [
+    "the pride of my heart has met today those who despoil it;"
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "verse",
+   "en": [
+    "for the onions are to my heart its redeemers,"
+   ]
+  },
+  {
+   "b": 197,
+   "kind": "verse",
+   "en": [
+    "the garlic and the leek and the onion [Num 11:5] are the peace"
+   ]
+  },
+  {
+   "b": 198,
+   "kind": "verse",
+   "en": [
+    "of my house, and upon my head a crown of diamond,"
+   ]
+  },
+  {
+   "b": 199,
+   "kind": "verse",
+   "en": [
+    "for through them my heart sustains its sickness [Prov 18:14]."
+   ]
+  },
+  {
+   "b": 200,
+   "kind": "verse",
+   "en": [
+    "The garlic is the glory of the earth and the flower of all produce,"
+   ]
+  },
+  {
+   "b": 201,
+   "kind": "verse",
+   "en": [
+    "grace begot it and majesty embroidered it,"
+   ]
+  },
+  {
+   "b": 202,
+   "kind": "verse",
+   "en": [
+    "the Bear with her train [Job 38:32] makes a covenant with it;"
+   ]
+  },
+  {
+   "b": 203,
+   "kind": "verse",
+   "en": [
+    "the skins of onions—they are like the spheres of heaven,"
+   ]
+  },
+  {
+   "b": 204,
+   "kind": "verse",
+   "en": [
+    "a wheel within a wheel [Ezek 1:16]; and the leek is like"
+   ]
+  },
+  {
+   "b": 205,
+   "kind": "verse",
+   "en": [
+    "the staff of Elisha for performing wonders."
+   ]
+  },
+  {
+   "b": 206,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: You have done very well in speaking",
+    "and in composing poems.",
+    "Blessed be the Lord, the God of Israel,",
+    "who has not left [Ruth 4:14] poems and eloquent speeches without a redeemer!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "הטלה ... ראשון למזלות",
+   "note": "Pun on טלה (taleh), which means both 'lamb' (the dish being served) and 'Aries' (the first sign of the zodiac)."
+  },
+  "2": {
+   "he": "כדג לדאגה",
+   "note": "Wordplay on דג (dag, 'fish') and דאגה (de'agah, 'worry'), as noted in the next line ('the one word falls upon the other')."
+  },
+  "3": {
+   "he": "טלה ... דגים",
+   "note": "Throughout this exchange (B161–B172), טלה means both 'lamb' and 'Aries', and דגים means both 'fishes' and 'Pisces'."
+  },
+  "4": {
+   "he": "טלה ... ודגים",
+   "note": "Double meaning: 'lamb / Aries' and 'fishes / Pisces'."
+  }
+ }
+}

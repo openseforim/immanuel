@@ -1,0 +1,2158 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 194.9,
+ "cost": 0.374944,
+ "usage": {
+  "prompt_tokens": 24381,
+  "completion_tokens": 13871,
+  "total_tokens": 38252,
+  "cost": 0.374944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.374944,
+   "upstream_inference_prompt_cost": 0.097524,
+   "upstream_inference_completions_cost": 0.27742
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "title_en": "The Tenth Maḥberet: The Quatrains",
+ "short_en": "How the Prince consoled Immanuel in his poverty, and their exchange of wisdom quatrains.",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said Immanuel the author: After God, may He be blessed, took from me the wealth which He had deposited in my hand,",
+    "and appointed an overseer over it—one who was right in His eyes, who had not labored for it [Eccl 2:21]—",
+    "I was left like a ship without a captain,",
+    "bearing poverty and want according to the will of God, may He be blessed."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And it came to pass one day, while I was alone in my chamber,",
+    "I remembered my affliction and my misery [Lam 3:19],",
+    "and that which Time had wrought upon me,",
+    "setting terror in rows and tempest in its appointed place [Isa 28:25], ⚠1",
+    "and I justified upon myself the judgment of the faithful God.",
+    "Then the fountains of my clouds burst forth [Gen 7:11],",
+    "and my eyes ran down with streams of water [Ps 119:136, Lam 3:48].",
+    "And while I was weeping and mourning,",
+    "and reciting 'By the rivers of Babylon' [Ps 137:1],",
+    "behold, the Prince suddenly entered my chamber,",
+    "while I was writhing upon my loins like a woman in travail over my ruin [Jer 30:6],",
+    "thinking that I would find no balm for the sickness of my poverty."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince saw me full of the fury of the Lord [Isa 51:20],",
+    "with no soundness in my flesh, and my loins filled with burning [Ps 38:8],",
+    "he said to me: 'Say now, O exalted friend!",
+    "Why is your face so sad, seeing you are not sick?' [Neh 2:2]"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: 'And why should my face not be sad [Neh 2:3],",
+    "when I have been left empty of all my possessions,",
+    "and all that my fathers stored up",
+    "I have lost in the midst of my days?",
+    "And it was not because I was slack in my work [Prov 18:9] and lazy",
+    "that my wealth did not endure, and fled like a shadow [Job 14:2]!",
+    "I guarded my wealth with the guarding of a miser, yet I did not profit;",
+    "and in the days of my youth [Job 29:4], I never thought to see the face of poverty [Gen 48:11].",
+    "And who would have believed [Isa 53:1] that I would be despoiled of all my good things,",
+    "and cast my crown profaned to the ground [Ps 89:40],",
+    "and curse the day wherein I was born [Jer 20:14],",
+    "and sink into the depths of anxieties?'"
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince heard the report of my poverty,",
+    "he laughed at my weeping,",
+    "and said to me: 'Not \"Poor\" has the Lord called your name [Jer 11:16],",
+    "for you are richer than all the children of your people,",
+    "and none like you has been seen as rich in your days!'"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "When I heard the words of the Prince, I too laughed according to my nature;",
+    "indeed, after I came to my senses, I smote upon my thigh [Jer 31:19],",
+    "and I answered and said: 'Would that I were not right in my words!",
+    "For what is my wealth whereof I should boast?",
+    "Would that it pleased God [Job 6:9] that I were not poor!'"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: 'I am he who is considered the richest of all the men of my city,",
+    "and after me Ira the Jairite [2 Sam 20:26],",
+    "and after him Sheba the son of Bichri [2 Sam 20:1],",
+    "and after us, of those considered rich",
+    "in my city, there are about one hundred and twenty.",
+    "As I live, all of us would give all our substance that we have gathered [Gen 12:5],",
+    "and our acquired cattle [Gen 36:6], and what we have inherited from our fathers,",
+    "that we might have half of your virtues",
+    "and of the glory of the splendor of your greatness [Esth 1:4],",
+    "which have not been seen in any man besides you.",
+    "Say now, who is there among the men of distinction",
+    "who would not give a great golden crown [Esth 8:15],",
+    "a talent of gold in its weight [2 Sam 12:30],",
+    "to know like you the science of the grammar of the language and the verb?",
+    "And who is this among the princes,",
+    "and among the nobles and the marshals [Nah 3:17],",
+    "who would not give talents from his wealth",
+    "to know like you the plain meanings of the twenty-four books?",
+    "And who is this among the men of might and dominion",
+    "who would not give twenty she-asses and ten foals [Gen 32:16]",
+    "to know like you the secrets of the verses of Scripture?",
+    "And who is this among the Jews of the unwalled towns [Esth 9:19]",
+    "who would not give houses paneled with cedars [Jer 22:14]",
+    "and garments of blue and purple and chests of rich apparel [Ezek 27:24]",
+    "to know like you the art of rhymed prose and verses?",
+    "And who is this—a counselor and a cunning artificer [Isa 3:3],",
+    "and even if he be of the priests who come near [Exod 19:22]—",
+    "who would not give chariots and horsemen",
+    "to know like you how to compose books and commentaries,",
+    "and to write novellae in them,",
+    "full of wisdom and the knowledge of the Holy Ones [Prov 9:10, Prov 30:3]?",
+    "And who is this among those known for wisdom of whom you have heard",
+    "who would not give a portion of his wealth to know the science of arithmetic and the science of geometry as you know it? And who is this among the men of praised virtues",
+    "who would not give five hundred pieces of silver and five changes of raiment [Gen 45:22]",
+    "to know like you the science of the stars and the constellations?",
+    "And who is this among the masters of assemblies [Eccl 12:11]",
+    "who would not give a hundred ephahs of fine flour",
+    "and changes of garments",
+    "to know like you the secret of the calculation of new moons and solstices?",
+    "And who is this like you, acceptable and beloved to every creature,",
+    "loving fellow creatures and drawing them near to the Torah [m. Avot 1:12]?",
+    "As I live, there is no man among the men of wisdom",
+    "and among the lovers of knowledge and discretion [Prov 1:4]",
+    "who would not give half of his years,",
+    "and his rings and his pearls and his hidden treasures [Dan 11:43],",
+    "to be like you, patient and humble!",
+    "And a man like you, who has these things,",
+    "there is no doubt that his lines have fallen in pleasant places [Ps 16:6];",
+    "for he is the beginning of Time's strength [Gen 49:3] and a crown for its head,",
+    "to him belongs the right of the firstborn [Deut 21:17],",
+    "and Time has acknowledged him, to bring up to his lot",
+    "a double portion in all that he possesses [Deut 21:17]!",
+    "For in the good things of Time, there is death in the pot [2 Kings 4:40]:",
+    "he who gathered much had nothing over, and he who gathered little had no lack [Exod 16:18].",
+    "And now, why do you mourn and rage against Time,",
+    "after seeing all men besides you rejoicing over a thing of naught [Amos 6:13],",
+    "while you are the richest of them all absolutely,",
+    "and no man among them rules over an enduring thing like you?",
+    "Arise, and let us go up to the gate unto the elders [Deut 25:7],",
+    "and if we find there men of understanding,",
+    "let us look one another in the face [2 Kings 14:8],",
+    "and there we shall bring forth pearls from our mouths.'",
+    "Then I wiped my tear from upon my face [Isa 25:8],",
+    "and I girded up my loins [1 Kings 18:46],",
+    "and I went with the Prince in the name of the Lord.",
+    "And when we went out to the gate by the city [Job 29:7],",
+    "we saw there men from every quarter [Gen 19:4] in company,",
+    "set for a name and for a praise [Zeph 3:20], for glory and for beauty [Exod 28:2].",
+    "And the Prince said to me: 'Make ready the arrows of your proverbs upon the string [Ps 11:2],",
+    "and let us make for ourselves a crown out of praise today!'",
+    "And it came to pass, when we drew near to the men, they honored us,",
+    "and seated us on the bare steps [2 Kings 9:13],",
+    "and blessed us in the name of the Lord [Ps 129:8];",
+    "and we blessed them with courtesy and humility as is fitting:",
+    "'Blessed are you of the Lord [Ps 115:15] of hosts!'",
+    "And it came to pass, while we were sitting there,",
+    "some of the notables requested of us",
+    "to mention before them some words of ethics and wisdom,",
+    "to be a consolation for them.",
+    "Then I said to the Prince: 'Prepare yourself and make ready [Ezek 38:7] your strings,",
+    "and I will come after you and confirm your words [1 Kings 1:14].'"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "He who imparts wisdom to the wise does a kindness with them and with her,"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "verse",
+   "en": [
+    "because she seeks their welfare, and they sweeten her taste in the mouth of men;"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "verse",
+   "en": [
+    "and he who imparts her to one who is not worthy of her places her out of her place,"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "and despises the glory of God, may He be blessed, who designated her for the possessors of intellect and wisdom."
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "Let the wise bear wisdom, and let her be given only to the select,"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "and none besides them will guard her properly, because their eye will not spare her to have compassion [Ezek 16:5];"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "and part of the guarding of wisdom is that she be given only to her owners and to those who sit in her shadow,"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "and let her not be given to fools, for she is not fitting for them and they are not fitting for her."
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "There is none so evil and bitter [Jer 2:19] as one who knows the good and does no deed of it;"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "and he who teaches men what he himself does not do—a curse shall come upon him."
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "He is like in his affairs to a blind man with a torch in his hand, illuminating around himself with its glow:"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "for he gives light to others, while he himself walks in darkness and gloom."
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "Most of those who engage in study and do not perform blameless deeds,"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "verse",
+   "en": [
+    "but strive to know them, thinking that they grow wise through them and are perfect,"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "verse",
+   "en": [
+    "are like the sick who listen to the voice of the physicians and the wise,"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "verse",
+   "en": [
+    "yet do not do what they command—for they are far from health, in truth and in integrity [Judg 9:16]."
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "verse",
+   "en": [
+    "Felicity is not attained through noble deeds that a man performs by compulsion, but only by his choice;"
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "verse",
+   "en": [
+    "and sometimes he performs them in some matters and at some times, yet does not attain his felicity through them,"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "until he chooses the noble in all that he does, and during all his time, until his end,"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "and chooses it because it is noble alone, and for its own sake, not to attain anything else through it."
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "It is not proper, because one of those who inquire into the sciences erred in his mind and transgressed the command of the Torah—"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "verse",
+   "en": [
+    "whether from the deficiency of his intellect, or because he did not learn wisdom in its proper order, or because his desire overcame him,"
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "verse",
+   "en": [
+    "like the physician who knows the harm of a food, yet his desire overcomes him and he rebels against the command of wisdom—"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "verse",
+   "en": [
+    "that one should withhold them from the worthy man on account of the accident that happened to this one."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "verse",
+   "en": [
+    "Just as there is among the sick one who does not feel his sickness and is silent,"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "and among them one who thinks he is healthy and whole, and rebels against the command of the physician and is not ashamed,"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "verse",
+   "en": [
+    "and persists in this in his thought until he does not listen to the voice of his teachers [Prov 5:13] and hides himself—"
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "verse",
+   "en": [
+    "so among those sick in their souls, a man may not feel his sickness, and think he is pious and whole."
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "The health of the body lies in the harmony of the elements from which it was compounded in the beginning,"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "verse",
+   "en": [
+    "and its sickness is when one overcomes the other, and their alteration, and that is the cause of the disease;"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "and rectitude is the harmony of the simple parts of the soul, from which is the maintenance of the whole of it,"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "verse",
+   "en": [
+    "and iniquity, the opposite of this, is when there is no harmony between them, and that is the cause of wickedness and injustice."
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "If your endeavor is that your perfection be in wealth, then you will be like one who dreams a dream;"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "or that your perfection be in health, then you will be a slave by nature, and will not know the way of peace [Isa 59:8];"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "verse",
+   "en": [
+    "or that your perfection be in natural moral qualities, you will be a leader of others, to curb their cheeks with bit and bridle [Ps 32:9];"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "or that you be perfect in your perfection that is unique to you—you will not need the existence of anyone else, and you will be a priest to the everlasting God [Gen 14:18, Gen 21:33]."
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "Through bodily actions, a man exists by them, yet he is delayed from attaining his felicity;"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "and through spiritual ones, he is noble and bountiful by them, and the dew of his youth is from the womb of the dawn [Ps 110:3];"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "and through intellectual ones, he is a divine saint by them, and its merchandise is better than the merchandise of silver [Prov 3:14] when he trades in them."
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "If so, the possessor of wisdom is necessarily a pious, divine man, taking from every action the choicest."
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "There is no folly like a man who envies one who is above him in wealth and might,"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "and does not envy one who is above him in wisdom and in the knowledge of the Holy Ones [Prov 30:3] and in discretion,"
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "and does not know that sometimes his wealth and his might will bring him to great hostility [Hos 9:7],"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "verse",
+   "en": [
+    "whereas wisdom gives strength to the wise [Eccl 7:19], and she is the cause of the life of the soul."
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "Is there folly like a man who sees his offspring and posterity [Isa 14:22] dead, yet forgets his own death?"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "And knows that to every thing there is an end and an outcome, yet forgets his own end?"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "And like a man who made a covenant with his God, yet breaks his covenant?"
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "verse",
+   "en": [
+    "And he is destined for the journey, yet does not prepare his provision?"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "Is there folly like the folly of a man who is cruel and will not show mercy [Jer 6:23], yet seeks compassion from others?"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "verse",
+   "en": [
+    "And like a man who needs the rebuke of his wife, and sleeps in harvest [Prov 10:5], and sustains himself from her labor?"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "verse",
+   "en": [
+    "And like a man who weeps and complains of his distress, when he himself is the cause of his distress?"
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "And like a man who grows angry at the harlotries of his wife, when he himself is the one who teaches her to commit outrage?"
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "verse",
+   "en": [
+    "Is there disgrace like a man who drinks and becomes drunk and uncovers himself within his tent [Gen 9:21],"
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "verse",
+   "en": [
+    "and his wives and his concubines wash with water his privy parts and the thrust of his front [Ezek 26:9], ⚠2"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "and he vomits his filth, and forgets his poverty [Prov 31:7], and his head does not remember his misery [Prov 31:7]—"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "how is he not helped, and forever abstains, a man to whom such things happen?"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "verse",
+   "en": [
+    "Who can see the sun grow dark [Joel 2:10], and not walk bent low from his pride?"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "verse",
+   "en": [
+    "And who can see that a flame has fallen among the cedars [b. Moed Katan 25b], and trust in a thornbush?"
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "verse",
+   "en": [
+    "And who can see Jerusalem overthrown as in a moment [Lam 4:6], and trust in Zanoah?"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "verse",
+   "en": [
+    "And who can see the Euphrates with its waters dried up, and hope in the waters of the Shiloah [Isa 8:6]?"
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "verse",
+   "en": [
+    "Who can see the stars of heaven tremble, and hope for a resting place?"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "verse",
+   "en": [
+    "And who can trust in his might and in his eyes, when he remembers Samson the son of Manoah?"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "verse",
+   "en": [
+    "And who can feel secure in the drinking of wine, and forget Noah?"
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "verse",
+   "en": [
+    "And who can know the vileness of Time, and have it be a sweet savor to him?"
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "verse",
+   "en": [
+    "How can a man believe in pretexts, and forget the matter of the inhabitants of Gibeon [Josh 9:3]?"
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "verse",
+   "en": [
+    "And how can he boast of the glory of his wealth and the multitude of his sons [Esth 5:11], and forget Ahab [2 Kings 10:1] and Haman [Esth 9:10] and Gideon [Judg 9:5]?"
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "verse",
+   "en": [
+    "And how can he not believe that a man will conspire against his brother, and forget Levi and Simeon [Gen 49:5]?"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "verse",
+   "en": [
+    "And marvel if one who goes down to Sheol can come up [Job 7:9], and forget 'and my counselors and my lords sought unto me' [Dan 4:33]?"
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "verse",
+   "en": [
+    "Who in his strength will let his heart be lifted up [2 Chr 26:16], and forget Uzziah?"
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "verse",
+   "en": [
+    "And who can trust in his sons and in his eyes, and forget Zedekiah [2 Kings 25:7]?"
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "verse",
+   "en": [
+    "And who can feel secure from the dungeon and the prison, and forget Jeremiah [Jer 37:16, Jer 38:6]?"
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "verse",
+   "en": [
+    "And who can feel secure from the evil of kings, and forget Joash and Zechariah [2 Chr 24:20-22]?"
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "verse",
+   "en": [
+    "Who will glorify himself in the multitude of people [Prov 14:28], and forget Jeroboam and Abijah [2 Chr 13:3-17]?"
+   ]
+  },
+  {
+   "b": 100,
+   "kind": "verse",
+   "en": [
+    "And who will say: 'Life, children, and sustenance—the matter does not depend on merit' [b. Moed Katan 28a], and forget Hezekiah [2 Kings 20:1-6]?"
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "verse",
+   "en": [
+    "And who will seek great things for himself, and forget Baruch the son of Neriah [Jer 45:1-5]?"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "verse",
+   "en": [
+    "And who will shed innocent blood, and forget Joab the son of Zeruiah [1 Kings 2:31-32]?"
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "verse",
+   "en": [
+    "Who will despair of the sons of the wicked, and forget Amon and Josiah [2 Kings 21:24-22:2]?"
+   ]
+  },
+  {
+   "b": 105,
+   "kind": "verse",
+   "en": [
+    "And who will trust in the sons of the righteous, and forget Manasseh the son of Hezekiah [2 Kings 21:1-2]?"
+   ]
+  },
+  {
+   "b": 106,
+   "kind": "verse",
+   "en": [
+    "And who will fear to slay the enemies of the Lord, and forget Elijah [1 Kings 18:40]?"
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "verse",
+   "en": [
+    "And who will conspire against kings, and forget Athaliah [2 Kings 11:1-16]?"
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "verse",
+   "en": [
+    "Who will inquire of Baal-zebub, and forget Ahaziah [2 Kings 1:2-4]?"
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "verse",
+   "en": [
+    "And who will slander the prophets of the Lord, and forget Amaziah [Amos 7:10-17]?"
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "verse",
+   "en": [
+    "Who will seek water in the wilderness, and in the heart of the seas a flame of the Lord [Song 8:6],"
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "verse",
+   "en": [
+    "and the lovingkindness of God in the grave, and His righteousness in the land of forgetfulness [Ps 88:12-13]?"
+   ]
+  },
+  {
+   "b": 113,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "verse",
+   "en": [
+    "I have seen a man set a trap [Jer 5:26] and hide a net, and be caught in his own net [Ps 35:8];"
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "verse",
+   "en": [
+    "and a man sell himself to do evil [1 Kings 21:20], thinking that his bow would abide in strength [Gen 49:24],"
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "verse",
+   "en": [
+    "and when he thought to put others to shame, his own reproach and shame were doubled;"
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "verse",
+   "en": [
+    "and I have seen a man lend money to a man, who paid it back as a harlot's hire to his wife."
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "verse",
+   "en": [
+    "I have seen a man think to shoot in secret at the blameless [Ps 64:5], and a bow of bronze struck him through [Job 20:24];"
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "verse",
+   "en": [
+    "and I have seen a man purpose to do evil, and not fulfill his word;"
+   ]
+  },
+  {
+   "b": 121,
+   "kind": "verse",
+   "en": [
+    "and I have seen a man think to bury a man, and in the end that man buried him;"
+   ]
+  },
+  {
+   "b": 122,
+   "kind": "verse",
+   "en": [
+    "and therefore, happy is he who has the God of Jacob for his help, whose hope is in the Lord his God [Ps 146:5]."
+   ]
+  },
+  {
+   "b": 123,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 124,
+   "kind": "verse",
+   "en": [
+    "I have seen a man hope to inherit from a man, and that man inherited from him;"
+   ]
+  },
+  {
+   "b": 125,
+   "kind": "verse",
+   "en": [
+    "and a man think to drive out a man, and that man drove him out;"
+   ]
+  },
+  {
+   "b": 126,
+   "kind": "verse",
+   "en": [
+    "and a man make a bondman of a Jew his brother [Jer 34:9], and that man subjugated him as a slave;"
+   ]
+  },
+  {
+   "b": 127,
+   "kind": "verse",
+   "en": [
+    "and I have seen a man trust in his God, and he put on righteousness, and it clothed him [Job 29:14]."
+   ]
+  },
+  {
+   "b": 128,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 129,
+   "kind": "verse",
+   "en": [
+    "I have seen a man boast in assemblies of what is not in him;"
+   ]
+  },
+  {
+   "b": 130,
+   "kind": "verse",
+   "en": [
+    "and I have seen a man dye his gray hair, to hide his old age in his bosom [Job 31:33];"
+   ]
+  },
+  {
+   "b": 131,
+   "kind": "verse",
+   "en": [
+    "and I have seen a man dye his sword in the blood of the slain,"
+   ]
+  },
+  {
+   "b": 132,
+   "kind": "verse",
+   "en": [
+    "and boast that he slew the mighty man of Ephraim, his enemy."
+   ]
+  },
+  {
+   "b": 133,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 134,
+   "kind": "verse",
+   "en": [
+    "How many have built palaces and castles, and their enemies inhabited them!"
+   ]
+  },
+  {
+   "b": 135,
+   "kind": "verse",
+   "en": [
+    "And how many have seen with their eyes graves which they never thought to see!"
+   ]
+  },
+  {
+   "b": 136,
+   "kind": "verse",
+   "en": [
+    "And how many have brought forth to light men whom they had set in dark places like those long dead [Ps 143:3, Lam 3:6]!"
+   ]
+  },
+  {
+   "b": 137,
+   "kind": "verse",
+   "en": [
+    "And how many have bequeathed their wealth to those whom they had set up as a target for the arrows [Lam 3:12] of their curse!"
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "verse",
+   "en": [
+    "How many have spun cords by which they were hanged!"
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "verse",
+   "en": [
+    "And how many have stretched a line upon the tree upon which they went up!"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "verse",
+   "en": [
+    "And how many have dug pits [Ps 57:7, Ps 119:85] into the midst of which they fell!"
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "verse",
+   "en": [
+    "And how many have hewn the stones with which they were stoned!"
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "verse",
+   "en": [
+    "How many have kindled the fire in which they were burned,"
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "verse",
+   "en": [
+    "and the thing for which they longed came to their own harm!"
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "verse",
+   "en": [
+    "And how many have fled from honor, and added wisdom and honor!"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "verse",
+   "en": [
+    "And how many have pursued it, and were pursued like chaff of the mountains [Isa 17:13]!"
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "verse",
+   "en": [
+    "How many have made the sword by which they were slain!"
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "And how many have thought to go forward, and were turned back [Isa 42:17]!"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "And how many have been filled with bitterness [Lam 3:15], thinking that they would delight themselves in the abundance of peace [Ps 37:11]!"
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "And how many, from the filth of the world, have woven upon themselves like the silkworm!"
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "verse",
+   "en": [
+    "How many have been suspected of a matter which they never approached!"
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "verse",
+   "en": [
+    "And how many have paid debts for which they never stood surety!"
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "verse",
+   "en": [
+    "And how many have lain in wait at their neighbors' doors [Job 31:9] and lusted after others' wives,"
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "verse",
+   "en": [
+    "while they did not know of the lovers who were lying in their ownfigured chambers!"
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "verse",
+   "en": [
+    "How many have laughed at the calamity of others, when their own calamity was near,"
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "verse",
+   "en": [
+    "and did not know that in their world they are like a blind man in a skylight [b. Bava Batra 12b]!"
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "verse",
+   "en": [
+    "And how many have thought to possess herds of flocks and cattle and a great household [Gen 26:14],"
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "verse",
+   "en": [
+    "while their days were swifter than a runner; they fled away, they saw no good [Job 9:25]!"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "verse",
+   "en": [
+    "How many have longed for a day that is not of their days,"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "verse",
+   "en": [
+    "and feared and hoped for what never reached them!"
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "verse",
+   "en": [
+    "And how many have wept over strangers, thinking that they were weeping over their own sons!"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "verse",
+   "en": [
+    "And how many have guarded the door where their own wives committed adultery!"
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "verse",
+   "en": [
+    "He who uses the faculties of his divine soul"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "verse",
+   "en": [
+    "for the need of some matter of the animal soul,"
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "verse",
+   "en": [
+    "and he who seeks to apprehend the intellect through the faculties of the body,"
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "verse",
+   "en": [
+    "is like one who drinks from a chamber pot and urinates into a drinking vessel."
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "verse",
+   "en": [
+    "How great is the folly of a man whom the wine of desire has overcome [Jer 23:9],"
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "verse",
+   "en": [
+    "and who has forgotten that God exists to sift [Eccl 3:18] and look down upon his secrets!"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "And how great is the guilt of a man who vows a vow to God and breaks his word [Num 30:3],"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "verse",
+   "en": [
+    "and a man who displays modesty and holiness, while his inside is not like his outside [b. Berakhot 28a]!"
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "verse",
+   "en": [
+    "A man who has given his body and his soul and his sons and his acquired possessions"
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "verse",
+   "en": [
+    "as a gift, placed in the hand of the Rock of his heart [Ps 73:26], who drew him from the womb [Ps 22:10] and created him—"
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "verse",
+   "en": [
+    "if he grows angry when God does with them His pleasure and His will,"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "verse",
+   "en": [
+    "he has shown that he did not give them to God with his heart and with his soul, but only with his tongue."
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "verse",
+   "en": [
+    "Those who see the nobles of the peoples gathered in [Ps 47:10] and brought down from their greatness,"
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "verse",
+   "en": [
+    "and their cities laid waste without an inhabitant [Isa 6:11], and their desirable treasures perished,"
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "verse",
+   "en": [
+    "yet trust in their idols of silver and their gold [Isa 2:20] and their figured chambers—"
+   ]
+  },
+  {
+   "b": 187,
+   "kind": "verse",
+   "en": [
+    "they have forgotten that their visitation is near to come; now shall be their confusion [Mic 7:4]!"
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "verse",
+   "en": [
+    "There is nothing so good as seeing vengeance upon the sons of Belial,"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "verse",
+   "en": [
+    "and making a speedy end of them [Zeph 1:18] in anger and in wrath,"
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "verse",
+   "en": [
+    "and cutting off from them root and branch [Mal 3:19], so that they have no power to stand [Lev 26:37],"
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "verse",
+   "en": [
+    "because they spoke peace with the Lord, yet they are for war [Ps 120:7]."
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "verse",
+   "en": [
+    "There is nothing so good as seeing a pious man falling down and bowing,"
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "verse",
+   "en": [
+    "wrapping himself in the robes of humility, and rending the garment of the treacherous,"
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "verse",
+   "en": [
+    "and sowing the seed of righteousness in the land,"
+   ]
+  },
+  {
+   "b": 197,
+   "kind": "verse",
+   "en": [
+    "andwreaking retribution upon the enemies of the Lord."
+   ]
+  },
+  {
+   "b": 198,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 199,
+   "kind": "verse",
+   "en": [
+    "It is not so good to see pearls and precious things"
+   ]
+  },
+  {
+   "b": 200,
+   "kind": "verse",
+   "en": [
+    "set in settings of gold and silver,"
+   ]
+  },
+  {
+   "b": 201,
+   "kind": "verse",
+   "en": [
+    "as to see thieves and adulterers and blasphemers"
+   ]
+  },
+  {
+   "b": 202,
+   "kind": "verse",
+   "en": [
+    "hanging upon the trees."
+   ]
+  },
+  {
+   "b": 203,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 204,
+   "kind": "verse",
+   "en": [
+    "He who sets a man as a guard over women is outside of wisdom,"
+   ]
+  },
+  {
+   "b": 205,
+   "kind": "verse",
+   "en": [
+    "for in his affairs he is like one who sets the wolf as a guard over the flock;"
+   ]
+  },
+  {
+   "b": 206,
+   "kind": "verse",
+   "en": [
+    "and he who joins himself with the good, and drives out men of strife and scorn,"
+   ]
+  },
+  {
+   "b": 207,
+   "kind": "verse",
+   "en": [
+    "covers transgression, seeks love [Prov 17:9], and diligently seeks good and procures favor [Prov 11:27]."
+   ]
+  },
+  {
+   "b": 208,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 209,
+   "kind": "verse",
+   "en": [
+    "How can a man trust in what his eye has not seen,"
+   ]
+  },
+  {
+   "b": 210,
+   "kind": "verse",
+   "en": [
+    "and forget 'And it came to pass in the morning that, behold, it was Leah' [Gen 29:25]?"
+   ]
+  },
+  {
+   "b": 211,
+   "kind": "verse",
+   "en": [
+    "And how can the hated woman despair of the lovingkindness of God,"
+   ]
+  },
+  {
+   "b": 212,
+   "kind": "verse",
+   "en": [
+    "and forget 'And the Lord saw that Leah was hated' [Gen 29:31]?"
+   ]
+  },
+  {
+   "b": 213,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 214,
+   "kind": "verse",
+   "en": [
+    "Those who suffer hardships, when they see people and join themselves to them,"
+   ]
+  },
+  {
+   "b": 215,
+   "kind": "verse",
+   "en": [
+    "are then comforted from their distress and their sorrow, and through them forget their hardships,"
+   ]
+  },
+  {
+   "b": 216,
+   "kind": "verse",
+   "en": [
+    "because their faculty of memory is occupied with matters that make them forget their sorrows;"
+   ]
+  },
+  {
+   "b": 217,
+   "kind": "verse",
+   "en": [
+    "but when they are alone, their faculty of memory grows strong, and they remember their troubles, and these become the cause of their sighs."
+   ]
+  },
+  {
+   "b": 218,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 219,
+   "kind": "verse",
+   "en": [
+    "How can a man be proud of his hair, and forget the hair of Absalom [2 Sam 14:25-26] and his beauty?"
+   ]
+  },
+  {
+   "b": 220,
+   "kind": "verse",
+   "en": [
+    "And how can he feel secure in his end, and forget the end of Absalom and his death [2 Sam 18:9-15]?"
+   ]
+  },
+  {
+   "b": 221,
+   "kind": "verse",
+   "en": [
+    "And how can he feel secure in the honor of his female relatives, and forget what befell Tamar his sister [2 Sam 13:1-14]?"
+   ]
+  },
+  {
+   "b": 222,
+   "kind": "verse",
+   "en": [
+    "And who will hew out ahabitation for himself in the rock [Isa 22:16], and forget what befell Absalom and his burial [2 Sam 18:17-18]?"
+   ]
+  },
+  {
+   "b": 223,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 224,
+   "kind": "verse",
+   "en": [
+    "For how many has the twilight of their desire been turned into trembling for them [Isa 21:4]!"
+   ]
+  },
+  {
+   "b": 225,
+   "kind": "verse",
+   "en": [
+    "And how many have hoped to rest, and separation overtook them!"
+   ]
+  },
+  {
+   "b": 226,
+   "kind": "verse",
+   "en": [
+    "And how many have waited to delight themselves, and pangs seized them like the pangs of a woman in travail [Isa 13:8]!"
+   ]
+  },
+  {
+   "b": 227,
+   "kind": "verse",
+   "en": [
+    "And how many have hoped for salvation, and their hope perished [Ezek 37:11]!"
+   ]
+  },
+  {
+   "b": 228,
+   "kind": "prose",
+   "en": [
+    "And the Prince said:"
+   ]
+  },
+  {
+   "b": 229,
+   "kind": "verse",
+   "en": [
+    "How comely is forgiveness when there is the power to take vengeance!"
+   ]
+  },
+  {
+   "b": 230,
+   "kind": "verse",
+   "en": [
+    "And how comely is holiness in the days of youth and vigor!"
+   ]
+  },
+  {
+   "b": 231,
+   "kind": "verse",
+   "en": [
+    "And how exalted is the quality of humility together with high station!"
+   ]
+  },
+  {
+   "b": 232,
+   "kind": "verse",
+   "en": [
+    "And how wonderful is generosity, when its possessor adds no sorrow with it [Prov 10:22]!"
+   ]
+  },
+  {
+   "b": 233,
+   "kind": "prose",
+   "en": [
+    "And I answered and said:"
+   ]
+  },
+  {
+   "b": 234,
+   "kind": "verse",
+   "en": [
+    "How exalted are the true sciences, and how comely are those who study them!"
+   ]
+  },
+  {
+   "b": 235,
+   "kind": "verse",
+   "en": [
+    "And how pleasant is the company of the wise, with their disciples before them!"
+   ]
+  },
+  {
+   "b": 236,
+   "kind": "verse",
+   "en": [
+    "How great is the distance between them and the fools beside whom the she-asses graze [Job 1:14]!"
+   ]
+  },
+  {
+   "b": 237,
+   "kind": "verse",
+   "en": [
+    "There is no need to seek a sign from the men of folly, for they themselves are their own witnesses [Isa 44:9]!"
+   ]
+  },
+  {
+   "b": 238,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the princes heard the awesome epigrams,",
+    "they were in their eyes as words of prophecy,",
+    "and they said: 'Today we have seen in you wonders of wonders!",
+    "Blessed are you of the Lord [Ps 115:15] of hosts!",
+    "In you a man may find all his desires;",
+    "he who parts from you is like one who parts from his life!'"
+   ]
+  },
+  {
+   "b": 239,
+   "kind": "prose",
+   "en": [
+    "And there was among the princes a man of intellect, a son of wise men [Isa 19:11],",
+    "young in days [Job 32:6],",
+    "of the royal seed and of the nobles [Dan 1:3],",
+    "and he said to me: 'Say now, in your kindness: the epigrams which you have spoken,",
+    "will you join them together in a book?'",
+    "And I answered and said: 'By your life! All of them shall be written in a book,",
+    "that they may stand for many days [Jer 32:14].'",
+    "When the man heard, his soul longed and even fainted [Ps 84:3] to have his name remembered in a book",
+    "that gives goodly words [Gen 49:21],",
+    "and he requested of me to compose a glorious poem about him,",
+    "knowing that he whom I bless is blessed, and he whom I curse is cursed [Num 22:6],",
+    "and to write that poem in my book for a memorial [Exod 17:14],",
+    "that a later generation might know him [Ps 78:6].",
+    "And I said to him: 'Tell me, pray, your name and the name of the wife of your bosom [Deut 13:7],",
+    "and I will bring forth to the light [Mic 7:9] her righteousness and your righteousness.'",
+    "And the man said to me: 'My name is Jehiel, son of the honorable Rabbi Moses, and I am subject to your bidding [1 Sam 22:14];",
+    "and the name of the wife of my bosom is Tzedakah, and as her name is, so is she [1 Sam 25:25].' ⚠3",
+    "So I arose and composed for him a wondrous poem—",
+    "gold and glass cannot equal it, and it cannot be valued for pure gold [Job 28:16-17].",
+    "And the man rejoiced when he saw it,",
+    "and sent me his blessing;",
+    "afterward all the people returned, every man to his house [1 Kings 12:24]."
+   ]
+  },
+  {
+   "b": 240,
+   "kind": "prose",
+   "en": [
+    "And these are the words of the poem which I composed about him,",
+    "and according to human ability I spoke of him:"
+   ]
+  },
+  {
+   "b": 241,
+   "kind": "verse",
+   "en": [
+    "I heard the Intellect asking:",
+    "'Who will be a redeemer for the sciences?"
+   ]
+  },
+  {
+   "b": 242,
+   "kind": "verse",
+   "en": [
+    "Whom shall I send, and who will go for me [Isa 6:8]?",
+    "And for whom is all the desire of Israel [1 Sam 9:20]?"
+   ]
+  },
+  {
+   "b": 243,
+   "kind": "verse",
+   "en": [
+    "Who is this who shall rise up, who shall be raised on high [2 Sam 23:1]",
+    "in poetry in place of Immanuel?"
+   ]
+  },
+  {
+   "b": 244,
+   "kind": "verse",
+   "en": [
+    "Who is this who, to uncover every sealed secret,",
+    "shall be wiser than Daniel [Ezek 28:3]?"
+   ]
+  },
+  {
+   "b": 245,
+   "kind": "verse",
+   "en": [
+    "Who will capture Kiriath-sepher,",
+    "and rise up for me in place of Othniel [Josh 15:16-17]? ⚠4"
+   ]
+  },
+  {
+   "b": 246,
+   "kind": "verse",
+   "en": [
+    "And I answered: 'I have found a peg [Isa 22:23]",
+    "upon which to hang these virtues,"
+   ]
+  },
+  {
+   "b": 247,
+   "kind": "verse",
+   "en": [
+    "for a child has been born to us, a son",
+    "has been given to us [Isa 9:5]; through him we shall be redeemed!"
+   ]
+  },
+  {
+   "b": 248,
+   "kind": "verse",
+   "en": [
+    "The government shall be upon his shoulder [Isa 9:5],",
+    "even if Moses and Samuel should arise [Jer 15:1]."
+   ]
+  },
+  {
+   "b": 249,
+   "kind": "verse",
+   "en": [
+    "Had you seen the splendor of his majesty,",
+    "you would have seen the chief of Magdiel [Gen 36:43]."
+   ]
+  },
+  {
+   "b": 250,
+   "kind": "verse",
+   "en": [
+    "You will forget the majesty of Joseph the Righteous,",
+    "and the princely office of Rabban Gamliel;"
+   ]
+  },
+  {
+   "b": 251,
+   "kind": "verse",
+   "en": [
+    "you will forget the majesty of the heads of the fathers' houses,",
+    "the splendor of Omri the son of Michael [1 Chr 27:18];"
+   ]
+  },
+  {
+   "b": 252,
+   "kind": "verse",
+   "en": [
+    "you will forget the majesty of Mikloth the ruler [1 Chr 27:4],",
+    "Ira the son of Ikkesh, and Asahel [1 Chr 27:24, 1 Chr 27:26],"
+   ]
+  },
+  {
+   "b": 253,
+   "kind": "verse",
+   "en": [
+    "the majesty of the prince Shamhuth the Izrahite [1 Chr 27:8],",
+    "the majesty of Jashobeam the son of Zabdiel [1 Chr 27:2]."
+   ]
+  },
+  {
+   "b": 254,
+   "kind": "verse",
+   "en": [
+    "Had he been in the days of Darius,",
+    "the son of Shealtiel [Hag 1:1] would not have found favor;"
+   ]
+  },
+  {
+   "b": 255,
+   "kind": "verse",
+   "en": [
+    "had you heard his voice in song,",
+    "you would have heard Heman the son of Joel [1 Chr 15:17]."
+   ]
+  },
+  {
+   "b": 256,
+   "kind": "verse",
+   "en": [
+    "You will forget the songs of Asaph the chief [1 Chr 16:5],",
+    "the song of Mattithiah and Jeiel [1 Chr 16:5]."
+   ]
+  },
+  {
+   "b": 257,
+   "kind": "verse",
+   "en": [
+    "Should you see his house, you would see",
+    "the Temple Mount with the Harel [Ezek 43:15];"
+   ]
+  },
+  {
+   "b": 258,
+   "kind": "verse",
+   "en": [
+    "should you see the rain of his generous gifts [Ps 68:10],",
+    "you will forget Mattanah and Nahaliel [Num 21:19]. ⚠5"
+   ]
+  },
+  {
+   "b": 259,
+   "kind": "verse",
+   "en": [
+    "And in every wisdom he has a monument and a name [Isa 56:5],",
+    "and in every understanding his strength is unto God."
+   ]
+  },
+  {
+   "b": 260,
+   "kind": "verse",
+   "en": [
+    "If you do not find wisdom in him,",
+    "you would not find it in Bezalel [Exod 31:2-3]."
+   ]
+  },
+  {
+   "b": 261,
+   "kind": "verse",
+   "en": [
+    "He will not eat the bread of wickedness [Prov 4:17],",
+    "and with his dainties he will not defile himself [Dan 1:8];"
+   ]
+  },
+  {
+   "b": 262,
+   "kind": "verse",
+   "en": [
+    "he will cleave to the holy ones of the Most High [Dan 7:18],",
+    "and will even be content to dwell with them."
+   ]
+  },
+  {
+   "b": 263,
+   "kind": "verse",
+   "en": [
+    "Had you seen the majesty of his companion,",
+    "you would forget the majesty of the prince Michael [Dan 10:21];"
+   ]
+  },
+  {
+   "b": 264,
+   "kind": "verse",
+   "en": [
+    "you will forget Matred the daughter of Me-zahab [Gen 36:39],",
+    "you will forget Naamah and Mehetabel [Gen 36:39];"
+   ]
+  },
+  {
+   "b": 265,
+   "kind": "verse",
+   "en": [
+    "you will forget the splendor of Tamar, you will forget",
+    "the majesty of Bath-shua the daughter of Ammiel [1 Chr 3:5];"
+   ]
+  },
+  {
+   "b": 266,
+   "kind": "verse",
+   "en": [
+    "you will forget the beauty of Sarah, you will forget",
+    "Rebekah who was born to Bethuel [Gen 24:15]."
+   ]
+  },
+  {
+   "b": 267,
+   "kind": "verse",
+   "en": [
+    "Had Eleazar seen her,",
+    "he would not have desired the daughters of Putiel [Exod 6:25];"
+   ]
+  },
+  {
+   "b": 268,
+   "kind": "verse",
+   "en": [
+    "had Esau seen her, he would not",
+    "have taken Mahalath the daughter of Ishmael [Gen 28:9];"
+   ]
+  },
+  {
+   "b": 269,
+   "kind": "verse",
+   "en": [
+    "had Merab been like her likeness,",
+    "she would not have been given to Adriel [1 Sam 18:19];"
+   ]
+  },
+  {
+   "b": 270,
+   "kind": "verse",
+   "en": [
+    "had you seen her wisdom,",
+    "you would have seen the wisdom of Raziel;"
+   ]
+  },
+  {
+   "b": 271,
+   "kind": "verse",
+   "en": [
+    "had you heard a song from her mouth,",
+    "then you would have heard the voice of Gabriel."
+   ]
+  },
+  {
+   "b": 272,
+   "kind": "verse",
+   "en": [
+    "Righteousness she pursues [Deut 16:20]—as her name is, so is she [1 Sam 25:25];",
+    "she walks humbly with God [Mic 6:8]."
+   ]
+  },
+  {
+   "b": 273,
+   "kind": "verse",
+   "en": [
+    "All graceful does [Prov 5:19] besides her—there is no",
+    "good in them, save to send them to Azazel [Lev 16:10]!"
+   ]
+  },
+  {
+   "b": 274,
+   "kind": "verse",
+   "en": [
+    "If you desire to know to whom",
+    "this virtue belongs—it belongs to Jehiel!"
+   ]
+  },
+  {
+   "b": 275,
+   "kind": "verse",
+   "en": [
+    "He shall bear majesty [Zech 6:13]; there is no need to ask anymore:",
+    "'Who will be a redeemer for the sciences?''"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "שורה ושערה נסמן",
+   "note": "Isa 28:25 has שׂוֹרָה וּשְׂעֹרָה נִסְמָן ('wheat in rows and barley in its appointed place'), here vocalized שְׂעָרָה ('tempest')."
+  },
+  "2": {
+   "he": "ומחי קבלו",
+   "note": "Ezek 26:9 ('the blow of his battering-ram'); here used anatomically as a double entendre."
+  },
+  "3": {
+   "he": "צדקה",
+   "note": "Tzedakah means 'righteousness' or 'charity', playing on 239.15 and 272.1."
+  },
+  "4": {
+   "he": "קרית ספר",
+   "note": "Literally 'City of the Book', used here for mastery of books and learning."
+  },
+  "5": {
+   "he": "מתנה נחליאל",
+   "note": "Biblical place names that literally mean 'a gift' and 'stream/heritage of God'."
+  }
+ }
+}

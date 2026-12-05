@@ -1,0 +1,147 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 16.8,
+ "cost": 0.03112,
+ "usage": {
+  "prompt_tokens": 2310,
+  "completion_tokens": 1094,
+  "total_tokens": 3404,
+  "cost": 0.03112,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03112,
+   "upstream_inference_prompt_cost": 0.00924,
+   "upstream_inference_completions_cost": 0.02188
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "blocks": [
+  {
+   "b": 387,
+   "kind": "verse",
+   "en": [
+    "The day the arrogant and all who do",
+    "wickedness shall then be thrust down in His wrath, [Mal 3:19]"
+   ]
+  },
+  {
+   "b": 388,
+   "kind": "verse",
+   "en": [
+    "they shall be as stubble and as chaff for the day that comes,",
+    "and His fire and His flame shall burn them up. [Mal 3:19]"
+   ]
+  },
+  {
+   "b": 389,
+   "kind": "verse",
+   "en": [
+    "There shall shine forth unto you, then, O fearers of God,",
+    "a sun of righteousness, the light of His salvation; [Mal 3:20]"
+   ]
+  },
+  {
+   "b": 390,
+   "kind": "verse",
+   "en": [
+    "magnified and praised be the Lord of the universe,",
+    "blessed forevermore be His holy name."
+   ]
+  },
+  {
+   "b": 391,
+   "kind": "verse",
+   "en": [
+    "The Rock—His pleasantness has overcome us,",
+    "He whose secret and whose essence are hidden."
+   ]
+  },
+  {
+   "b": 392,
+   "kind": "verse",
+   "en": [
+    "On the day when hearts long to magnify Him",
+    "and to exalt Him, each man according to his blessing— [Gen 49:28]"
+   ]
+  },
+  {
+   "b": 393,
+   "kind": "verse",
+   "en": [
+    "the praise of tongues shall then turn into",
+    "weariness and falling short of His greatness."
+   ]
+  },
+  {
+   "b": 394,
+   "kind": "verse",
+   "en": [
+    "And at the time when hearts strive",
+    "to search out the foundation of His majesty and His essence—"
+   ]
+  },
+  {
+   "b": 395,
+   "kind": "verse",
+   "en": [
+    "their knowledge shall then turn into folly,",
+    "their hands shall fall short of knowing Him."
+   ]
+  },
+  {
+   "b": 396,
+   "kind": "verse",
+   "en": [
+    "Therefore in my song I will keep for my mouth",
+    "a muzzle [Ps 39:2], and silence is His praise [Ps 65:2]."
+   ]
+  },
+  {
+   "b": 397,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I have seen the voice of your thunder in the wheel [Ps 77:19] of rhymes,",
+    "breaking the cedars [Ps 29:5],",
+    "and every man beside you shall despair of friendship,",
+    "for the voice of your love hews out fire for loves! [Ps 29:7] ⚠1",
+    "And behold, I swear by Him who made us this soul [Jer 38:16]",
+    "that there is none to be compared unto you [Ps 40:6] in eloquence and in rhymes.",
+    "Blessed is He who has brought you thus far [2 Sam 7:18],",
+    "for without you my soul is cast off from peace [Lam 3:17].",
+    "And now, swear to me, O chief of my joy [Ps 137:6],",
+    "that you will not deal falsely [Gen 21:23] with my love,",
+    "and that you will not afflict my heart any more with your wandering."
+   ]
+  },
+  {
+   "b": 398,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let my lord, the western lamp [b. Menahot 86b], know",
+    "that your love I have desired from of old,",
+    "and upon my neck as a necklace I have bound it [Prov 1:9, 6:21],",
+    "and now that I have found it,",
+    "here I will dwell, for I have desired it [Ps 132:14].",
+    "So I dwelt with the Prince, and I gathered his myrrh [Song 5:1] and ate his delicacies,",
+    "in joy and in gladness of heart, for the abundance of all things [Deut 28:47]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "חוצב לאהבות אש",
+   "note": "Play on Ps 29:7 חֹצֵב לַהֲבוֹת אֵשׁ ('hews out flames of fire'), reading לַהֲבוֹת ('flames') as לָאֲהָבוֹת ('for loves')."
+  }
+ }
+}

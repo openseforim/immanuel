@@ -1,0 +1,1718 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 224.6,
+ "cost": 0.475348,
+ "usage": {
+  "prompt_tokens": 32172,
+  "completion_tokens": 17333,
+  "total_tokens": 49505,
+  "cost": 0.475348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.475348,
+   "upstream_inference_prompt_cost": 0.128688,
+   "upstream_inference_completions_cost": 0.34666
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "title_en": "The Seventeenth Maḥberet",
+ "short_en": "Immanuel and the Prince contend in verse with a beautiful lady's ugly husband.",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said Immanuel the author: When I returned with the Prince from the house of the splendid lady,",
+    "for whom solid gold cannot be given in exchange, nor silver weighed for her price [Job 28:15],",
+    "the heart of the Prince was like a burning oven [Hos 7:4],",
+    "inflamed with desire for her and burning,",
+    "raising a cry of destruction [Isa 15:5],",
+    "and driven like chaff from the threshing-floor [Hos 13:3],",
+    "and rebuking all the delights of Time. And it came to pass one day that he said to me: I adjure you by the covenant of love that is between us,",
+    "that the two of us go to the house of the lady,",
+    "for I am inflamed with desire for her,",
+    "and with a fierce love have I loved her,",
+    "and her songs have found favor in my eyes,",
+    "and I have set my heart to gird up my loins [1 Kings 18:46]",
+    "and to rouse my thoughts",
+    "according to the pace of the work that is before me [Gen 33:14],",
+    "and to compose poems upon the love of her—perhaps she will favor me [Gen 32:21].",
+    "And you too, prepare yourself and make ready [Ezek 38:7] poems refined in the crucible of beauty,",
+    "purified sevenfold [Ps 12:7], without blemish,",
+    "let them be weighed in the balances [Job 6:2],",
+    "desirable to make one wise and a delight to the eyes [Gen 3:6, Gen 2:9],",
+    "that they may cleave the heart of the lady in two;",
+    "and let us reveal to her the hidden treasure of our heart,",
+    "and the fire of desire that is hidden in our bosom [Job 31:33]—",
+    "perhaps she will lighten our grief. Then I said to the Prince: Set your steps to the way [Ps 85:14],",
+    "and bow your heavens [Ps 144:5],",
+    "and bring forth your pearls and your jacinths,",
+    "and your chests of rich brocades [Ezek 27:24]",
+    "from among your storehouses [Deut 28:8],",
+    "and my heart is after you among your peoples [Judg 5:14],",
+    "and upon the mountains of the gazelle lift up your banners [Isa 13:2]:",
+    "my people are as your people, my horses as your horses [1 Kings 22:4]. Then we rose and went to the house of the beautiful gazelle,",
+    "fruitful and full of branches [Ezek 19:10],",
+    "to gather her honeycomb and her nectar [Song 5:1],",
+    "and we found her looking out through the window [Judg 5:28];",
+    "the sun is put to shame when it comes forth [Isa 24:23],",
+    "and the sun refused to show its splendor before her face;",
+    "and her husband, a reproach of men and despised of the people [Ps 22:7],",
+    "was standing at the parting of the way [Ezek 21:26] like a man distraught,",
+    "and speaking words of contention with her [Deut 17:8],",
+    "mourning and with his head covered [Esth 6:12], like a man burying his father.",
+    "And I said to the Prince: Cursed be the man who joined this union!",
+    "This is the husband of the fair one—may he be broken suddenly [Prov 6:15]!",
+    "And now let us strengthen our forces [Eccl 10:10],",
+    "and break in pieces the doors of bronze [Isa 45:2],",
+    "and deal subtly [1 Sam 23:22],",
+    "and make ourselves as strangers [Gen 42:7];",
+    "and as though we did not know him, let us speak of the lady to his face,",
+    "and take him for a lover,",
+    "and for a man who robs and defrauds another man's wife;",
+    "and let us congratulate him that he desires such a lady,",
+    "and let us speak before him words of desire in rhymes,",
+    "and make signs to the lady,",
+    "to see whether he conceals dishonor [Prov 12:16] or answers roughly [Prov 18:23]."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is a time to test;",
+    "the thing that you have spoken is good to do [Deut 1:14]!"
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when we drew near to them, that the Prince said: Peace be to the prince of lovers,",
+    "and peace be to the lily of the valleys [Song 2:1]!",
+    "And the lady laughed and said: And upon you be peace, O beloved lovers,",
+    "who are engraved upon the heart of the does!",
+    "Then answered the husband of the woman who was slain [Judg 20:4],",
+    "after he had sighed a sigh from his heart,",
+    "and said: I see today that you have taken me for a lover,",
+    "and for one who robs and defrauds another's wife;",
+    "I am not as you have thought me,",
+    "and this is the sign to me that you have not recognized me.",
+    "And the Prince said: Do not tremble, O friend, and do not be appalled;",
+    "we have known you for a lover from yesterday and the day before.",
+    "And there is no wonder if you have desired the queen of heaven [Jer 7:18],",
+    "for we too have desired her not one day, nor two days [Num 11:19],",
+    "and had we not lingered, surely by now we would have returned these two times [Gen 43:10].",
+    "And now, behold, we are three lovers here,",
+    "taking hold of the skirt of the doe [Zech 8:23];",
+    "by this let us be tested [Gen 42:15],",
+    "whether we find favor in the eyes of the gazelle:",
+    "let each one of us compose upon the desire for the lady a pleasant poem,",
+    "at which everyone who comes to it will stand still [2 Sam 20:12];",
+    "and it shall be that the man whose poem",
+    "is perfect in its beauty [Ezek 28:12] and its splendor—",
+    "to him we shall leave the lady,",
+    "for to him belongs the right of the firstborn [Deut 21:17].",
+    "And I will set my face first to praise her splendor;",
+    "perhaps it will be pleasing in her eyes and I shall dwell upon her mountains and upon her hill [Isa 14:25]. And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "verse",
+   "en": [
+    "I did not believe those who told me last night:",
+    "There is a doe that mocks the moon,"
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "verse",
+   "en": [
+    "until I beheld her who says to the sun,",
+    "when it rises in the east: Go up, baldhead [2 Kings 2:23]!"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when he had finished the poem,",
+    "that he said: Behold, I have praised the splendid lady;",
+    "and now let each one of you recite his poem,",
+    "and let us see to whom belongs the glory of poetry and its splendor.",
+    "And I answered and said: As I live, if by poetry we appease the lady, my vindication is near [Isa 51:5];",
+    "I also will answer my part [Job 32:17];",
+    "for I too have poems that dart like lightnings [Nah 2:5],",
+    "and sparkle like the color of burnished bronze [Ezek 1:7],",
+    "and easily shatter hearts of stone [Jer 23:29]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "verse",
+   "en": [
+    "A fawn looks out through the lattice [Judg 5:28],",
+    "and in her eyes is a dove or a turtledove [Lev 12:6];"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "verse",
+   "en": [
+    "she sets up my heart as a target [Lam 3:12],",
+    "she shakes its thresholds: Strike the capital [Amos 9:1]!"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "And when she shoots her arrow beside it [1 Sam 20:20],",
+    "she says: You can hear a dream to interpret it [Gen 41:15]. ⚠1"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I had finished the poem,",
+    "that I said to the husband of the lady:",
+    "Recite now, O lover, you too your poem;",
+    "take heed and be quiet, do not fear, and let not your heart be faint [Isa 7:4],",
+    "for if your hand prevails over us in poetry,",
+    "we shall leave to you the desire of the lady. And the man said: By your lives, O pleasant lovers,",
+    "I am a herdsman and a dresser of sycamore figs [Amos 7:14];",
+    "I am no lover, nor the son of a lover [Amos 7:14],",
+    "nor one who robs and defrauds another's wife.",
+    "Indeed, I had a secret matter unto the lady [Judg 3:19],",
+    "and far be it from me to speak of desire or to utter rebellion [Deut 13:6]!",
+    "For the sages have condemned desire, and said of it that it is the key to all trespasses,",
+    "and a bridle that leads astray upon the jaws of the peoples [Isa 30:28];",
+    "and those who possess it have a backbiting tongue and an angry countenance [Prov 25:23];",
+    "and those who walk in its way go about in gloom [Mal 3:14];",
+    "they uncover the nakedness of their father, with their faces turned backward [Gen 9:23];",
+    "and it is the greatest of diseases—they call it a spiritual sickness, ⚠2",
+    "and its root is planted in the brain,",
+    "and it is the dregs of the cup of staggering [Isa 51:17],",
+    "and it is not good for the mind to desire, yet it is good to desire knowledge."
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And the poet said:"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "Desire is a spiritual sickness,",
+    "its root is planted in the brain;"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "it is not good for you in your mind to desire,",
+    "yet it is good to desire knowledge."
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Why do you hide",
+    "your desire, O greyhound Strong-in-the-Loins [Prov 30:31],",
+    "when you desire twice as much as we [2 Kings 2:9]?",
+    "And who would not desire the daughter of Jerusalem [Isa 37:22],",
+    "who has stolen Venus and Jupiter from among the stars of heaven ⚠3",
+    "so that they have become eyes for her [Num 10:31]?",
+    "And for some time now I have stood gazing in wonder [Gen 24:21]",
+    "at the sight of my eyes which I see in her [Deut 28:34];",
+    "for I look at the heavens, and behold, Venus and Jupiter are not there;",
+    "I did not know whether they had gone into exile for their iniquity;",
+    "and I asked the astrologers [Isa 47:13] whether they knew of them,",
+    "and they said that in the face of the lady they had seen them,",
+    "engraved like the engravings of a signet [Exod 28:11],",
+    "and set in settings of gold [Exod 28:13, Exod 28:20]. And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "I muster the host of the height [Isa 24:21] and I see that",
+    "the place of Jupiter and the light of Venus are missing [1 Sam 20:25];"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "and I asked all the astrologers of the sky [Isa 47:13]:",
+    "Who is he, and where is he [Esth 7:5], who has erred"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "to steal this day the stars of the height,",
+    "and to set the earth in sorrow?"
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "And they said to me: O friend, your question—",
+    "we have searched it out greatly to attain it!"
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "Jupiter and Venus are not lacking [Isa 40:26], for",
+    "upon the circle of the earth [Isa 40:22] their brightness shines;"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "only they have come down and dwelt upon the head",
+    "of a fawn, hedged about with the lily of beauty [Song 7:3]:"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "behold her right eye—you will see Jupiter;",
+    "behold her left eye—you will see Venus!"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince had finished his verses,",
+    "that I came after him and confirmed his words [1 Kings 1:14],",
+    "and I said: By your lives, O lovers! I too will speak like you,",
+    "and compose a word of desire upon the love of the lady;",
+    "for the lady is the dearly beloved of my soul [Jer 12:7],",
+    "and I will set the desire of her love as a crown upon my head [Job 31:36];",
+    "and would that my left hand were under her head [Song 2:6],",
+    "and with my right hand I would embrace her [Song 2:6], and my soul would be bound up with her soul [Gen 44:30];",
+    "all pleasantness would be mine for a possession;",
+    "I would suck and be satisfied from the breast of her consolations [Isa 66:11],",
+    "and eat of her dainties [Ps 141:4],",
+    "and gather her myrrh and her spices [Song 5:1];",
+    "and if thieves came to me, or robbers by night [Obad 1:5], they would not toil in vain [Isa 65:23];",
+    "they would steal their fill [Obad 1:5] and be satisfied,",
+    "and I would not say: Depart, depart, do not touch [Lam 4:15]! And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "verse",
+   "en": [
+    "Would that my left hand were under",
+    "your head, O graceful gazelle [Song 2:6], and my mouth at the breast"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "sucking; and if a robber came to me [Obad 1:5],",
+    "I would not say that my tent was despoiled [Jer 4:20]! ⚠4"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I had finished the poem,",
+    "that the anger of the lady's husband burned,",
+    "and he said: Woe to you, he-goats,",
+    "empty and reckless men [Judg 9:4],",
+    "lying down and dreaming [Isa 56:10],",
+    "whose paths are crooked and who are devious in their tracks [Prov 2:15]!",
+    "I see your faces hurrying to lust,",
+    "and despising the ways of nobility,",
+    "as though your fathers had not stood upon Mount Gerizim [Deut 27:12]!",
+    "Do you not know that the lady has kinsmen and brothers,",
+    "and she is like a lily among the thorns [Song 2:2]?",
+    "And how can you see for her false and misleading visions [Lam 2:14],",
+    "when she has a husband who seals the measure of perfection [Ezek 28:12],",
+    "and any man who touches them will find iron and the shaft of a spear [2 Sam 23:7]?",
+    "They will plow upon the back of the lovers and make long their furrows [Ps 129:3],",
+    "and turn the shadow of the steps backward [2 Kings 20:11]!",
+    "And what have you to do with a wench or two [Judg 5:30],",
+    "with insolence two cubits thick upon your faces?",
+    "Return to your tents, and lie down between the sheepfolds [Ps 68:14]!",
+    "I say, it is but talk of the lips [2 Kings 18:20];",
+    "why then have you drawn near to the wall [2 Sam 11:20]?",
+    "And now, counsel and strength are needed for the war [2 Kings 18:20]!",
+    "And one must wonder at you, O sons of a sorceress [Isa 57:3],",
+    "that those who see you account you men of sense and understanding—",
+    "how then are you enticed after a woman who appears fair as the moon [Song 6:10],",
+    "when in truth a cloud dwells upon her [Job 3:5]?",
+    "Has it not been told to you from the beginning [Isa 40:21] that one must not trust in the whiteness of a doe,",
+    "since how many black ones have turned white after being plastered over [Lev 14:43],",
+    "and they are a spreading-place for nets [Ezek 26:5] and snares [Eccl 7:26]?"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "prose",
+   "en": [
+    "And the poet said:"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "verse",
+   "en": [
+    "O friends! In the whiteness of a doe, if you did not know",
+    "her yesterday, do not put your trust;"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "verse",
+   "en": [
+    "for my eye has seen one blacker than soot [Lam 4:8]",
+    "turn white after being plastered over [Lev 14:43]."
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "Moreover, I have seen in my thoughts,",
+    "and laid it to my heart [Eccl 7:2],",
+    "that how many of the ugly ones, who were like dung upon the ground [Ps 83:11],",
+    "fatness makes fair;",
+    "and instead of being blasted by the east wind [Gen 41:6]",
+    "and despised bondwomen,",
+    "when they grow fat they are accounted among the fair ones,",
+    "and become like tearing lions,",
+    "panting after the dust of the earth on the head of the lovers [Amos 2:7]!",
+    "And one of the men of counsel said,",
+    "by way of parable and figure [Prov 1:6],",
+    "that as Aristotle was walking to and fro,",
+    "he found Fatness walking slowly along;",
+    "and he asked him, to know his manner,",
+    "and he answered that such was his expectation:",
+    "to make fair the ugly ones",
+    "and to whiten the black ones;",
+    "and when the lovers think that they have desired splendid forms,",
+    "then they are riders on white asses [Judg 5:10]."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "And he said in his poem:"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "Yesterday or the day before, fats and tallows—",
+    "I met them in the valley of tidings."
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "I asked them: O friends, where have you made a raid [1 Sam 27:10]?",
+    "They answered me: To adorn the ugly ones!"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And every wise-hearted man ought to save himself from their cunning,",
+    "and let his bow abide in strength [Gen 49:24],",
+    "lest the violence of women cover them, and the destruction of beasts terrify them [Hab 2:17],",
+    "for their sun is greater than their shade [m. Avot 3:17]; ⚠5",
+    "and the sages have already said,",
+    "and it is revealed to all the peoples [Esth 3:14],",
+    "that woman is snares and nets [Eccl 7:26],",
+    "and she is the cause of all bitterness of soul and enmity and strife,",
+    "and the cause and reason for death and every travail:",
+    "he who is pleasing before God shall escape from her, but the sinner shall be captured by her [Eccl 7:26].",
+    "And the sage said:",
+    "Woman is the cause of every evil, from great to small,",
+    "and she is a net which Satan has spread. And the poet said:"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "I find more bitter than death [Eccl 7:26]",
+    "women—their expectation is put to shame [Zech 9:5];"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "verse",
+   "en": [
+    "we are her prey, they are like a net",
+    "which the hand of Satan has spread."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And therefore, he among the servants of the Lord who fears His word [Exod 9:20],",
+    "and dreads His fire and His torches,",
+    "will guard himself from the arrows of her eyes,",
+    "and shut his eyes from looking upon her face [Isa 33:15];",
+    "and if her Urim and her Thummim dazzle him, ⚠6",
+    "let him turn her over, and her blemishes will be revealed to him. And the poet said:"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "verse",
+   "en": [
+    "Wrath and fierce anger, O graceful gazelle, pour out [Ps 78:49]",
+    "upon the doe, and rebuke her dainties;"
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "verse",
+   "en": [
+    "if your heart inclines toward her grace, turn",
+    "her over, and her blemishes will be revealed to you!"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And how many of the wisest of the wise,",
+    "and of the royal seed and of the nobles [Dan 1:3],",
+    "who were a signet upon the tablet of the heart of Time—",
+    "desire has shut tight their eyes [Isa 29:10, Isa 33:15],",
+    "until their eyes were plastered over from seeing, their hearts from understanding [Isa 44:18],",
+    "and they did not discern their latter end [Deut 32:29];",
+    "and they exchanged their glory for shame [Hos 4:7],",
+    "and took double wrath in their hand,",
+    "and placed upon a deer's horn [b. Ketubbot 107b] the Glory who brought them up from nothingness into being,",
+    "and in His love and in His pity redeemed them,",
+    "and bore them and carried them all the days of old [Isa 63:9];",
+    "riders on white asses [Judg 5:10] became their food [Lam 4:10],",
+    "and because of them they journeyed from Mount Shepher and from Hazeroth [Num 33:23, Num 33:17],",
+    "and encamped in Kibroth-hattaavah and in Moseroth [Num 33:16, Num 33:30]. ⚠7",
+    "And one said in his poem,",
+    "when he saw that desire had bound him in its prison: I am the son of wise men [Isa 19:11] and one who understands hidden things,",
+    "and the son of a lion's whelp, and my mother a lioness [Ezek 19:2],"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "yet a gazelle has smeared over and shut tight [Isa 6:10, Isa 29:10] the lights of my heart,",
+    "so as not to see the majesty of the Glory of the Lord! ⚠8"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "And a certain sage said, when the men of his company asked him",
+    "concerning his wisdom",
+    "and the account of his might and his power [Esth 10:2]:",
+    "Know then, my brothers,",
+    "that the cause of my wisdom and the reason for my praises,",
+    "and that the wise watch daily at my gates, waiting at the posts of my doors [Prov 8:34],",
+    "so that my soothing savor has become a memorial for them,",
+    "and it comes to pass that everyone who is bitten, when he sees me, lives [Num 21:8]—",
+    "is this: instead of a lover setting the gazelle before him,",
+    "I have set the Lord always before me [Ps 16:8]."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "To one who asks: Whereby have you been exalted, so that every",
+    "one bitten by Time beholds you and lives [Num 21:8]?"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "I answered him: Instead of setting before me",
+    "the sight of a gazelle—my desire is the Glory of the Lord! ⚠9"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "And there is no wonder if a man loses his majesty and his splendor,",
+    "and an evil spirit from God terrifies him [1 Sam 16:15],",
+    "when he joins himself with a woman to his own hurt [Eccl 8:9],",
+    "and boils breaking forth in blisters are upon him [Exod 9:9],",
+    "and from the pain of his heart he cries out bitterly [Zeph 1:14];",
+    "for behold, the shining sun,",
+    "which is necessarily the greatest of all the host of heaven,",
+    "is never eclipsed except when it is in conjunction with the moon."
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "prose",
+   "en": [
+    "And the poet said:"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "verse",
+   "en": [
+    "Do not wonder at a man whose mandrakes",
+    "of desire have given forth their fragrance today [Song 7:14],"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "verse",
+   "en": [
+    "if, when he joins himself with a fawn,",
+    "the radiance of his majesty flees from him:"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "the sun is never eclipsed except when",
+    "it is in conjunction with the moon!"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "prose",
+   "en": [
+    "And therefore, cease from the desire that goes forth and returns from your mouth [Gen 8:7],",
+    "for of what account is it [Isa 2:22]?",
+    "And give yourselves rest and refreshment,",
+    "and clothe yourselves in garments of freedom from the intellect,",
+    "lest men bitter of soul fall upon you [Judg 18:25],",
+    "and you lose your own lives",
+    "and the lives of your father's house [Judg 18:25]. And the Prince said: Have you thought this a judgment against us,",
+    "to frighten us and to terrify us [2 Chr 32:18],",
+    "by saying that the lady has a husband who seals the measure of perfection [Ezek 28:12]?",
+    "As I live! Behold, I volunteer to snatch the spear from his hand [2 Sam 23:21],",
+    "and he shall go away from before me in gloom [Mal 3:14]!",
+    "And if the lady has seven brothers,",
+    "I will pursue them from mountain to mountain and from hill to hill,",
+    "and I will take the lady for myself despite their anger and their wrath,",
+    "and set her as a seal upon my heart [Song 8:6]!",
+    "And with great eagerness would I know her husband,",
+    "for I would pin him to the wall with the spear [1 Sam 18:11],",
+    "or make my arrows drunk with his blood [Deut 32:42]! Then the Prince turned to the lady",
+    "and said: Behold, I swear by the life of your precious love,",
+    "and by your pure splendor,",
+    "and by the brightness of your rising [Isa 60:3], which is stretched out over the heads of the lovers like the color of the awesome ice [Ezek 1:22],",
+    "and by your eyes, which dart like lightnings [Nah 2:5],",
+    "and by their brows, which bend their bows [Ps 11:2]",
+    "and draw the hearts of the lovers,",
+    "that I will not part from you until you bring me into the chamber of her who conceived you [Song 3:4],",
+    "or show me your husband who seals the measure of perfection [Ezek 28:12]! And the lady laughed and said: By your life, O Prince! If you see him, you will regret it;",
+    "for he is a leprous man, and his head is bald [Lev 13:40, Lev 13:44],",
+    "and all who burden themselves with him shall be severely gashed [Zech 12:3];",
+    "and he is abominable and corrupt [Job 15:16],",
+    "like a wandering bird pushed from the nest [Isa 16:2];",
+    "may an arrow pierce his liver [Prov 7:23]!",
+    "And if you wish to know how I journeyed from Jotbathah to Edrei [Num 33:33, Num 21:33]— ⚠10",
+    "he is the man who is speaking with you; this is my beloved, and this is my friend [Song 5:16]!"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "Then the man was furious with the lady,",
+    "and his wrath burned within him [Esth 1:12],",
+    "and he said: Woe, stubborn cow [Hos 4:16],",
+    "woman of folly [Prov 9:13] and woman of rebellion,",
+    "who walk contrary to me [Lev 26:21]!",
+    "You speak as one of the base women speaks [Job 2:10]!",
+    "May the Lord smite you with grievous boils [Deut 28:35] that shall not cease from yielding fruit [Jer 17:8]!",
+    "Tell me now, O sorceress, what have you seen",
+    "when you despised my holiness,",
+    "and loved their bed, gazing upon the phallus [Isa 57:8]?",
+    "As I live, had not scurf [Lev 22:22] come up upon your goodly fruit [Lev 23:40], ⚠11",
+    "so that you were enticed after the sight of your eyes [Eccl 11:9],",
+    "and your father was an Amorite and your mother a Hittite [Ezek 16:3, Ezek 16:45],",
+    "then you would have seen my true form! And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "You have despised my form, O attire of a harlot [Prov 7:10],",
+    "you were enticed by the sight of your eyes."
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "verse",
+   "en": [
+    "Were it not for the ugliness of your own form, then",
+    "you would have seen my true form!"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "prose",
+   "en": [
+    "And the Prince said, looking at the lady",
+    "with whose soul his soul was bound up [Gen 44:30]:",
+    "Alas, O pleasant and splendid form!",
+    "Is this the one who calls himself the seal of perfection [Ezek 28:12],",
+    "whose face is like the face of a fast-day,",
+    "and who plows upon your back and makes long his furrows [Ps 129:3]?",
+    "Alas, O shining one, son of the dawn! How have you fallen from heaven [Isa 14:12],",
+    "and become the wife of a man who is like a drop from a bucket and like dust on the scales [Isa 40:15]!",
+    "As I live, if you were knocking at my door,",
+    "and leaning upon my love [Song 8:5],",
+    "then it would be known to you that you are embracing a beast in the form of a man!"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "Whom do you embrace, O graceful fawn?",
+    "Upon whom are you leaning [Song 8:5]?"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "Were you mine, it would be known to you that",
+    "now you are embracing a wild beast!"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when he had finished the poem,",
+    "that his wrath burned within him [Esth 1:12],",
+    "and he cried a great and bitter cry [Gen 27:34],",
+    "and wailed a bitter lamentation [Mic 2:4]:",
+    "Woe and alas and ah me!",
+    "He said: We are utterly ruined [Mic 2:4]!",
+    "The cords of Sheol have surrounded us [Ps 18:6],",
+    "and their hand is stretched out still [Isa 5:25]!",
+    "In the house of Israel I have seen a horrible thing [Hos 6:10]:",
+    "that a red heifer, without blemish [Num 19:2] in her mind,",
+    "upon whom no yoke has ever come [Num 19:2],",
+    "and whose like is not upon the dust [Job 41:25],",
+    "has fallen as one falls before wicked men [2 Sam 3:34];",
+    "she writhes in unsparing pain [Job 6:10],",
+    "and her soul is bitter within her [2 Kings 4:27],",
+    "and no man's eye pities her, to have compassion upon her [Ezek 16:5];",
+    "and her husband is a lion in secret places [Lam 3:10] and a bear lying in wait for her [Lam 3:10]!"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "How have hearts been plastered over from understanding [Isa 44:18]!",
+    "How have the eyes of those who see been dimmed [Isa 32:3]!"
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "For I have seen a horrible thing [Jer 23:14, Hos 6:10]:",
+    "that a cow and a bear graze together [Isa 11:7]!"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, before the Prince had finished his poem,",
+    "that I broke into his speech,",
+    "and said: O that I might entreat you, O Prince! Do not withhold from me my allotted bread [Prov 30:8],",
+    "and let me also answer my part [Job 32:17]!"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "I wonder at all who desire with desire,",
+    "how they do not loathe their lives [Gen 27:46];"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "for I have seen a horrible thing [Jer 23:14, Hos 6:10]:",
+    "a thing and its opposite gathered together;"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "for I have seen a cow and a bear",
+    "graze—together they lie down [Isa 11:7]!"
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the man saw that we had opened wide our mouth against him [Ps 35:21],",
+    "and that for his sickness there was no healing or cure,",
+    "he was like a man astonished [Jer 14:9] and faint,",
+    "as though he had been pierced with a sword and swept away;",
+    "he did not open his mouth, like a mute [Isa 53:7],",
+    "hiding himself from my wrath and my fierce anger.",
+    "And the lady was sated with the distress of her husband,",
+    "and then her mouth was filled with laughter, and her lips with shouting [Ps 126:2, Job 8:21];",
+    "and her husband in his distress cried out: Violence!",
+    "The wicked man sees it and is angry; he gnashes his teeth and melts away [Ps 112:10].",
+    "And it came to pass after this that the man lifted up his eyes,",
+    "and set his face toward the Prince,",
+    "and said: I am amazed at you, O Prince,",
+    "a master of wisdom and instruction,",
+    "knowing as I do your high station,",
+    "and the glorious splendor of your greatness [Esth 1:4];",
+    "and I know that you fear the Lord your God and serve Him,",
+    "and you have a gracious wife who upholds honor [Prov 11:16]—",
+    "how then can you desire another's wife?",
+    "Is it good for you that you should defraud [Job 10:3]?",
+    "You ought to have had pity upon the lineage of your fathers,",
+    "and to have rebuked the desire that is not of your covenant [Ezek 16:61];",
+    "why should you die before your time [Eccl 7:17]?",
+    "Turn back, O Prince, from the insolence of your heart, and awake from your sleep,",
+    "and attend in righteousness to the wealth of your treasuries,",
+    "and it shall be to you a restorer of life and a sustainer of your old age [Ruth 4:15];",
+    "else what will you do in your latter end [Jer 5:31]?",
+    "And the sage said to his son: My son, you have an honorable lineage,",
+    "and if you guard it with good deeds, it shall not perish;",
+    "and you have enduring wealth [Prov 8:18]—attend to it in righteousness,",
+    "and know: if you do not attend to it, you will miss it! ⚠12 And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "verse",
+   "en": [
+    "My son! Your lineage is honorable; guard it",
+    "with good deeds, lest you lose it;"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "and your wealth is great; attend to it in righteousness,",
+    "for if you do not attend to it, you will miss it!"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "prose",
+   "en": [
+    "And it is incumbent upon you, O Prince, to discern your latter end [Deut 32:29],",
+    "and to be chastened by the misfortune of your fellow,",
+    "so that others may not be chastened by your misfortune.",
+    "And the sage said in the Book of Proverbs:",
+    "Strike a scorner, and the simple will beware [Prov 19:25].",
+    "And know that God, may He be exalted, has decreed in His wisdom",
+    "that a man who is not chastened by the misfortune of his fellow—",
+    "others shall be chastened by his misfortune. And the poet said:"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "verse",
+   "en": [
+    "Receive instruction, and be chastened by strangers,",
+    "and let not the brutish be chastened by you;"
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "and know that a man who is not chastened by another—",
+    "by him the living God will chasten others!"
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "prose",
+   "en": [
+    "And now, come, let me advise you [Num 24:14], O Prince!",
+    "Put away desire from within you, and deck yourself with the ornament of wisdom and instruction,",
+    "and put on your Thummim and your Urim [Deut 33:8],",
+    "and put away evil from your flesh [Eccl 11:10],",
+    "and nations shall walk by your light [Isa 60:3];",
+    "and if you do this thing [Exod 18:23], and learn my statutes,",
+    "and do not covet your neighbor's wife [Exod 20:14],",
+    "and God so commands you, then you will be able to endure [Exod 18:23],",
+    "and the former days shall be void [Num 6:12], for what has passed is a dream,",
+    "and all this people also shall go to their place in peace [Exod 18:23]."
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "prose",
+   "en": [
+    "Then the Prince answered and said: I know that I have a gracious wife who upholds honor [Prov 11:16];",
+    "yet with all my might I will lean upon the wife of others,",
+    "and I do not care if I look toward a low place.",
+    "And as for this lady, from the day I saw her, I have desired her and coveted her,",
+    "and with an everlasting love have I loved her;",
+    "therefore I have drawn her with lovingkindness [Jer 31:3],",
+    "and bound her as a necklace about my neck [Prov 1:9];",
+    "this is my resting-place forever; here will I dwell, for I have desired her [Ps 132:14]!",
+    "And as for what you say: How can I desire another man's wife?",
+    "Know that I seek favor and search earnestly for good [Prov 11:27];",
+    "indeed, the wife of a son who causes shame and brings reproach [Prov 19:26]",
+    "I do not account a married woman!",
+    "And as for you, since you diminish her conjugal rights [Exod 21:10],",
+    "so that she neither sprouts nor is sown [Deut 29:22],",
+    "it is fitting that evil should touch you.",
+    "And as for what you have advised me, O base fellow,",
+    "to profane and ruin the covenant of desire—",
+    "in this I will not accept your counsel!",
+    "And I know that I have an honorable lineage,",
+    "and I do not fear that in my desiring the lady it will perish;",
+    "and if you ask me concerning it—I am of the stock of Jesse [Isa 11:1],",
+    "and if your counsel is the counsel of Ahithophel, with me is the counsel of Hushai [2 Sam 17:14]!"
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "My friend asked me concerning my lineage,",
+    "and I said: The son of your servant Jesse [1 Sam 17:58]!"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "He said: O gazelle! Take to yourself the counsel of my heart!",
+    "And I answered: The counsel of Hushai is better [2 Sam 17:14]!"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "prose",
+   "en": [
+    "And how should my hands not be steady [Exod 17:12]",
+    "to desire her who is fair as the moon [Song 6:10],",
+    "and perfumed with myrrh and frankincense [Song 3:6]?",
+    "As I live, from the day I knew the delicate one,",
+    "and saw that the mandrakes of her desire had given forth their fragrance [Song 7:14],",
+    "I have recited the blessing over her shining light,",
+    "and not over the new moon! And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "verse",
+   "en": [
+    "Knowing as I do that Levanah is a shared noun",
+    "for the moon and for a white fawn— ⚠13"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "verse",
+   "en": [
+    "I recite the blessing over the graceful gazelle at the renewal",
+    "of her light, and not at the renewal of the moon!"
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "prose",
+   "en": [
+    "And by rights you ought to have held fast to a faithful gratitude toward me,",
+    "since I was in covenant with the lady;",
+    "for I love what you love, and those who hate you I hate [Ps 139:21];",
+    "and you would have had reason to hate me if I hated those who love you",
+    "and loathed your kinsmen;",
+    "and behold, your will is united with my will—",
+    "they come up on a single stalk [Gen 41:5]! And the man said: Do not think, O Prince, that I love the lady;",
+    "for I hate her with the utmost hatred [Ps 139:22]!",
+    "And had I not spared my own honor, lest it be accounted a degradation to me,",
+    "I would have written her a bill of divorce [Deut 24:1]!",
+    "And by the life of Him who acquired my heart, so that it belongs to Him alone in perpetuity [Lev 25:30],",
+    "in my hatred of her I would wish to be bruised and crushed [Lev 22:24]! ⚠14 And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "verse",
+   "en": [
+    "By the life of God, who acquired my heart,",
+    "and my heart belongs to Him alone in perpetuity [Lev 25:30],"
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "verse",
+   "en": [
+    "in my hatred for her who lies in my bosom [Mic 7:5],",
+    "I would wish to be bruised and crushed [Lev 22:24]!"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: And if fate should decree that your wife dies,",
+    "would you catch another gazelle in your net?",
+    "And the man said: By your life, O Prince! If the men of our people should say to me:",
+    "Take a wife, and reign over us,",
+    "I would not wish to take either a queen or a princess,",
+    "and sooner would I wish to be maimed in my member [Deut 23:2]! And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "verse",
+   "en": [
+    "If my people should say: Take a wife",
+    "today, and come, reign over us [Judg 9:10, Judg 9:12]—"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "verse",
+   "en": [
+    "I would wish to be a slave without her,",
+    "or with her to be maimed in my member [Deut 23:2]!"
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Do you not know that it is not good that the man should be alone [Gen 2:18],",
+    "and therefore the woman was created at his side,",
+    "to be a helper corresponding to him [Gen 2:18]?",
+    "And how many among women",
+    "conceal the blemishes of men,",
+    "and satisfy their souls in drought [Isa 58:11],",
+    "and are like merchant ships [Prov 31:14] and guard their possessions!",
+    "And the sage said, when they asked him",
+    "what is good for the sons of men that they should do [Eccl 2:3]—",
+    "he said that a man's good endures [Job 20:21]",
+    "through the intellect that is in him;",
+    "and if there is not this, let him glorify himself in his cast gold;",
+    "and if there is not this, let him take a worthy wife, who will conceal the plague of his heart [1 Kings 8:38];",
+    "and if there is not this, let him keep silent and cover the insolence of his heart within him;",
+    "and if there is not this, the grave shall be a booth over his head and the greater part of him [m. Sukkah 1:1]."
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "prose",
+   "en": [
+    "And he said in his poem:"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "verse",
+   "en": [
+    "They asked me: And what is good in a man?",
+    "I replied: In the intellect that is in him. And if there is not this? I answered them: Wealth,",
+    "to glorify himself in his cast gold."
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "verse",
+   "en": [
+    "And if there is not this? I answered them: A worthy",
+    "companion, who will conceal the blemishes of his heart."
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "verse",
+   "en": [
+    "And if there is not this? I answered them: Silence,",
+    "to cover the insolence of his heart within him."
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "verse",
+   "en": [
+    "And if there is not this? I answered them: The grave",
+    "shall be a booth over his head and the greater part of him [m. Sukkah 1:1]."
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "prose",
+   "en": [
+    "And the man said: Indeed, I know that women were created to be a helper,",
+    "yet few are found of this disposition;",
+    "and how hard it is to endure the company of the evil ones among them—",
+    "neither of them, nor of their multitude, nor of their tumult [Ezek 7:11]!",
+    "And the sage said: By this may a man test his wise soul,",
+    "to know that it has reached an honorable and lofty station:",
+    "that he is able to endure the company of a lewd woman;",
+    "for an evil woman",
+    "will change her hair, but not her nature."
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "verse",
+   "en": [
+    "By this may a man discern his soul: that",
+    "he can endure the company of an evil woman."
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "verse",
+   "en": [
+    "They have compared her to a wolf of the evening [Jer 5:6]:",
+    "she will change her hair, yet not her nature."
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: There is no wonder if we have desired the doe with a mighty desire,",
+    "for we have heard people say that she is still a virgin,",
+    "and those who desire a virgin are more numerous than those who desire a married woman;",
+    "and because of the excellence of the Virgin, God placed her in the heavens",
+    "between Leo and Libra. ⚠15 And the poet said:"
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "verse",
+   "en": [
+    "Flee, my beloved [Song 8:14], flee from a breached city,",
+    "and take a maiden who is a virgin and diligent,"
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "verse",
+   "en": [
+    "and take from my mouth for yourself the explanation of 'maiden':",
+    "shake her from her dust and awaken her! ⚠16"
+   ]
+  },
+  {
+   "b": 100,
+   "kind": "prose",
+   "en": [
+    "And one must wonder at the lady, how she is still alive,",
+    "for you have lifted her up and cast her down [Ps 102:11],",
+    "and as far as the east is from the west [Ps 103:12] you keep her far away,",
+    "and salvation is far from her [Ps 119:155];",
+    "and therefore you shall betroth a wife, and another man shall lie with her [Deut 28:30]!",
+    "And had you learned 'and they shall be coupled together beneath' [Exod 26:24],",
+    "you would have caused all her sighing to cease [Isa 21:2]!",
+    "Do you not know that the moon is never eclipsed, nor is its light halved,",
+    "except when it is far from the sun, from one end to the other [Exod 26:28]? And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "verse",
+   "en": [
+    "A fawn, when she dwells with a young hart,",
+    "shines, beams forth, and is also pleased;"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "verse",
+   "en": [
+    "yet when the beloved of her desire wanders away, over",
+    "his wandering her heart too is drained dry;"
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "verse",
+   "en": [
+    "she resembles the moon: she does not grow dark",
+    "entirely, nor is her light halved,"
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "verse",
+   "en": [
+    "except when she is far from the sun,",
+    "from one end to the other [Exod 26:28]."
+   ]
+  },
+  {
+   "b": 105,
+   "kind": "prose",
+   "en": [
+    "And the man said: Far be it from you, O Prince, to see delusions [Isa 30:10],",
+    "and to say that because of the excellence of the Virgin she was placed in the heavens among the constellations!",
+    "Now behold, if you say thus of Virgo,",
+    "what will you say of Cancer and Scorpio, which are beside her border? ⚠17",
+    "Will you say that because of their excellence they were placed",
+    "among the highest of the stars, how lofty they are [Job 22:12]?"
+   ]
+  },
+  {
+   "b": 106,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "verse",
+   "en": [
+    "Lovers desire a virgin and say:",
+    "Because of her excellence, the heaven was made her habitation [Isa 63:15]."
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "verse",
+   "en": [
+    "I answer them: See the Crab and the Scorpion",
+    "at her side: they are on high—not for any excellence! ⚠18"
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: As I live, your words shall not profit you [Isa 57:12],",
+    "and your parables and yourockeries [Job 17:2] shall not deliver you;",
+    "this lady shall not be yours,",
+    "and whoever rises up against us, whether beast or man, shall not live [Exod 19:13];",
+    "he shall surely be put to death; his blood shall be upon him [Lev 20:9]! And it came to pass, when the lady saw",
+    "that her husband was speaking rebellion against her [Deut 13:6],",
+    "as though she were pregnant by harlotry [Hos 2:6, Gen 38:24],",
+    "that she said in her heart: Since he deals treacherously with me,",
+    "and loathes my desire,",
+    "he has dug a pit and hollowed it out, and shall fall into the ditch he has made [Ps 7:16]!\"",
+    "And she set her heart on increasing his grief,",
+    "until he should groan from his heart;",
+    "and she said to us: Hear me, O pleasant lovers,",
+    "for you are the crown of the days!",
+    "My husband is old, advanced in days [Gen 24:1];",
+    "he comes in darkness, and in darkness he disappears [Eccl 6:4],",
+    "and all his members are like a shadow [Job 17:7];",
+    "they have passed away like reed-boats [Job 9:26],",
+    "and to desire he neither listens nor consents [Isa 1:19].",
+    "And I have fair and choice wares;",
+    "they are the glory of all lands [Ezek 20:6]:",
+    "upper springs and lower springs [Josh 15:19, Judg 1:15]",
+    "that surpass all imaginations [Ps 73:7];",
+    "and my husband is too poor for their valuation [Lev 27:8],",
+    "and he is an unwise son [Hos 13:13].",
+    "And you are two lovers",
+    "knocking at my doors [Judg 19:22];",
+    "I will divide my body for you into two parts.",
+    "Behold my body, whose stature is like a palm tree [Song 7:8],",
+    "and which is like a bridegroom coming forth from his chamber [Ps 19:6]—",
+    "the girdle shall be its border:",
+    "take you first, O Prince,",
+    "and the hand of your friend shall be afterward [Deut 13:10]! Then the Prince lifted up his eyes,",
+    "and saw her body, desirable to those who look upon it,",
+    "and all that was in her, dwelling according to its tribes [Num 24:2],",
+    "in its generalities and its particulars.",
+    "And when the Prince saw a pleasant plant [Isa 5:7, Isa 17:10]—",
+    "the locks of her head like purple [Song 7:6],",
+    "and her lips like the brim of a cup, a lily blossom [1 Kings 7:26], the work of a master craftsman's hands [Song 7:2],",
+    "and the beauty of the eyes,",
+    "and the hail of the teeth, and her knops and her flowers [Exod 25:31],",
+    "and her splendors and her praises,",
+    "and her neck like an ivory tower [Song 7:5]—",
+    "he said: Cursed be the man who would sleep with this lady! ⚠19",
+    "And when he saw the breast of waving that was waved and that was lifted up [Exod 29:27],",
+    "he said: This is the land which the Lord swore to Abram [Gen 15:18, Deut 34:4]!\"",
+    "And he chose for himself the upper portion,",
+    "and said that were it not the honorable and delicate portion,",
+    "it would not have fallen to Moses for a portion [Lev 8:29]. ⚠20 And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "verse",
+   "en": [
+    "What shall I say when I behold above",
+    "the splendor of your likeness as it shines forth?"
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "verse",
+   "en": [
+    "I look toward the earth [Isa 8:22]—and there the desire",
+    "of my soul burns like fire and flashes forth [Exod 9:24];"
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "verse",
+   "en": [
+    "indeed, because of the greatness of your excellence, O doe,",
+    "my soul is stirred up like Sheol beneath [Isa 14:9]! ⚠21"
+   ]
+  },
+  {
+   "b": 113,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, as he finished speaking, that the husband of the fair one saw",
+    "that the lady was offering us her body,",
+    "and he said: Faithfulness has perished [Jer 7:28],",
+    "and it has neither root nor branch [Mal 3:19],",
+    "for the land is utterly polluted [Isa 24:5]!",
+    "And he was wroth in his heart and furious,",
+    "and he devised subtleties in his heart",
+    "to save himself from the hand of tumults;",
+    "and he said to us, his thoughts terrified and fearful [Isa 44:8]:",
+    "Hear me, and may God hear you!",
+    "This day you have accounted me a lover like yourselves,",
+    "and a royal edict has gone forth from before you [Esth 1:19];",
+    "you have decreed a thing, and it was established for you [Job 22:28];",
+    "you said: Let each one of us compose a poem",
+    "concerning the lady,",
+    "and it shall be that the man whose hand prevails in the craft of poetry,",
+    "to him alone we shall leave the gazelle.",
+    "And now, since fate has brought me here,",
+    "made me desolate and wearied me,",
+    "and shown me what I never thought to see,",
+    "behold, I am willing to fulfill your command;",
+    "let there be the two of you, and all the lovers from every quarter [Gen 19:4],",
+    "and let us compose poems upon the love of this harlot;",
+    "and if I do not prevail over you with a new song [Ps 33:3],",
+    "in pure speech [Zeph 3:9], in pleasantness and in holiness,",
+    "that shall be engraved upon the tablet of the heart of Time [Jer 17:1],",
+    "then I will give her to you as a possession [Exod 6:8]!",
+    "Yet know for a certainty that I, like a man oppressed and crushed [Deut 28:33],",
+    "shall disparage the cypress and glorify the thornbush [Isa 55:13];",
+    "for desire I have never known, nor has it ever passed through me,",
+    "but I have ever waved my sword over it,",
+    "and cut it off from within me,",
+    "a thing which I never commanded, nor spoke, nor did it come into my mind [Jer 19:5];",
+    "yet, like a man under compulsion,",
+    "I flee from the terror to the pit [Isa 24:18]!",
+    "And now, present your arguments [Isa 41:21], O men of lewdness,",
+    "and rise up, and let us rise up and go up against her to battle [Obad 1:1],",
+    "and come upon me what may [Job 13:13]! And it came to pass, when the Prince heard his speech,",
+    "his heart exulted within him,",
+    "thinking that he would turn back the edge of his sword [Ps 89:44];",
+    "and he said: This is the day that the Lord has made; let us rejoice and be glad in it [Ps 118:24]!\"",
+    "And he turned to the lady",
+    "and said: Sing aloud and rejoice, O splendid form [Zeph 3:14],",
+    "for this day is a day of good tidings [2 Kings 7:9]!",
+    "For our hand shall prevail in the craft of poetry,",
+    "while his poems wander in the wilderness;",
+    "there is no use in them, neither to winnow nor to cleanse [Jer 4:11];",
+    "and now, what has the straw to do with the wheat [Jer 23:28]?",
+    "Rejoice and be glad, for the rod of him who struck you is broken [Isa 14:29],",
+    "and you shall take refuge under the anointed cherub that covers [Ezek 28:14];",
+    "his fruit shall be sweet to your palate [Song 2:3],",
+    "for behold, I come, and I will dwell in your midst [Zech 2:14]! And the lady said: By your life, O Prince! Even though his form is ugly,",
+    "and his face is like the bottom of a pot [b. Berakhot 55b],",
+    "may the Lord send upon him the curse [Deut 28:20]!",
+    "He has pure speech [Zeph 3:9],",
+    "and his poetry is strong and forceful [Job 16:3, Mic 2:10],",
+    "gathered from the pearls of sayings;",
+    "and if, for the guilt of the people, that son of a harlot should prevail over you with his poetry,",
+    "my hand will be at a disadvantage [b. Bava Kamma 16b];",
+    "and what will my delicate soul do,",
+    "if it falls as a portion to this rebellious old man? And the Prince said: Do not fear, O rose of Sharon [Song 2:1]!",
+    "For I will compose poems about you that will be praised by every mouth and throat,",
+    "and you shall bind them as necklaces about your neck [Prov 1:9] and place them in the ark [Deut 10:2]!",
+    "And the lady said: May God give you an answer of peace [Gen 41:16],",
+    "and may it please the Lord to grant that I go with you!"
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "prose",
+   "en": [
+    "And the man said: How shall the matter of our poems be: in words of honor or in baseness,",
+    "in words of wisdom or in words of madness [Eccl 1:17]? And the Prince said: Let us go to excess in speaking ribaldry,",
+    "until it be accounted baseness to us,",
+    "and let our poems be madness and folly [Eccl 1:17]! And the man said: And who shall be first for the sin-offering [Lev 5:8]?"
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I will redeem today the lily from among the thorns [Song 2:2]!"
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "verse",
+   "en": [
+    "O fawn! Turn away your eyes [Song 6:5]",
+    "from the eyes of one storm-tossed and not comforted [Isa 54:11];"
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "verse",
+   "en": [
+    "you set up my heart as a target [Lam 3:12],",
+    "warred against day by day by your arrows;"
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "verse",
+   "en": [
+    "my soul is cast down within me [Ps 42:7],",
+    "flashing forth like a fire of coals."
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "verse",
+   "en": [
+    "How long will you hide your face,",
+    "and bring down to the earth [Isa 63:6] their lifeblood?"
+   ]
+  },
+  {
+   "b": 121,
+   "kind": "verse",
+   "en": [
+    "O that you would, O fawn, pour out for me [Mal 3:10]",
+    "your blessings—then I would be comforted:"
+   ]
+  },
+  {
+   "b": 122,
+   "kind": "verse",
+   "en": [
+    "the blessings of the mother crouching beneath [Gen 49:25, Deut 22:6],",
+    "the blessings of the breasts and of the womb [Gen 49:25]!"
+   ]
+  },
+  {
+   "b": 123,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince had finished his poem,",
+    "that I came after him and confirmed his words [1 Kings 1:14]."
+   ]
+  },
+  {
+   "b": 124,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 125,
+   "kind": "verse",
+   "en": [
+    "O graceful fawn, spreading vine [Ezek 17:6]!",
+    "Before you my heart is dismayed [Mal 2:5];"
+   ]
+  },
+  {
+   "b": 126,
+   "kind": "verse",
+   "en": [
+    "let me see your countenance [Song 2:14],",
+    "for because of desire for you my appearance is marred [Isa 52:14]."
+   ]
+  },
+  {
+   "b": 127,
+   "kind": "verse",
+   "en": [
+    "Desire for you within my inward parts resembles",
+    "hail mingled with flashing fire [Exod 9:24]."
+   ]
+  },
+  {
+   "b": 128,
+   "kind": "verse",
+   "en": [
+    "Let me hear your voice, my darling [Song 2:14],",
+    "and redeem me from going down to the pit [Job 33:24];"
+   ]
+  },
+  {
+   "b": 129,
+   "kind": "verse",
+   "en": [
+    "bring me into the garden of your delight,",
+    "let me drink spiced wine [Song 8:2],"
+   ]
+  },
+  {
+   "b": 130,
+   "kind": "verse",
+   "en": [
+    "from the choice bounty of the breasts above",
+    "and from the deep that crouches beneath [Gen 49:25, Deut 33:13]!"
+   ]
+  },
+  {
+   "b": 131,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, before I had finished speaking [Gen 24:15], while my poem was still in my mouth,",
+    "that the man said: Do not delay me, seeing the Lord has made my way prosper [Gen 24:56]!"
+   ]
+  },
+  {
+   "b": 132,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 133,
+   "kind": "verse",
+   "en": [
+    "How fair is your love [Song 4:10], O fawn!",
+    "The light of your cheek reigns over every light;"
+   ]
+  },
+  {
+   "b": 134,
+   "kind": "verse",
+   "en": [
+    "I have fallen into the net of your love,",
+    "as fish fall before a cormorant;"
+   ]
+  },
+  {
+   "b": 135,
+   "kind": "verse",
+   "en": [
+    "from fear of your rebuke I flee,",
+    "from your heat unto the majesty of your shade;"
+   ]
+  },
+  {
+   "b": 136,
+   "kind": "verse",
+   "en": [
+    "I wash my garment [Gen 49:11] with the blood of my tears,",
+    "I spread it out to the light of your shining [Job 29:3];"
+   ]
+  },
+  {
+   "b": 137,
+   "kind": "verse",
+   "en": [
+    "I have chosen today to stand at the threshold [Ps 84:11],",
+    "to be with you, to lie beside you [Gen 39:10];"
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "verse",
+   "en": [
+    "O my darling! Do not hold back for me",
+    "the riding, unless I bid you [2 Kings 4:24]!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "תשמע חלום לפתר",
+   "note": "In Gen 41:15 this means 'you hear a dream to interpret it'; here it can also be read 'you shall hear a dream—to be interpreted!' i.e. your hope is only a dream."
+  },
+  "2": {
+   "he": "מחלה רוחנית",
+   "note": "Or 'melancholia / mental illness' (a standard medieval medical term for lovesickness)."
+  },
+  "3": {
+   "he": "נגה וצדק",
+   "note": "The planets Venus and Jupiter; literally 'brightness and righteousness'."
+  },
+  "4": {
+   "he": "שד ... שודד ... שדד",
+   "note": "Play on שד (breast), שודד (robber), and שדד (despoiled)."
+  },
+  "5": {
+   "he": "חמתן מרבה מצלתן",
+   "note": "Play on חמה: 'their sun (heat) is greater than their shade' [m. Avot 3:17] and 'their wrath is greater than their protection'."
+  },
+  "6": {
+   "he": "אוריה ותמיה",
+   "note": "Literally 'her Urim and her Thummim' [Exod 28:30], here used for 'her lights and her perfections'."
+  },
+  "7": {
+   "he": "מהר שפר ומחצרות ... בקברות התאוה ובמוסרות",
+   "note": "Wilderness stations from Num 33, read according to their literal senses: from 'the Mount of Beauty' and 'Courts' to 'the Graves of Lust' and 'Bonds'."
+  },
+  "8": {
+   "he": "צבי־יה – צביה",
+   "note": "Play on צבי־יה ('the Glory of the Lord') and צביה ('a gazelle')."
+  },
+  "9": {
+   "he": "צביה – צביי צבי־יה",
+   "note": "Play on צביה ('gazelle'), צביי ('my desire / my glory'), and צבי־יה ('the Glory of the Lord')."
+  },
+  "10": {
+   "he": "מיטבתה אל אדרעי",
+   "note": "Place-names [Num 33:33, Num 21:33] used as a pun on טוב ('good') and רע ('evil'): from good fortune to bad."
+  },
+  "11": {
+   "he": "פרי הדרך חזזית",
+   "note": "Or 'had not a lichen come up upon your eyes (taking פרי הדרך figuratively for the eyes)'."
+  },
+  "12": {
+   "he": "אם לא תפקדנו – תפקדנו",
+   "note": "Play on two senses of פקד: 'if you do not attend to it, you will find it missing' [1 Sam 25:15, Isa 27:3]."
+  },
+  "13": {
+   "he": "לבנה ... לבנה",
+   "note": "Play on לבנה ('moon') and לבנה ('white')."
+  },
+  "14": {
+   "he": "מעוך וכתות",
+   "note": "Terms for a castrated animal in Lev 22:24."
+  },
+  "15": {
+   "he": "הבתולה ... בין ארי ומאזנים",
+   "note": "The zodiac sign Virgo stands between Leo and Libra."
+  },
+  "16": {
+   "he": "נערה ... נערה מעפרה",
+   "note": "Play on נערה ('maiden') and נערה ('shake her', from Isa 52:2)."
+  },
+  "17": {
+   "he": "סרטן ועקרב",
+   "note": "The zodiac signs Cancer ('Crab') and Scorpio ('Scorpion'), which flank Leo and Libra."
+  },
+  "18": {
+   "he": "למעלה – לא למעלה",
+   "note": "Play on לְמַעְלָה ('on high / above') and לְמַעֲלָה ('for excellence / merit')."
+  },
+  "19": {
+   "he": "יהיה ישן",
+   "note": "Literally 'would be asleep' (i.e. would sleep instead of making love to her)."
+  },
+  "20": {
+   "he": "חזה התנופה ... למשה למנה",
+   "note": "In Lev 8:29 the breast of the ram of ordination (חזה התנופה) becomes Moses's portion; here applied to the lady's upper body."
+  },
+  "21": {
+   "he": "תרגז יחידתי שאול מתחת",
+   "note": "Alluding both to the lower half of her body left to Immanuel and to Isa 14:9 ('Sheol beneath is stirred up')."
+  }
+ }
+}

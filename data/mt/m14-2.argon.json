@@ -1,0 +1,236 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 34.6,
+ "cost": 0.056944,
+ "usage": {
+  "prompt_tokens": 4536,
+  "completion_tokens": 1940,
+  "total_tokens": 6476,
+  "cost": 0.056944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.056944,
+   "upstream_inference_prompt_cost": 0.018144,
+   "upstream_inference_completions_cost": 0.0388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "blocks": [
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "And therefore, O Prince, contend with your inclination,",
+    "which sought to drive you away from your Creator,",
+    "and break its yoke from off your neck [Gen 27:40],",
+    "and bring your neck into the service of God [Jer 27:12],",
+    "higher than the high [Eccl 5:7] and exalted above all the high ones,",
+    "to bless His name in assemblies [Ps 68:27],",
+    "who is majestic in holiness and awesome in praises [Exod 15:11],",
+    "to declare His lovingkindness in the morning and His faithfulness in the nights,",
+    "upon a ten-stringed instrument and upon a lute [Ps 92:3-4]—",
+    "for childhood and youth are vanity [Eccl 11:10].",
+    "And He will bring you up out of the pit of tumult and the miry clay [Ps 40:3],",
+    "if you remove from your midst the yoke, the pointing of the finger, and speaking wickedness [Isa 58:9]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "Wherewith shall God redeem you from the hand of Sheol [Ps 49:16]",
+    "beneath [Prov 15:24], and the pit of tumult and the miry clay [Ps 40:3]—"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "if not when your intellect removes from your midst",
+    "the yoke, the pointing of the finger, and speaking wickedness [Isa 58:9]?"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "prose",
+   "en": [
+    "And the degree that has height above all degrees",
+    "is to turn oneself from beastliness to godliness;",
+    "and therefore the degree of humanity is to take hold of the quality of asceticism,",
+    "whereby he who holds fast to it shall be whole,",
+    "and eat, and live forever [Gen 3:22],",
+    "and to leave behind the pleasures of Time,",
+    "and to set the peg of the intellect fastened in a sure place [Isa 22:23]. When the Prince and his company heard my words,",
+    "they trembled at my voice and were drawn after me [1 Sam 7:2],",
+    "and they said to me: In your kindness, make known to us asceticism and its aim,",
+    "and its statute and its ordinance,",
+    "for as for its ways—the matters concerning them are hidden from us;",
+    "and now bring them out to us, that we may know them [Gen 19:5],",
+    "and set them as a seal upon our heart [Song 8:6]."
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Glorious things are spoken of [Ps 87:3] the ways of asceticism—",
+    "how great is their beauty and how great is their goodness [Zech 9:17]!—",
+    "for asceticism is the degree of the pious and the prophets,",
+    "who stand with contrite hearts [Isa 57:15],",
+    "who spurn the nearness of creatures,",
+    "who lodge among the bare heights,",
+    "who distance themselves from all disgrace,",
+    "who eat bread in scarcity [Deut 8:9],",
+    "and do not despise nor abhor affliction [Ps 22:25],",
+    "who strip off the robes of the multitude",
+    "and put on the sackcloth of abstinence,",
+    "who yearn for the supernal light and die in alienage,",
+    "who loose the cords of society",
+    "and bring their souls as a tribute to the Awesome One [Ps 76:12]."
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "If your hands are steadfast [Exod 17:12] in asceticism,",
+    "gird on sorrows and become contrite,"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "to strip off the robes of the multitude and to put on",
+    "the sackcloth of abstinence, and lodge among the bare heights;"
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "for asceticism is to loose the cords",
+    "of society and to spurn the nearness of creatures."
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Since it is of the ways of asceticism to spurn the society of creatures,",
+    "and to lie down among lions [Ps 57:5],",
+    "and the hapless fall by his mighty ones [Ps 10:10], ⚠1",
+    "then we shall have to leave the company of fair women",
+    "and the pleasures of adulterous women.",
+    "And now make known to me whether it is of the ways of the ascetics",
+    "to refrain from speaking of the matter of women?"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Indeed it is!"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "prose",
+   "en": [
+    "And the Prince laughed and said: And how are you not ashamed,",
+    "since when Nathan your friend came, straightway you asked him",
+    "concerning Sarah his wife? And I answered and said: By your life, I have found a ransom for your calamity, ⚠2",
+    "in that you visit upon me the iniquity of the woman today [2 Sam 3:8]!",
+    "For though I asked him concerning Sarah his wife, I shall not be like a man astonished [Jer 14:9],",
+    "and in this the stars of my intellect have not withdrawn their shining [Joel 2:10];",
+    "for the angels came to Abraham",
+    "and said to him: Where is Sarah your wife [Gen 18:9]?",
+    "And therefore forbear, O Prince, and be afraid as you approach,",
+    "for you have been caught in your own net!"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "Friends rebuked me when Nathan came,",
+    "for my asking of him the welfare of the hind."
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "verse",
+   "en": [
+    "How can the simpletons rebuke me, or",
+    "speak against me a word of rebellion [Deut 13:6]? ⚠3"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "verse",
+   "en": [
+    "Sons of might [Ps 29:1] came to Abraham",
+    "and asked him concerning the matter of Sarah!"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "prose",
+   "en": [
+    "When the men heard my poem, they shrank back from its matters,",
+    "and they could not answer him, for they were dismayed before him [Gen 45:3].",
+    "And the Prince said: By your life and the life of the pleasant friends,",
+    "truly you are the crown of the days,",
+    "and without you, in the matter of rhymed prose and poems,",
+    "no man shall lift up his hand or his foot [Gen 41:44]!",
+    "Blessed be He who sent you here today",
+    "to still the sea of sorrows from its raging [Jonah 1:15].",
+    "And the Prince stripped off his robe [1 Sam 18:4]",
+    "and the tunic of many colors that he had [Gen 37:23],",
+    "and I put them on at his command;",
+    "and I commended his spirit and his soul into the hand of God.",
+    "And the men blessed me in the name of the Everlasting God,",
+    "and I went from them in peace [Gen 26:29]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ונפל בעצומיו חלכאים",
+   "note": "Used here for the ascetic who casts himself among the wretched, or whose limbs collapse in misery."
+  },
+  "2": {
+   "he": "לפידך פדיום",
+   "note": "Wordplay between פיד (ruin, calamity; Job 30:24) or לפיד (torch, i.e., fiery attack) and פדיום (ransom, rebuttal)."
+  },
+  "3": {
+   "he": "דבר סרה",
+   "note": "סרה ('rebellion, apostasy', Deut 13:6) puns on the name שרה (Sarah) in the next line."
+  }
+ }
+}

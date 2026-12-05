@@ -1,0 +1,2727 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 344.4,
+ "cost": 0.397584,
+ "usage": {
+  "prompt_tokens": 33694,
+  "completion_tokens": 19152,
+  "total_tokens": 52846,
+  "cost": 0.397584,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 31640,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.397584,
+   "upstream_inference_prompt_cost": 0.014544,
+   "upstream_inference_completions_cost": 0.38304
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "title_en": "The Eighth Maḥberet",
+ "short_en": "Immanuel's two-hundred-line poem to his friend, and his letter rebuking Yoav.",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Immanuel the author said: I was with the fortunate Prince,",
+    "bound with cords of love [Hos 11:4].",
+    "We delighted ourselves with loves [Prov 7:18]",
+    "and spoke only of pleasant poems.",
+    "And one day he said to me: I have heard people say",
+    "that Rabbi Shelomoh ben Gabirol composed a poem of two hundred lines;",
+    "their form was sapphire [Lam 4:7].",
+    "Have you heard about them or seen them?"
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! I have seen them, and I have made one after their pattern [Exod 25:40] and their measure [Exod 30:32];",
+    "solid gold cannot be given for them [Job 28:15].",
+    "And the Prince's heart went numb, for he did not believe [Gen 45:26].",
+    "And I said: As I live, there is none to turn to the left or to the right [2 Sam 14:19]!"
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the Prince my lord said to me: Tell me now, how was the matter, my son [2 Sam 1:4]?"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let my lord know",
+    "that I had a faithful friend,",
+    "who had compassion on me and was merciful.",
+    "I bound him as a necklace upon my neck [Prov 1:9, 6:21],",
+    "and engraved him upon the tablet of my heart [Prov 3:3, 7:3],",
+    "and loved him with an everlasting love [Jer 31:3].",
+    "I will not name him by name, lest it weigh heavily upon him,",
+    "nor will I mention the name of his city, lest his love be lost to me.",
+    "He surpassed in his intellect and in the clarity of his meditations",
+    "all who came before him.",
+    "In the days of our prime [Job 29:4] we wallowed in the blood of passion [Ezek 16:6],",
+    "and the stones of the crowns of love sparkled upon our land [Zech 9:16].",
+    "We surpassed in our poems all who preceded us;",
+    "the cedars in the garden of God could not dim us [Ezek 31:8].",
+    "And because he was then in the days of youth,",
+    "while I was older than his father in days [Job 15:10],",
+    "and my day was declining toward evening [Judg 19:9],",
+    "while he was near to the time of pleasure [Gen 18:12],",
+    "he began to walk after the young men [Ruth 3:10]",
+    "and to pursue the vanities of youth.",
+    "Sometimes he would sing and sometimes play music,",
+    "and sometimes take hold of shield and buckler [Ps 35:2],",
+    "and sometimes stand with princes who had gold [Job 3:15],",
+    "and sometimes brandish his sword before their faces [Ezek 32:10].",
+    "In his wisdom he made a splendid cloth—",
+    "silver cannot be weighed as its price [Job 28:15]—",
+    "he multiplied his signs upon it,",
+    "to show the peoples and the princes his affairs [Esth 1:11],",
+    "and engraved upon it the songs of his joy;",
+    "he did more wondrously than all who were before him.",
+    "And when I recognized his excellence",
+    "and the splendor of his glorious majesty [Esth 1:4],",
+    "and desired to find the balm of Gilead [Jer 8:22] for his sickness, ⚠1",
+    "I rebuked my own soul first,",
+    "and set him upon his praised station,",
+    "and stirred myself to heal our souls from their trespass,",
+    "until after he turned back, he repented [Jer 31:19] and restrained himself,",
+    "and after he was made aware, he struck his thigh [Jer 31:19].",
+    "And behold, today he is chief of the Nazirites,",
+    "and a helper to all who are helped,",
+    "and without him no man lifts his hand or his foot [Gen 41:44] in piety."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And this is my poem",
+    "sent to him from me:"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "verse",
+   "en": [
+    "Father of wisdom and counsel and its crown,",
+    "Nazirite among brothers [Gen 49:26], glory of the Torah and its diadem!"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "verse",
+   "en": [
+    "Nazirite among brothers! To you I bow and kneel",
+    "in great awe, with a soul bound up in you [Gen 44:30];"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "verse",
+   "en": [
+    "and you are my portion in my world and my lot,",
+    "and I have in Time no substitute for you;"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "and behold, my heart—like the northern pole—",
+    "stands firm for you, and my soul is sold to you."
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "verse",
+   "en": [
+    "I have known you, father of wisdom and instruction,",
+    "and for generosity, are you not the head and crown?"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "verse",
+   "en": [
+    "The testimony of God bore you, and before",
+    "she bore you, in truth, she was barren;"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "and your wisdom is by way of sign and proof—",
+    "while the wisdom of anyone beside you is by way of conjecture;"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "and your praise is true, while the praise of",
+    "the nobles of the people is by way of metaphor;"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "and your voice is like the voice of an angel of God,",
+    "while the voice of anyone other than you is to me a mere sound;"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "and you have planted a plant of love in the world,",
+    "while every man beside you has utterly uprooted it;"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "and any man other than you in the fields of understanding",
+    "is like a poor man turning over a cake on the coals [b. Qiddushin 59a]."
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "By the light of your arrows every poet walks [Hab 3:11],",
+    "and without you their net is spread in vain [Prov 1:17]."
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "To you they bow down, each from his place [Zeph 2:11],",
+    "and they put incense before your nostrils [Deut 33:10]."
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "The men of understanding among the people affirm a point—and you find",
+    "in your wisdom a refutation of their affirmation."
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "And who can stand before your terror, O beloved,",
+    "on the day when fire and smoke come forth from your nostrils?"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "And had you been there at the time when Amalek came,",
+    "cursed of God, to cool the boiling pot [Midrash Tanḥuma Ki Tetse 9]—"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "to you they would have said: Choose men for us [Exod 17:9],",
+    "be shepherd of the congregation of the living God and its prince!"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "verse",
+   "en": [
+    "And had you been in the war of the Midianites [Judg 7:1]—",
+    "God would have commanded you: Go down, you and Purah [Judg 7:10]!"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "Cease, O Gideon; cease, O Jephthah and the son of Nun,",
+    "and cease, every man who girds on a girdle [2 Kings 3:21]!"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "verse",
+   "en": [
+    "Already there has arisen from the sons of God a prince and ruler,",
+    "the gazelle of the congregation and its glowing coal [2 Sam 14:7] and its lamp,"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "verse",
+   "en": [
+    "the pride of the generation, the treasure of all treasure,",
+    "the joy of the earth, its multitude and its splendor [Isa 5:14]."
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "verse",
+   "en": [
+    "And who am I, and what is my house [2 Sam 7:18], O graceful gazelle,",
+    "to compose a poem—when the reach of my intellect is short [Num 11:23]!"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "verse",
+   "en": [
+    "Yet indeed, O beloved, in sweetness and humility,",
+    "with a broken heart [Ps 51:19], with thanksgiving and song [Isa 51:3],"
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "verse",
+   "en": [
+    "my songs come to you, yet not",
+    "to rebuke—but by way of reminder;"
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "verse",
+   "en": [
+    "they come to you with heads bowed like a bulrush [Isa 58:5],",
+    "with sweetness of mouth [Prov 16:21], and not by way of lording it."
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "They ask your forgiveness at the outset,",
+    "and afterward they open a pure speech [Zeph 3:9],"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "and they rebuke my own soul first,",
+    "and my intellect, in that it erred and rebelled."
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "verse",
+   "en": [
+    "By your life, O graceful gazelle! My soul has not",
+    "piety so much as half a barleycorn;"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "and passion—yesterday it was like a maiden,",
+    "and I was the husband of her youth [Joel 1:8]."
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "verse",
+   "en": [
+    "And I imagined passion to be matter,",
+    "and that I would be to it as form."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "verse",
+   "en": [
+    "And the measure of your passion was in my eyes",
+    "against my passion as one to ten."
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "verse",
+   "en": [
+    "And I had the crown of humility—",
+    "and passion removed it from upon my head [Job 19:9]."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "verse",
+   "en": [
+    "And were it not that I am ashamed before my God,",
+    "and lest I become loathsome [Num 11:20] to the holy people,"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "verse",
+   "en": [
+    "then I would build altars of sin to the does,",
+    "and plant an Asherah for every doe,"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "and lick the dust of the feet [Isa 49:23] of every doe,",
+    "and in death cherish her dust [Ps 102:15]—"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "verse",
+   "en": [
+    "yet I play the pious man before men",
+    "who are blameless, men of morals and Torah,"
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "verse",
+   "en": [
+    "and I disguise myself, and am not like a lover,",
+    "and I act piously, and do not go astray after a strange woman [Prov 5:20],"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "and I grieve bitterly with a broken heart, because",
+    "I made the scroll of lovers into a poem,"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "and would that I were able to quench,",
+    "I myself, its lamp and its coal [2 Sam 14:7] and its memory!"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "verse",
+   "en": [
+    "And I feel the regret of the virgin",
+    "whose fountain a man laid bare [Lev 20:18] with a scorpion. ⚠2"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "Yet what can I say, when the members of my community,",
+    "in truth, cannot weigh out silver for its price [Job 28:15]!"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "verse",
+   "en": [
+    "And your error, O graceful gazelle, is an error",
+    "not small in the eyes of the wise,"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "verse",
+   "en": [
+    "for men of morals and insight say:",
+    "His error is bound up with idols [Hos 4:17], ⚠3"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "like a cloth, the work of a skillful weaver and embroiderer,",
+    "whose splendor one wearies to recount;"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "within it, in embroidery work, are made",
+    "Abida and Hanoch and the sons of Keturah [Gen 25:1-4],"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "verse",
+   "en": [
+    "in their garden of pleasure, fat and fresh [Ps 92:15],",
+    "in the shade of the myrtle, a lady with her lord; ⚠4"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "and there are rivers drawing ladies along,",
+    "and every pleasant and splendid maiden,"
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "verse",
+   "en": [
+    "and around the stream every prince and ruler",
+    "draw in their net, each man a girl,"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "and you too are there, O graceful gazelle, like them:",
+    "in your net the lady comes up to you."
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "I saw it—and I laughed with my mouth,",
+    "and wept within my heart bitterly."
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "And would that you had made the like of its beauty",
+    "a mantle for a Torah scroll within the Chosen House,"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "or if not that—to give it, O beloved, as a bridal gift",
+    "to a woman shut up in living widowhood [2 Sam 20:3]!"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "verse",
+   "en": [
+    "Happily for you, O graceful gazelle, in your good fortune—",
+    "in your good fortune, your sin is atoned for [Isa 6:7]."
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "But what shall I do, O beloved, when my sins",
+    "today are too mighty to be numbered [Ps 40:13]?"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "Come, my brother, and as for the cloth of mockeries,",
+    "wipe out its memory and bury it in its grave."
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "And why should they pursue you, as if after God,",
+    "men of noble soul?"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "verse",
+   "en": [
+    "And when you think to bring good tidings to the gazelles—",
+    "in their heart they say: It is not a day of good tidings [2 Kings 7:9]!"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "verse",
+   "en": [
+    "Nazirite among brothers! Let us envy men",
+    "who are holy, men of bright soul,"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "men whom their desires have not troubled,",
+    "with whom Time has no bond;"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "their hands drip rains of generosity,",
+    "and their feet—are they not a straight foot [Ezek 1:7]?"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "And evil Time disguised itself to them—",
+    "and they recognized its work as lacking;"
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "verse",
+   "en": [
+    "and it put on its precious garments—and barefoot [Mic 1:8]",
+    "they accounted it, and its joy as terror."
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "verse",
+   "en": [
+    "Prince of the generation! What profit is there [Gen 37:26] in intellect—",
+    "when the soul is drunk with the wine of youth?"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "Come, O beloved, the locks of youth and black-haired prime",
+    "let us shave with the hired razor [Isa 7:20];"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "verse",
+   "en": [
+    "and our soul, which has been a bondmaid",
+    "now for so long—shall we not proclaim her liberty [Lev 25:10, Jer 34:15]?"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "verse",
+   "en": [
+    "Already the days of youth and black-haired prime have passed—",
+    "yet our soul is still turned backward [Isa 1:4];"
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "and the sickness of passion has ceased today—",
+    "yet there is no remedy to heal her wound [Jer 30:13, Hos 5:13]."
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "verse",
+   "en": [
+    "And she has returned to till the ground [Gen 3:23],",
+    "and is cut off from oppression and from judgment [Isa 53:8]."
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "verse",
+   "en": [
+    "And we thought to restore her to God",
+    "perfect in splendor—yet today she is befouled."
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "verse",
+   "en": [
+    "And would that she might not sin willfully,",
+    "then she would not be in dread of judgment!"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "And how can we sell eternal and everlasting joy",
+    "for vanity and the accursed world?"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "And we have spurned Eden, the garden of God [Ezek 28:13],",
+    "for an alley without side-post or cross-beam [b. Eruvin 2a]."
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "verse",
+   "en": [
+    "And we have gone astray in the vanities of youth,",
+    "and clung to the grace of doe and fawn."
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "verse",
+   "en": [
+    "And we do not become intoxicated with the love of God and the Torah of",
+    "truth [Mal 2:6], to drink in with thirst [m. Avot 1:4] its words."
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "verse",
+   "en": [
+    "See, when we plow wickedness [Hos 10:13] and iniquity—",
+    "indeed, we shall reap and eat of its produce [Josh 5:11]."
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "verse",
+   "en": [
+    "And what shall we say, O father of instruction, when for this",
+    "the company will remember us for a reproach?"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "verse",
+   "en": [
+    "We have seen them bending their tongue like a bow [Jer 9:2],",
+    "and shooting at us with the arrows of rebuke,"
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "verse",
+   "en": [
+    "and saying: They are in an evil business [Eccl 1:13, 4:8], and of the vine of",
+    "Sodom is their vine, and of the fields of Gomorrah [Deut 32:32];"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "verse",
+   "en": [
+    "both of them have transgressed the Jewish law [b. Ketubbot 72a],",
+    "both of them are without luminary or light;"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "verse",
+   "en": [
+    "both of them have studied Greek wisdom [b. Sotah 49b],",
+    "and from there they have cut themselves a branch [Num 13:23];"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "verse",
+   "en": [
+    "both of them are men of intellect and Torah—",
+    "see how ugly is their deed!"
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "verse",
+   "en": [
+    "Their songs are a sport to fools,",
+    "and by the way of truth they are heresy;"
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "verse",
+   "en": [
+    "blessed are they and happy are the sons of men",
+    "who have not learned Torah or its book!"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "verse",
+   "en": [
+    "Cease, my brother, and let us cease from rhymed compositions",
+    "and songs of passion that come in transgression,"
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "verse",
+   "en": [
+    "because men laugh over them,",
+    "and afterward send a curse upon us [Mal 2:2]."
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "verse",
+   "en": [
+    "Is it by generosity and speaking pleasantly",
+    "that a soul becomes bright like the stars [Dan 12:3]?"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "verse",
+   "en": [
+    "Shall we attain the degree of piety",
+    "by much food and royal wine [Esth 1:7] to drunkenness?"
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "verse",
+   "en": [
+    "Shall we find favor by well-ordered poems,",
+    "and by a spear when we brandish it swiftly?"
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "verse",
+   "en": [
+    "Is it by brandishing a sword before a man's face [Ezek 32:10]",
+    "that light will shine [Job 3:4] upon a soul?"
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "verse",
+   "en": [
+    "Is it by desiring gazelles and maidens",
+    "that she will greet the face of her Maker and her Rock?"
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "verse",
+   "en": [
+    "Shall we appease God by passion?",
+    "Shall we quench the pyre by passion?"
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "verse",
+   "en": [
+    "And what shall we do, O father of wisdom and instruction,",
+    "and what shall we say, O father of counsel and dominion,"
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "verse",
+   "en": [
+    "on the day when I shall be with all my beloveds,",
+    "and you with your beloveds, in distress?"
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "verse",
+   "en": [
+    "And how shall we justify ourselves [Gen 44:16] on the day we see the sword",
+    "of God's decree coming forth from its sheath [Ezek 21:8-10]?"
+   ]
+  },
+  {
+   "b": 100,
+   "kind": "verse",
+   "en": [
+    "See, my king! What shall we say at the time when",
+    "angels of wrath and fury [Ps 78:49] come,"
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "verse",
+   "en": [
+    "on the day we are borne upon shoulders,",
+    "sent away to a desolate land [Lev 16:22],"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "verse",
+   "en": [
+    "and exchange palaces of pleasure [Isa 13:22] and houses",
+    "paneled with cedars [Jer 22:14]—for a pit,"
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "verse",
+   "en": [
+    "and instead of birds prepared for us [Neh 5:18],",
+    "we shall then become food for the worm?"
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "verse",
+   "en": [
+    "Remember, my brother, a company of men,",
+    "nobles of the people, renowned in might,"
+   ]
+  },
+  {
+   "b": 105,
+   "kind": "verse",
+   "en": [
+    "who passed away to their eternal home [Eccl 12:5] suddenly,",
+    "and their hope, indeed, was lost and passed away—"
+   ]
+  },
+  {
+   "b": 106,
+   "kind": "verse",
+   "en": [
+    "and we recognize in ourselves no cause",
+    "for whose sake we should live on after them."
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "verse",
+   "en": [
+    "And behold, we are like an only child whose parents",
+    "have left him in great fear and strife,"
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "verse",
+   "en": [
+    "and like the middle whose ends have been lost,",
+    "which is good neither for profit nor for help."
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "verse",
+   "en": [
+    "And where, O beloved, is the pleasantness of piety",
+    "and the excellence of the pure soul [b. Berakhot 60b],"
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "verse",
+   "en": [
+    "and her receiving of the noble virtues,",
+    "and her abiding in the bosom of Abram [b. Qiddushin 72b] and Sarah?"
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "verse",
+   "en": [
+    "See the sphere and its stars, O graceful gazelle:",
+    "have they altered the bound of their statute by a hair's breadth [Judg 20:16]?"
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "verse",
+   "en": [
+    "Have the stars of heaven rested, and the earth—",
+    "has it tilted and turned aside from the center?"
+   ]
+  },
+  {
+   "b": 113,
+   "kind": "verse",
+   "en": [
+    "Then how can we alter the bounds",
+    "and the commandments, light and weighty alike [m. Avot 2:1]?"
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "verse",
+   "en": [
+    "If an envoy from a king and ruler,",
+    "with an open or sealed letter,"
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "verse",
+   "en": [
+    "comes to us—do we not tremble before it?",
+    "Do we rest until it is deciphered for us?"
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "verse",
+   "en": [
+    "And now for how long has the King of kings,",
+    "by the hand of His seers, forewarned us—"
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "verse",
+   "en": [
+    "and do we not tremble to know the secret of His prophets [Amos 3:7],",
+    "and His statutes and His Torah and its interpretation?"
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "verse",
+   "en": [
+    "Yet nights and days we watch",
+    "for the times to store up merchandise in them,"
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "verse",
+   "en": [
+    "and we count no one as friend or lover",
+    "save a man who is a partner in this,"
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "verse",
+   "en": [
+    "and we inquire into the dearness of wares",
+    "and their cheapness and the times of sale,"
+   ]
+  },
+  {
+   "b": 121,
+   "kind": "verse",
+   "en": [
+    "and we provision ourselves, and board the ships,",
+    "even if there be a tempest on the sea,"
+   ]
+  },
+  {
+   "b": 122,
+   "kind": "verse",
+   "en": [
+    "and Time casts forth its ice like morsels [Ps 147:17]—",
+    "and we pay no heed to ice or cold,"
+   ]
+  },
+  {
+   "b": 123,
+   "kind": "verse",
+   "en": [
+    "and we lay up wealth for men who will marry",
+    "our wives, that it may be a shelter for them [Deut 32:38]—"
+   ]
+  },
+  {
+   "b": 124,
+   "kind": "verse",
+   "en": [
+    "yet we do not provision ourselves with wisdom and fear of God",
+    "for the need of the final journey!"
+   ]
+  },
+  {
+   "b": 125,
+   "kind": "verse",
+   "en": [
+    "And on the day we come and appear before God [Ps 42:3]—",
+    "what present shall we bring in our hand [1 Sam 9:7]?"
+   ]
+  },
+  {
+   "b": 126,
+   "kind": "verse",
+   "en": [
+    "Prince of the generation! WHOM does holiness befit,",
+    "and who shall be worthy to dwell in the house of its inner sanctuary,"
+   ]
+  },
+  {
+   "b": 127,
+   "kind": "verse",
+   "en": [
+    "and who shall wrap himself in the mantles of humility,",
+    "and who is it that shall gather its spice and its myrrh [Song 5:1],"
+   ]
+  },
+  {
+   "b": 128,
+   "kind": "verse",
+   "en": [
+    "and who shall hasten at Mount Gilead [Judg 7:3], and dig",
+    "the well of wisdom, and drink the water of its well [Num 21:17-18]?"
+   ]
+  },
+  {
+   "b": 129,
+   "kind": "verse",
+   "en": [
+    "And who shall ascend the height of understanding, and enter",
+    "its farthest lodge, its fruitful field [2 Kings 19:23] and its forest?"
+   ]
+  },
+  {
+   "b": 130,
+   "kind": "verse",
+   "en": [
+    "And who shall suck the breasts of wisdom, save you,",
+    "and who beside you shall suck out its nectar and its honeycomb?"
+   ]
+  },
+  {
+   "b": 131,
+   "kind": "verse",
+   "en": [
+    "And who is it beside you that has seen its preciousness,",
+    "and what man beside you has established it and also searched it out [Job 28:27]?"
+   ]
+  },
+  {
+   "b": 132,
+   "kind": "verse",
+   "en": [
+    "And who meditates in the Torah of God [Ps 1:2], save you,",
+    "and what man beside you shall take its reward?"
+   ]
+  },
+  {
+   "b": 133,
+   "kind": "verse",
+   "en": [
+    "And if men of understanding clung to her",
+    "like her garments—you would be like her girdle [Jer 13:11];"
+   ]
+  },
+  {
+   "b": 134,
+   "kind": "verse",
+   "en": [
+    "and if men of understanding were like her girdle—",
+    "you would be her vesture and her garment upon her skin;"
+   ]
+  },
+  {
+   "b": 135,
+   "kind": "verse",
+   "en": [
+    "and if men of understanding were like her shirt—",
+    "you would be her bone and flesh of her flesh [Gen 2:23];"
+   ]
+  },
+  {
+   "b": 136,
+   "kind": "verse",
+   "en": [
+    "and if they were like flesh of her flesh—",
+    "you would be her soul that dwells in her chamber;"
+   ]
+  },
+  {
+   "b": 137,
+   "kind": "verse",
+   "en": [
+    "and had she vowed to bear a son in her image",
+    "and after her likeness [Gen 5:3]—in you her vow would have been fulfilled."
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "verse",
+   "en": [
+    "And the stars of her twilight were dark [Job 3:9],",
+    "and you, O beloved, alone were her light and her dawn;"
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "verse",
+   "en": [
+    "and all the inhabitants of the world were drunk",
+    "with the wine of error, and you were the crown of the head of her Nazirite [Gen 49:26]."
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "verse",
+   "en": [
+    "Draw near, O Prince of the generation, anointed of",
+    "the God of Jacob [2 Sam 23:1], and dwell in her court,"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "verse",
+   "en": [
+    "and delight in the nectar of her pleasure and her fatness [Isa 55:2],",
+    "trade in her merchandise [Prov 3:14] and reap her harvest."
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "verse",
+   "en": [
+    "Let the springs of your intellect be dispersed abroad [Prov 5:16], O beloved;",
+    "see the people of God who dwell in bitterness [Exod 15:23]. ⚠5"
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "verse",
+   "en": [
+    "It befits you to be a sign for myriads,",
+    "and that you be the ransom of wisdom and her atonement."
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "verse",
+   "en": [
+    "And you, and those who are of your kind,",
+    "are in this world like the lamps of the Menorah."
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "verse",
+   "en": [
+    "Prince of the generation! See all creatures",
+    "against your worth as the flocks of Kedar [Isa 60:7] and Bozrah,"
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "verse",
+   "en": [
+    "would that they shared with you in intellect,",
+    "just as they shared with you in creation!"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "verse",
+   "en": [
+    "See, the men of your time are given to you,",
+    "and every soul is heedful at your bidding [1 Sam 22:14]."
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "verse",
+   "en": [
+    "See that creatures bow low beneath you [Job 9:13],",
+    "and you have become for the congregation of God its young lion."
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "verse",
+   "en": [
+    "And you are for Time the western lamp [b. Shabbat 22b],",
+    "and for the congregation, are you not its sun and its moon?"
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "Shepherd the congregation, O glory of its splendor, and set",
+    "its fools in the station of its cattle."
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "Draw the sword of rebuke against folly",
+    "and stupidity, and utterly destroy all its males [Deut 20:13],"
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "and send an arrow into the oppressor, and shoot",
+    "at the mark in the heart of the haughty soul."
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "verse",
+   "en": [
+    "Flash forth lightning [Ps 144:6] and make ready the arrow [Ps 11:2] of rebuke,",
+    "and send an arrow and lightning through the gall [Job 20:25]."
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "verse",
+   "en": [
+    "And establish every soul in its station,",
+    "and divide the black from the white."
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "verse",
+   "en": [
+    "And behold your splendor, and remember its well",
+    "and the Rock its Creator [Eccl 12:1], who feeds it with its portion [Prov 30:8] and purifies it,"
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "verse",
+   "en": [
+    "before its sun and its light grow dark [Eccl 12:2],",
+    "and the decree brings forth [Zeph 2:2] and the doom comes [Ezek 7:7]."
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "verse",
+   "en": [
+    "See, the world is like a ladder [Midrash Tanḥuma Mattot 9], and the earth",
+    "is like a valley, and we are like its grass:"
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "verse",
+   "en": [
+    "in our morning, indeed, we blossom and pass away [Ps 90:5-6],",
+    "and at evening, indeed, we dwell in the parched wilderness [Jer 17:6]."
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "verse",
+   "en": [
+    "Nazirite among brothers! Who is worthy of Eden,",
+    "and for whom is the garden of Eden fitting as a dwelling?"
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "verse",
+   "en": [
+    "And who shall build in the world of souls",
+    "for his habitation a lofty house [1 Kings 8:13], a palace and a castle?"
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "verse",
+   "en": [
+    "And for whom is the Torah of God established, and who is it",
+    "whom it befits to till it or to tend it [Gen 2:15]?"
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "verse",
+   "en": [
+    "And who can search out the work of God with his intellect,",
+    "and who is the man whom it befits to search it out?—"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "verse",
+   "en": [
+    "Save you, O father of wisdom and its crown,",
+    "gazelle of its ornament and choice of its topmost bough [Isa 17:6]!"
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "verse",
+   "en": [
+    "Shall we leave the world of souls",
+    "to every hunchback [Lev 21:20] and man with a hump,"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "verse",
+   "en": [
+    "so that they gain Eden through their folly,",
+    "while we gain a cave through our intellect?"
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "verse",
+   "en": [
+    "Is it good that they should surpass the two of us",
+    "in goodness of deeds—Puah and Shiphrah [Exod 1:15]?"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "verse",
+   "en": [
+    "Is it through animal traits and powers",
+    "that a man's soul has excellence and preeminence [Eccl 3:19]?"
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "verse",
+   "en": [
+    "See the rooster—and forget the generosity",
+    "of the nobles of the people; see the swiftness of the young dromedary [Jer 2:23];"
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "verse",
+   "en": [
+    "see the camel, which is born for toil [Job 5:7];",
+    "see the donkey for every burden and strife;"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "verse",
+   "en": [
+    "and the spider—see the lightness of its works,",
+    "as it spreads and lays out its web for the fly,"
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "verse",
+   "en": [
+    "and when it weaves circle within circle—",
+    "it is as though it traced it with a compass [Isa 44:13];"
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "verse",
+   "en": [
+    "and for building palaces of pleasure, and houses",
+    "full of good things [Deut 6:11]—see the building of the bee;"
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "verse",
+   "en": [
+    "and for diligence—see, O beloved, the ant [Prov 6:6],",
+    "diligent of hand [Prov 10:4], even though she is small;"
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "verse",
+   "en": [
+    "and the lion has might of heart and courage—",
+    "and his paw is hairy like the hand of Esau [Gen 27:23];"
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "verse",
+   "en": [
+    "and for copulation and for food and drink—",
+    "see the pig, see the calf and the cow!"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "Man was singled out solely by a soul",
+    "that is rational, purified and clear,"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "verse",
+   "en": [
+    "to glorify her God with a whole heart,",
+    "and to examine the secret of the work of God who formed her."
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "verse",
+   "en": [
+    "And this soul—her food is piety,",
+    "because it alone is healing to her marrow [Prov 3:8]; ⚠6"
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "verse",
+   "en": [
+    "according to her intellect she is praised [Prov 12:8] or profaned,",
+    "and her station is according to her righteousness and her uprightness;"
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "verse",
+   "en": [
+    "and she hopes for none save God",
+    "to heal her stroke [Isa 30:26], her wound and her breach;"
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "verse",
+   "en": [
+    "and if she loathes Time, and exalts herself",
+    "above the earth—will she fear when it changes [Ps 46:3]?"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "verse",
+   "en": [
+    "And how shall she hunger, whose chariot is upon a cloud [Ps 104:3],",
+    "and who casts her burden [Ps 55:23] and her hope upon God?"
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "verse",
+   "en": [
+    "But the soul that falls short and sins,",
+    "when the time of her end and her turn arrives [Esth 2:12],"
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "verse",
+   "en": [
+    "the sons of God answer, they say to her:",
+    "Is this Naomi [Ruth 1:19], whom God exalted [Deut 26:18]?"
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "verse",
+   "en": [
+    "Is this Naomi, who went out to glean",
+    "in the vineyards of understanding—and how has she returned empty?"
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "verse",
+   "en": [
+    "She went out to glean—what is in her hand?",
+    "And has she restrained herself from bearing testimony?"
+   ]
+  },
+  {
+   "b": 187,
+   "kind": "verse",
+   "en": [
+    "Give her of the fruit of the work of her hands [Prov 31:31],",
+    "by their weight, by measure, by scant measure [Ezek 4:16]!"
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "verse",
+   "en": [
+    "See what difference there is between her being in the highest heavens [Ps 68:5]—",
+    "and her dwelling being in a clod of dust [Job 7:5]!"
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "verse",
+   "en": [
+    "And how, O beloved, for the matter of a pair of shoes [Amos 2:6, 8:6]",
+    "can a soul exchange the word of her Maker,"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "verse",
+   "en": [
+    "and turn about on the matter of passion, like a sluggard",
+    "upon his bed, as the door turns on its hinge [Prov 26:14]—"
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "verse",
+   "en": [
+    "when passion and intellect are opposites,",
+    "and who can endure iniquity and solemn assembly [Isa 1:13]?"
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "verse",
+   "en": [
+    "And to the intellect belong pleasantness and eminence,",
+    "and royal majesty [1 Chr 29:25], and the right of the firstborn [Deut 21:17]."
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "verse",
+   "en": [
+    "And there is no hope or future, save to be cut off,",
+    "for a soul that enslaves her intellect to her impulse."
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "verse",
+   "en": [
+    "Shall a frail man find favor with a soul",
+    "whom youth and the wine of passion have overcome [Jer 23:9]—"
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "verse",
+   "en": [
+    "when the soul and passion are like rival wives,",
+    "and there is never a compromise between them?"
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "verse",
+   "en": [
+    "And there is no plea for one who hides his eyes, nor relief",
+    "for one who is remiss and lazy in inquiry;"
+   ]
+  },
+  {
+   "b": 197,
+   "kind": "verse",
+   "en": [
+    "rather, man is obligated to search out understanding,",
+    "and to come to its seat [Job 23:3] and its depth [Job 11:7, 38:16],"
+   ]
+  },
+  {
+   "b": 198,
+   "kind": "verse",
+   "en": [
+    "and each man is called to account according to his strength and his intellect,",
+    "and his recognition of its excellence and its preciousness;"
+   ]
+  },
+  {
+   "b": 199,
+   "kind": "verse",
+   "en": [
+    "and you, according to your intellect, are worth ten thousand [2 Sam 18:3],",
+    "and wisdom is yours—how then can you diminish her food [Exod 21:10]?"
+   ]
+  },
+  {
+   "b": 200,
+   "kind": "verse",
+   "en": [
+    "Take my poem, O captive of your passion, whose soul",
+    "is given to you, and over her you have power to sell her [Exod 21:8];"
+   ]
+  },
+  {
+   "b": 201,
+   "kind": "verse",
+   "en": [
+    "and she has entered into a covenant with you [Ezek 16:8], and indeed",
+    "she has betrayed and conspired against every beloved beside you;"
+   ]
+  },
+  {
+   "b": 202,
+   "kind": "verse",
+   "en": [
+    "and from the day wandering separated the two of us—",
+    "for passion for you, O gazelle, she is exiled and cast away [Isa 49:21],"
+   ]
+  },
+  {
+   "b": 203,
+   "kind": "verse",
+   "en": [
+    "and at the wandering her light and her brightness grew dark,",
+    "and from the day of wandering—light has not remembered her;"
+   ]
+  },
+  {
+   "b": 204,
+   "kind": "verse",
+   "en": [
+    "longing to see your splendor, O beloved,",
+    "her heart within her is like the heart of a woman in travail [Jer 48:41, 49:22]."
+   ]
+  },
+  {
+   "b": 205,
+   "kind": "verse",
+   "en": [
+    "See my poem and remember me for good [Neh 5:19, 13:31],",
+    "Nazirite among brothers [Gen 49:26], glory of the Torah and its diadem!"
+   ]
+  },
+  {
+   "b": 206,
+   "kind": "prose",
+   "en": [
+    "And the Prince marveled at the beauty of the poem and its greatness,",
+    "and swore that upon earth there is not its like [Job 41:25].",
+    "And he said: How honored and fortunate is the man to whom these verses were sent!",
+    "Yet I wonder whether there is a man in the generation worthy of such a poem,",
+    "and I fear lest, because you are his beloved,",
+    "you have strayed far from the truth and turned aside from its path,",
+    "to fulfill the saying of the sage: The best of poetry is its falsehood.",
+    "And though we, the company of poets, are obligated",
+    "to exaggerate in praise and in blame in poems,",
+    "one ought not to go so far from the truth altogether",
+    "as to call the dead living and the living dead.",
+    "Rather, the poet is obligated to set each man in his station,",
+    "and to exaggerate somewhat beyond the truth in his composition."
+   ]
+  },
+  {
+   "b": 207,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 208,
+   "kind": "verse",
+   "en": [
+    "Graceful gazelle! Make your composition built",
+    "according to wisdom, and not according to mere habit,"
+   ]
+  },
+  {
+   "b": 209,
+   "kind": "verse",
+   "en": [
+    "and set each man in his station in your poem:",
+    "a cherub—in honor, and Satan—in baseness."
+   ]
+  },
+  {
+   "b": 210,
+   "kind": "verse",
+   "en": [
+    "Give a diadem of splendor to the generous and noble [Isa 32:5],",
+    "and portray the arrogant and the base man in baseness;"
+   ]
+  },
+  {
+   "b": 211,
+   "kind": "verse",
+   "en": [
+    "and the lion—portray in might,",
+    "and the raven and the dog—in miserliness;"
+   ]
+  },
+  {
+   "b": 212,
+   "kind": "verse",
+   "en": [
+    "and portray the mules and donkeys",
+    "in sluggishness, and the cat—in agility."
+   ]
+  },
+  {
+   "b": 213,
+   "kind": "verse",
+   "en": [
+    "And know that a man who portrays might",
+    "as slackness of hand, and wisdom as folly—"
+   ]
+  },
+  {
+   "b": 214,
+   "kind": "verse",
+   "en": [
+    "is like a man who portrays the height of the heavens",
+    "as lowness, and their revolution as laziness."
+   ]
+  },
+  {
+   "b": 215,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let the honored Prince know",
+    "that the man whom I glorified in my poem is a king served for his excellence,",
+    "and I did not overstep the bound,",
+    "even had I raised him in my poem up to the lofty heaven.",
+    "And had you seen my poems that I sent him in the days of my prime [Job 29:4]—",
+    "I who am the poorest in my clan [Judg 6:15]—",
+    "you would have marveled at the intensity of our passion,",
+    "and known that there is no falsehood in our molten image [Jer 10:14];",
+    "and especially the splendid poem",
+    "for which silver cannot be weighed as its price [Job 28:15]—",
+    "the rhetoricians of the age would set it as a crown upon their head [Job 31:36]—",
+    "which I sent him at the time he wandered far away,",
+    "and brought me to the gates of death [Ps 107:18] by his parting,",
+    "and with the cords of that poem I drew him [Hos 11:4],",
+    "until I brought him into my mother's house and into the chamber of her who conceived me [Song 3:4]."
+   ]
+  },
+  {
+   "b": 216,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: In your kindness,",
+    "show me now your glory [Exod 33:18]!"
+   ]
+  },
+  {
+   "b": 217,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 218,
+   "kind": "verse",
+   "en": [
+    "I saw the sun shine forth",
+    "in its circuit [Ps 19:7] and in its clearness [Exod 24:10],"
+   ]
+  },
+  {
+   "b": 219,
+   "kind": "verse",
+   "en": [
+    "walking upon the vault of heaven [Job 22:14],",
+    "running its course [Ps 19:6] in its orbit,"
+   ]
+  },
+  {
+   "b": 220,
+   "kind": "verse",
+   "en": [
+    "and its circuit is to the ends of the earth,",
+    "and nothing is hidden from its heat [Ps 19:7],"
+   ]
+  },
+  {
+   "b": 221,
+   "kind": "verse",
+   "en": [
+    "and the luminaries of light in the heavens [Ezek 32:8]",
+    "grow dark before the brightness of its splendor;"
+   ]
+  },
+  {
+   "b": 222,
+   "kind": "verse",
+   "en": [
+    "it spreads wings of light, takes them,",
+    "bears them upon its pinion [Deut 32:11]."
+   ]
+  },
+  {
+   "b": 223,
+   "kind": "verse",
+   "en": [
+    "I saw—I stood trembling [Dan 10:11],",
+    "my heart leaped out of its place [Job 37:1] from its terror,"
+   ]
+  },
+  {
+   "b": 224,
+   "kind": "verse",
+   "en": [
+    "for I was troubled, until I remembered",
+    "the desire of my heart and its treasure,"
+   ]
+  },
+  {
+   "b": 225,
+   "kind": "verse",
+   "en": [
+    "a pleasant plant [Isa 17:10], a jar of manna [Exod 16:33],",
+    "who took from me his standing [Mic 1:11],"
+   ]
+  },
+  {
+   "b": 226,
+   "kind": "verse",
+   "en": [
+    "for he—he is the sun of wisdom,",
+    "shining forth in his might [Judg 5:31],"
+   ]
+  },
+  {
+   "b": 227,
+   "kind": "verse",
+   "en": [
+    "who takes away speech from the eloquent [Job 12:20];",
+    "his poem prospered whenever it went forth [1 Sam 18:30]."
+   ]
+  },
+  {
+   "b": 228,
+   "kind": "verse",
+   "en": [
+    "Every tongue that rises in judgment",
+    "with him—his righteousness condemns [Isa 54:17]."
+   ]
+  },
+  {
+   "b": 229,
+   "kind": "verse",
+   "en": [
+    "He is the light of my heart, he is its joy,",
+    "he is its feast, its new moon, its Sabbath [Hos 2:13];"
+   ]
+  },
+  {
+   "b": 230,
+   "kind": "verse",
+   "en": [
+    "he is the Jordan of the intellect, for in him",
+    "every heart is cleansed of its leprosy [2 Kings 5:14];"
+   ]
+  },
+  {
+   "b": 231,
+   "kind": "verse",
+   "en": [
+    "he is the essence of the supernal intellect,",
+    "he is its quality, he is its quiddity,"
+   ]
+  },
+  {
+   "b": 232,
+   "kind": "verse",
+   "en": [
+    "he is matter to it, he is agent to it,",
+    "he is its form, he is its end. ⚠7"
+   ]
+  },
+  {
+   "b": 233,
+   "kind": "verse",
+   "en": [
+    "Who is it that can lay bare the secret of his meditation,",
+    "who is it that can find out his riddle [Judg 14:18]?"
+   ]
+  },
+  {
+   "b": 234,
+   "kind": "verse",
+   "en": [
+    "Had he been known among the sons of God—",
+    "then they would desire his nearness [Isa 58:2];"
+   ]
+  },
+  {
+   "b": 235,
+   "kind": "verse",
+   "en": [
+    "had he stretched the hand of his intellect over",
+    "the sea of understanding—it would have fled at his rebuke [Ps 104:7, 114:3];"
+   ]
+  },
+  {
+   "b": 236,
+   "kind": "verse",
+   "en": [
+    "had he encountered the bush of Moses—",
+    "it would have been consumed, destroyed, by his flame [Exod 3:2];"
+   ]
+  },
+  {
+   "b": 237,
+   "kind": "verse",
+   "en": [
+    "had they encountered him—Shadrach and Meshach [Dan 3:12-27]",
+    "would have been burned by his glowing coal."
+   ]
+  },
+  {
+   "b": 238,
+   "kind": "verse",
+   "en": [
+    "Ah, for his lightnings that lightened [Ps 77:19, 97:4],",
+    "until they revealed to me his loveliness,"
+   ]
+  },
+  {
+   "b": 239,
+   "kind": "verse",
+   "en": [
+    "for they left me, after",
+    "his departure, aching at his departure!"
+   ]
+  },
+  {
+   "b": 240,
+   "kind": "verse",
+   "en": [
+    "I saw the sky to be a miser,",
+    "its instruments evil [Isa 32:7] beside his generosity;"
+   ]
+  },
+  {
+   "b": 241,
+   "kind": "verse",
+   "en": [
+    "I saw, when he opened his heavens,",
+    "visions [Ezek 1:1] of intellect and its likeness;"
+   ]
+  },
+  {
+   "b": 242,
+   "kind": "verse",
+   "en": [
+    "I saw every prince bound up in him,",
+    "princes turning aside at his bidding [1 Sam 22:14];"
+   ]
+  },
+  {
+   "b": 243,
+   "kind": "verse",
+   "en": [
+    "I saw that all princes take",
+    "in their vessels of his choice fruits [Gen 43:11]; ⚠8"
+   ]
+  },
+  {
+   "b": 244,
+   "kind": "verse",
+   "en": [
+    "I saw Heman with Calcol [1 Kings 5:11]—",
+    "weary of containing [Jer 20:9] the secret of his word;"
+   ]
+  },
+  {
+   "b": 245,
+   "kind": "verse",
+   "en": [
+    "I saw Asaph—he did not continue",
+    "to speak, when he heard his utterance;"
+   ]
+  },
+  {
+   "b": 246,
+   "kind": "verse",
+   "en": [
+    "I saw every tongue cleaving",
+    "to the palate [Ps 137:6], licking the nectar of his honeycomb;"
+   ]
+  },
+  {
+   "b": 247,
+   "kind": "verse",
+   "en": [
+    "I saw David and Solomon",
+    "marveling at his wisdom;"
+   ]
+  },
+  {
+   "b": 248,
+   "kind": "verse",
+   "en": [
+    "I saw Hiram and Bezalel—",
+    "they are naked of his subtlety; ⚠9"
+   ]
+  },
+  {
+   "b": 249,
+   "kind": "verse",
+   "en": [
+    "I saw that al-Mutanabbi",
+    "did not attain the dust of his poetry."
+   ]
+  },
+  {
+   "b": 250,
+   "kind": "verse",
+   "en": [
+    "Would that it were composed of all hearts,",
+    "for all of them enter into his covenant!"
+   ]
+  },
+  {
+   "b": 251,
+   "kind": "verse",
+   "en": [
+    "Passion for him is the fire, and his parables are the",
+    "wood; my heart is the lamb for his burnt offering [Gen 22:7]."
+   ]
+  },
+  {
+   "b": 252,
+   "kind": "verse",
+   "en": [
+    "The supernal intellect desired",
+    "to show us its essence;"
+   ]
+  },
+  {
+   "b": 253,
+   "kind": "verse",
+   "en": [
+    "it came down from its throne, came into the house of",
+    "his mother, into the chamber of her who conceived him [Song 3:4],"
+   ]
+  },
+  {
+   "b": 254,
+   "kind": "verse",
+   "en": [
+    "and came in to her, and she conceived",
+    "by it, and it begot in its likeness [Gen 5:3],"
+   ]
+  },
+  {
+   "b": 255,
+   "kind": "verse",
+   "en": [
+    "until the Active Intellect",
+    "put its signet ring upon his hand [Gen 41:42, Esth 3:10],"
+   ]
+  },
+  {
+   "b": 256,
+   "kind": "verse",
+   "en": [
+    "to give pattern, to seal perfection [Ezek 28:12],",
+    "to give to every living thing its form."
+   ]
+  },
+  {
+   "b": 257,
+   "kind": "verse",
+   "en": [
+    "Arise, my poem, my fair one,",
+    "my dove, and go [Song 2:10] and find him!"
+   ]
+  },
+  {
+   "b": 258,
+   "kind": "verse",
+   "en": [
+    "Go, my song, go about the city [Song 3:2],",
+    "perhaps you will happen to meet him."
+   ]
+  },
+  {
+   "b": 259,
+   "kind": "verse",
+   "en": [
+    "Go about the north, come to the south [Song 4:16],",
+    "come to his covert and his lair [Ps 76:3],"
+   ]
+  },
+  {
+   "b": 260,
+   "kind": "verse",
+   "en": [
+    "bare the leg, cross the rivers [Isa 47:2],",
+    "until you come to his chambers of imagery [Ezek 8:12]."
+   ]
+  },
+  {
+   "b": 261,
+   "kind": "verse",
+   "en": [
+    "Seek, my poem, in the place of",
+    "passion and round about its hill [Ezek 34:26];"
+   ]
+  },
+  {
+   "b": 262,
+   "kind": "verse",
+   "en": [
+    "perhaps he is hidden among the baggage [1 Sam 10:22]",
+    "and has set his camp [2 Kings 6:8] in the heart of lovers."
+   ]
+  },
+  {
+   "b": 263,
+   "kind": "verse",
+   "en": [
+    "If he has set his nest among the stars [Obad 1:4]—",
+    "besiege him until he comes down [Deut 20:20]!"
+   ]
+  },
+  {
+   "b": 264,
+   "kind": "verse",
+   "en": [
+    "Play skillfully, multiply song [Isa 23:16],",
+    "perhaps he will answer when he hears [Isa 30:19]."
+   ]
+  },
+  {
+   "b": 265,
+   "kind": "verse",
+   "en": [
+    "Lift up your voice with strength [Isa 40:9],",
+    "perhaps he will awake from his sleep [Gen 28:16];"
+   ]
+  },
+  {
+   "b": 266,
+   "kind": "verse",
+   "en": [
+    "do not be silent; perhaps he is asleep—",
+    "he will awake [1 Kings 18:27] from his deep sleep."
+   ]
+  },
+  {
+   "b": 267,
+   "kind": "verse",
+   "en": [
+    "My poem! What will you tell him?",
+    "That I am sick with love [Song 5:8] for him!"
+   ]
+  },
+  {
+   "b": 268,
+   "kind": "verse",
+   "en": [
+    "Why did he steal my heart [Gen 31:20] from within",
+    "me, if he longed for his father's house [Gen 31:30]?"
+   ]
+  },
+  {
+   "b": 269,
+   "kind": "verse",
+   "en": [
+    "Would that he remembered the time when",
+    "the wall of my heart was the beginning of his kingdom [Gen 10:10],"
+   ]
+  },
+  {
+   "b": 270,
+   "kind": "verse",
+   "en": [
+    "and put my tears over his wandering",
+    "into his bottle and in his book [Ps 56:9]!"
+   ]
+  },
+  {
+   "b": 271,
+   "kind": "verse",
+   "en": [
+    "If he finds my love a wall—",
+    "let him build his turret upon it [Song 8:9];"
+   ]
+  },
+  {
+   "b": 272,
+   "kind": "verse",
+   "en": [
+    "if it is a door—let him enclose it",
+    "with a plank of cedar [Song 8:9] in his wrath;"
+   ]
+  },
+  {
+   "b": 273,
+   "kind": "verse",
+   "en": [
+    "if he desires to go up to heaven [2 Kings 2:1, 2:11]—",
+    "let him cast his mantle upon me [1 Kings 19:19];"
+   ]
+  },
+  {
+   "b": 274,
+   "kind": "verse",
+   "en": [
+    "if to rest within the heart of a lover—",
+    "the wall of my heart, behold, is his bed [Song 3:7];"
+   ]
+  },
+  {
+   "b": 275,
+   "kind": "verse",
+   "en": [
+    "if he tarries—what more have I, if",
+    "he does not send me his blessing?"
+   ]
+  },
+  {
+   "b": 276,
+   "kind": "verse",
+   "en": [
+    "Thus say to him: How long",
+    "shall your beloved cry out from his sighing?"
+   ]
+  },
+  {
+   "b": 277,
+   "kind": "verse",
+   "en": [
+    "A servant sold to you in perpetuity [Lev 25:30]—",
+    "tell me: what are his wages [Gen 29:15]?"
+   ]
+  },
+  {
+   "b": 278,
+   "kind": "verse",
+   "en": [
+    "How long will you be cruel [Job 30:21] to him,",
+    "how long will you despise his affliction [Ps 22:25]?"
+   ]
+  },
+  {
+   "b": 279,
+   "kind": "verse",
+   "en": [
+    "How long shall the slain of your passion",
+    "have his corpse left all night upon the tree [Deut 21:23]?"
+   ]
+  },
+  {
+   "b": 280,
+   "kind": "verse",
+   "en": [
+    "Why have you struck your servant",
+    "with stones of parting and stoned him?"
+   ]
+  },
+  {
+   "b": 281,
+   "kind": "verse",
+   "en": [
+    "Why have you sent the fire of your passion",
+    "upon the heart of your kinsman [Ruth 3:2] and burned it?"
+   ]
+  },
+  {
+   "b": 282,
+   "kind": "verse",
+   "en": [
+    "Why have you brought your confidant",
+    "into the sea of passion and drowned him?"
+   ]
+  },
+  {
+   "b": 283,
+   "kind": "verse",
+   "en": [
+    "Thus say to him: Your beloved",
+    "stands continually at his post [Isa 21:8, Hab 2:1],"
+   ]
+  },
+  {
+   "b": 284,
+   "kind": "verse",
+   "en": [
+    "bearing your praise upon his shoulder,",
+    "and your generosity upon his camel's hump [Isa 30:6],"
+   ]
+  },
+  {
+   "b": 285,
+   "kind": "verse",
+   "en": [
+    "stationing himself and watching to see",
+    "what you will answer to his complaint [Hab 2:1];"
+   ]
+  },
+  {
+   "b": 286,
+   "kind": "verse",
+   "en": [
+    "if he has sinned against you—he has received from your hand",
+    "double for his sin [Isa 40:2]."
+   ]
+  },
+  {
+   "b": 287,
+   "kind": "verse",
+   "en": [
+    "If your favor does not return to him—",
+    "where shall he carry his disgrace [2 Sam 13:13]?"
+   ]
+  },
+  {
+   "b": 288,
+   "kind": "verse",
+   "en": [
+    "Wherewith shall he make himself acceptable [1 Sam 29:4] to return to",
+    "your favor, O Prince, before his death?"
+   ]
+  },
+  {
+   "b": 289,
+   "kind": "verse",
+   "en": [
+    "If with weeping and tears—behold,",
+    "he has put the Bear [Job 38:32] to shame with his weeping, ⚠10"
+   ]
+  },
+  {
+   "b": 290,
+   "kind": "verse",
+   "en": [
+    "and has also hired on your account Gihon",
+    "and Euphrates, to be with his tears."
+   ]
+  },
+  {
+   "b": 291,
+   "kind": "verse",
+   "en": [
+    "All his companions could not",
+    "raise him up and give him food [2 Sam 12:17, 13:5],"
+   ]
+  },
+  {
+   "b": 292,
+   "kind": "verse",
+   "en": [
+    "and he refused to be comforted [Gen 37:35], until",
+    "you turn, O Prince, to his offering [Gen 4:4, Num 16:15]."
+   ]
+  },
+  {
+   "b": 293,
+   "kind": "verse",
+   "en": [
+    "My poem! If a man meets you—",
+    "what will you answer to his question?"
+   ]
+  },
+  {
+   "b": 294,
+   "kind": "verse",
+   "en": [
+    "Behold the offering of Immanuel",
+    "to Shelomoh the Prince [Gen 32:19], his kinsman!"
+   ]
+  },
+  {
+   "b": 295,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the beauty of the poem,",
+    "he marveled at the electrum flashes of its brightness,",
+    "and said: This poem of yours has surpassed",
+    "all poems in its beauty,",
+    "and a passion like this of yours has never been since the world began.",
+    "And now tell me, pray, whether this beloved of yours ever sinned against you,",
+    "and whether he is the man of whom I heard",
+    "that he shakes his hand against you [Isa 10:32]",
+    "and broke the law of good manners,",
+    "calling you in his writing 'a lion roaring out of a basket of meat' [b. Sanhedrin 95a]?"
+   ]
+  },
+  {
+   "b": 296,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: My lord! This is not the way, and this is not the city [2 Kings 6:19];",
+    "for the man who lifted up his hand against me [2 Sam 20:21] is younger than he in days [Job 30:1],",
+    "and his name is Yoav, commander of the army,",
+    "who came to fight with me;",
+    "and when I went out to meet him with the army of my compositions—he hid himself,",
+    "and stood, upon seeing them, gazing in astonishment [Gen 24:21];",
+    "and when I said to him: Come, let us look one another in the face [2 Kings 14:8],",
+    "and see and make after their pattern, which you are being shown [Exod 25:40]!",
+    "he hid or concealed himself, with none seeing."
+   ]
+  },
+  {
+   "b": 297,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How was the matter [2 Sam 1:4]?"
+   ]
+  },
+  {
+   "b": 298,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let my pure lord know",
+    "that Yoav, commander of the army, of whose affairs you have heard,",
+    "was a man wise in his own eyes [Prov 26:12];",
+    "his rows of shields are his pride [Job 41:7],",
+    "and no beasts can stand before him,",
+    "and he laughs at every fortress [Hab 1:10],",
+    "and keeps far from every wise-hearted man—",
+    "he rebukes him and flees from afar [Isa 17:13].",
+    "And one day, there was a turn of events from the Lord [1 Kings 12:15],",
+    "and he heard that I had spread an evil report about him,",
+    "and had spoken of him vanity and great evil",
+    "with my mouth and in my writing—",
+    "which I had not commanded, nor spoken, nor had it come into my mind [Jer 19:5].",
+    "And he volunteered to brandish the edge of his sword [Ps 89:44] against me,",
+    "and wrote me a letter as it was in his heart [Josh 14:7].",
+    "He wrote in it mockeries and riddles,",
+    "with their faces and their wings separated [Ezek 1:11];",
+    "sometimes he exalts himself and sometimes humbles himself,",
+    "sometimes he taunts and sometimes holds back;",
+    "he went in his poem a fugitive and a wanderer [Gen 4:12].",
+    "He mentioned in it his Hymn of Unity,",
+    "to show the peoples and the princes [Esth 1:11] his intellect.",
+    "And when I read his letter my heart was incensed,",
+    "for his words had neither root nor branch [Mal 3:19];",
+    "and I readied the strings of my writing [Ps 21:13],",
+    "and brought him back word as it was in my heart [Josh 14:7]."
+   ]
+  },
+  {
+   "b": 299,
+   "kind": "prose",
+   "en": [
+    "And these are the words of my letter",
+    "sent to him from me:"
+   ]
+  },
+  {
+   "b": 300,
+   "kind": "prose",
+   "en": [
+    "Who is this that darkens counsel by words [Job 38:2],",
+    "to propound riddles and take up parables [Ezek 17:2],",
+    "through many dreams and vanities [Eccl 5:6]?",
+    "He mocks, and there is none to put him to shame!",
+    "Is this your voice, my son [1 Sam 24:17, 26:17] Yoav, commander of tens,",
+    "that makes the hinds calve and strips the forests bare [Ps 29:9]?",
+    "You would take crowns from Helem and from Tobijah [Zech 6:14],",
+    "for you write bitter things against me [Job 13:26]—",
+    "I do not know their numbers [Ps 71:15].",
+    "By your life! If you have dreamed a dream—I will interpret it,",
+    "so that the thresholds shake [Isa 6:4], if only the capital [Amos 9:1];",
+    "and in the place of the roaring of the lion and the voice of the fierce lion [Job 4:10]—what has the voice of the turtledove [Song 2:12] to do?",
+    "Now for some time I have heard that you spy about,",
+    "yet I did not believe that you would make and then undo.",
+    "Therefore receive for yourself slingstones [Zech 9:15] that my composition slings, for the turn has arrived [Esth 2:12], ⚠11",
+    "and you shall reap your harvest that you have sown,",
+    "and hear from what you have told and made known and proclaimed.",
+    "By your life, my lord! You have not yet reached the rank of shepherds of sheep [b. Sanhedrin 8a],",
+    "and your words are not acceptable,",
+    "when you write mockery against us.",
+    "And even if you have occupied yourself with commentary and Gemara,",
+    "you have not merited to be a Tanna or an Amora.",
+    "And I know that your thoughts have passed over the matters of Sodom and Gomorrah,",
+    "and have cut from there a branch [Num 13:23],",
+    "and therefore they put the branch to their nose [Ezek 8:17].",
+    "And I have heard that you run wild among brothers [Hos 13:15],",
+    "and therefore now you whip yourself up on high [Job 39:18].",
+    "You sent a letter of mockeries [Job 17:2],",
+    "and I approached her and did not find in her the tokens of virginity [Deut 22:14];",
+    "and now, recognize, pray, whose are the signet and the cords [Gen 38:25]!",
+    "You showed us your Prayer of Unity,",
+    "which is a witness to your intellect—",
+    "my brother, keep for yourself what is yours [Gen 33:9]!",
+    "Tell me, pray, O Prince! Whom do you surpass in beauty [Ezek 32:19]?",
+    "What is this dream that you have dreamed [Gen 37:10],",
+    "to boast of hidden sciences,",
+    "saying: I have ten shares [2 Sam 19:44] in all the sciences?",
+    "Have you ever in your days heard of Logic?",
+    "Have you ever seen the Book of Vision?",
+    "And how do you not tremble and turn,",
+    "when you have never seen the Posterior Analytics?",
+    "Have the secrets of the Prior Analytics been revealed to you,",
+    "that you seek to expound in every science?",
+    "Have you studied the Topics and the Poetics,",
+    "and the Rhetoric and the Categories?",
+    "And if your heart overflows with a goodly matter [Ps 45:2],",
+    "do you know the De Sensu et Sensato?",
+    "And if you are he who says to the deep: Be dry [Isa 44:27]!",
+    "have you studied al-Zahrawi?",
+    "And if to the temple of the book you say: Be founded [Isa 44:28]!",
+    "when did you study De Generatione et Corruptione?",
+    "And if you say that you studied the Torah portion in Hebrew,",
+    "have you seen the Meteorology?",
+    "Tell me, pray, what is said",
+    "in the Liber de Causis,",
+    "and what is its way and what is its rule,",
+    "and what is in Aristotle's De Anima?",
+    "Why do you boast in the valleys—your valley flows away [Jer 49:4],",
+    "and the houses of your sciences are a deceitful brook [Mic 1:14]!",
+    "And how did you not adorn your Hymn of Unity,",
+    "and did not trace it with the compass [Isa 44:13] of the intellect,",
+    "and did not crown your letter of friendship,",
+    "and committed so many errors!",
+    "Had you known how greatly you erred in the word ma'amarekha,",
+    "you would have kept a muzzle for your mouth [Ps 39:2] and a bound for your words!",
+    "In putting in the word u-ven adam the shureq in place of a vowel,",
+    "you did not know the way in which you should walk [Exod 18:20]. ⚠12",
+    "And in making tsamid and tamid rhyme with the pattern olamit,",
+    "you found yourself neither friend nor companion;",
+    "there is one law for you: to put to death [Esth 4:11]—",
+    "and this is part of what indicates the dominance of the animal soul!",
+    "And in saying u-mah la-teven et ha-bar [Jer 23:28]",
+    "and putting in it the shureq in place of a vowel—which way did",
+    "the spirit of poetry pass to speak with you [1 Kings 22:24], not to winnow and not to cleanse [Jer 4:11]?",
+    "And in saying shod shotef in place of shot [Isa 28:15],",
+    "it indicates that you are in the sea of Scripture without an oar!",
+    "And in saying lo tevazeh in place of yevazeh,",
+    "you despise the cry of the poem [Ps 22:25];",
+    "I do not know what this is and why this is [Esth 4:5]!",
+    "And in saying ḥakham bini—your understanding has turned into wisdom;",
+    "woe to that shame [b. Bava Batra 75a]!",
+    "And in saying: I am your disciple and I drink your waters [m. Avot 1:4]—",
+    "not so, my brother! For you are heaping coals upon my head [Prov 25:22],",
+    "lest people say: Like master, like disciple,",
+    "and like vessel, like lid;",
+    "everything follows the one who sets it up!",
+    "And in saying: Will youharry a driven leaf and pursue dry stubble [Job 13:25]?!",
+    "Not so are you in your own eyes, for with side and with shoulder you shove [Ezek 34:21]!",
+    "And as for your acknowledgment of my greatness—hear a dream to interpret it [Gen 41:15]:",
+    "once you have built, you cannot tear down!",
+    "And your longing to sit in the dust of my feet [m. Avot 1:4]—",
+    "it is known that this is because of the perfection of my works,",
+    "and to hear the pleasantness of my parables.",
+    "And who taught you to say from zeved, zevadot,",
+    "and with anafay—which are masculine—perudot?!",
+    "And how can you say: Behold, I am like Ben Azzai in the markets of Tiberias [b. Eruvin 29a],",
+    "when in saying geviyyenu from geviyyah",
+    "you struck the poem with malice aforethought [Num 35:20],",
+    "wound and welt and raw sore [Isa 1:6],",
+    "and in this you were not of the men of eminence [b. Sukkah 45b]!",
+    "And in saying: Let us draw near together for judgment [Isa 41:1]—",
+    "behold, my sheaf arose and also stood upright [Gen 37:7];",
+    "if you can—answer me; set your case before me, take your stand [Job 33:5]!",
+    "And in saying: she-yihyeh li sibbah—",
+    "how did you not say she-tihyeh, in the feminine?",
+    "And in saying: ve-yit'ammet kavvanati—tell the truth, pray: why did you not say ve-tit'ammet?!"
+   ]
+  },
+  {
+   "b": 301,
+   "kind": "prose",
+   "en": [
+    "And now, since your excellence is great in your own eyes,",
+    "and you have set yourself among all the peoples of the earth for a name and for a praise [Zeph 3:20],",
+    "how have grammar and verb-form sinned against you,",
+    "that you have brought upon them and upon their kingdom a great sin [Gen 20:9],",
+    "to make them an abhorrence to all flesh [Isa 66:24],",
+    "and did not behave toward them with good manners?",
+    "And how did you not learn from my compositions",
+    "and from the songs of my rejoicings,",
+    "all of which are twin-born, and none among them is bereaved [Song 4:2];",
+    "one is so near to another that no air can come between them [Job 41:8];",
+    "their line has gone out through all the earth, and their words to the end of the world [Ps 19:5];",
+    "at their rising the mighty are afraid [Job 41:17],",
+    "and there we saw the Nephilim [Num 13:33];",
+    "they put on righteousness, and it clothed them [Job 29:14];",
+    "they are the mighty men who were of old, the men of renown [Gen 6:4]!"
+   ]
+  },
+  {
+   "b": 302,
+   "kind": "prose",
+   "en": [
+    "And as for your having written that I am a lion roaring out of a basket of meat [b. Sanhedrin 95a]—",
+    "let my lord know and be informed",
+    "that the righteous eats to the satisfying of his soul, while the belly of the wicked shall want [Prov 13:25]!",
+    "And therefore, O Prince and Marshal!",
+    "Hear counsel and accept instruction [Prov 19:20],",
+    "and keep a muzzle for your mouth [Ps 39:2],",
+    "for it shall be night to you, without vision, and darkness to you, without divination [Mic 3:6]!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "גיל־עד",
+   "note": "Written as two words (gil-ad, 'joy forever') punning on Gilead [Jer 8:22]."
+  },
+  "2": {
+   "he": "בעקרב",
+   "note": "Alluding to the rabbinic expression מוכת עץ ('struck by wood', a virgin whose hymen was ruptured accidentally); here 'by a scorpion'."
+  },
+  "3": {
+   "he": "שגגה בעצבים היא חבורה",
+   "note": "Play on Hos 4:17 (חבור עצבים אפרים): 'idols' / 'embroidered figures' or 'sorrows'."
+  },
+  "4": {
+   "he": "גברת עם גבירה",
+   "note": "Or 'a lady with her mistress'; Yarden vocalizes גְּבִירָהּ ('her lord')."
+  },
+  "5": {
+   "he": "במרה",
+   "note": "Both 'in bitterness' and 'at Marah' [Exod 15:23]."
+  },
+  "6": {
+   "he": "לשדה",
+   "note": "Vocalized לְשָׁדָּהּ ('to her marrow' [Ps 32:4] or 'to her breast'); breaks the -rah rhyme and may be a graphic variant for לְשָׁרָּהּ ('to her navel' [Prov 3:8])."
+  },
+  "7": {
+   "he": "חמר ... פועל ... צורתו ... תכליתו",
+   "note": "The four Aristotelian causes: material, efficient, formal, and final."
+  },
+  "8": {
+   "he": "מזמרתו",
+   "note": "Pun on זמרה: 'his song' and 'his choice fruits' [Gen 43:11]."
+  },
+  "9": {
+   "he": "עירמים הם מערמתו",
+   "note": "Wordplay on עירום ('naked') and ערמה ('subtlety, cleverness')."
+  },
+  "10": {
+   "he": "עיש",
+   "note": "The constellation Great Bear or Pleiades, which in Arabic/Hebrew poetic convention is associated with rain and weeping."
+  },
+  "11": {
+   "he": "התור",
+   "note": "Pun across lines 300.12-15 on תור: 'turtledove', 'spy out', and 'turn'."
+  },
+  "12": {
+   "he": "השורק במקום מלך",
+   "note": "In Italian-Spanish prosody, שורק denotes the mobile sheva (which forms a short syllable yāted) and מלך denotes a full vowel (těnuʿāh). Yoav scanned mobile shevas as full vowels, breaking the meter."
+  }
+ }
+}

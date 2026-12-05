@@ -1,0 +1,3384 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 324.0,
+ "cost": 0.58012,
+ "usage": {
+  "prompt_tokens": 32015,
+  "completion_tokens": 22603,
+  "total_tokens": 54618,
+  "cost": 0.58012,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.58012,
+   "upstream_inference_prompt_cost": 0.12806,
+   "upstream_inference_completions_cost": 0.45206
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "title_en": "The Sixth Maḥberet",
+ "short_en": "A contest of biblical riddles between Immanuel and a boastful poet from Provence.",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said Immanuel the author: I was with the Prince in the days of my youth [Job 29:4] in an assembly of discerning men,",
+    "young men and old [Ps 148:12],",
+    "speaking about desirable qualities",
+    "and honorable rhetoric,",
+    "and glorifying poetry and its graceful arrangement [Job 41:4],",
+    "one saying thus and another saying thus [1 Kings 22:20].",
+    "One would praise the poems of the sages of Spain,",
+    "and one would say that Spain mounted up to the heavens and went down [Ps 107:26],",
+    "and one would say that the rhetoricians of Rome are on the decline,",
+    "and one would say that in Provence are the encampments",
+    "of lovely poems and delicate rhetoric,",
+    "and of the poems of the sages of Rome they all cry aloud [Isa 58:1]:",
+    "That which is crooked cannot be made straight, and that which is wanting [Eccl 1:15]—",
+    "there shall be no remembrance of them [Eccl 1:11].",
+    "And through all this I kept silent,",
+    "while my heart bit like a serpent and stung like an adder [Prov 23:32].",
+    "And there chanced to be a foolish man taking root [Job 5:3],",
+    "one of the men of Provence, a beast in the form of a man,",
+    "who made the oil of our ointment send forth a stinking savor [Eccl 10:1] with his vanities,",
+    "and slung hailstones [Ezek 13:11]—",
+    "may the Lord divide his tongue and confuse it [Ps 55:10]!",
+    "He multiplied words against us [Job 35:16],",
+    "mocking, with none to put him to shame [Judg 18:7],",
+    "saying: Why do you boast in the valleys [Jer 49:4], O Rome?",
+    "Behold, in Provence the pipes of intellect empty out grace [Zech 4:12];",
+    "they are accounted as Rephaim, even as Anakim [Deut 2:11].",
+    "There are set thrones [Ps 122:5]",
+    "for exalted hearts,",
+    "and in all the battle lines of the poets and the rhetoricians",
+    "we pass over armed [Num 32:32].",
+    "We are girded with the ephod of counsel;",
+    "we are the heads of the thousands [Num 1:16] of poetry and rhetoric.",
+    "Their line of our majesty has gone out through all the earth [Ps 19:5].",
+    "Who is he that can stand in our council [Jer 23:18]?",
+    "And who is like us, and who will appoint us a time [Job 9:19]?",
+    "To us belongs the right of redemption [Jer 32:7];",
+    "you have no portion or inheritance [Deut 12:12] in the language.",
+    "And if you despise the sense of my words,",
+    "choose a man for yourselves, and let him come down to me [1 Sam 17:8]!"
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "Then I saw that the men of my kindred [Ezek 11:15] were silent;",
+    "they were ashamed and confounded [Isa 45:16],",
+    "laying their hand upon their mouth [Job 29:9],",
+    "and the heart of all the people fainted within them,",
+    "for the outcry of the man grew so great that there was no remedy [2 Chr 36:16].",
+    "And in all this the fool reviled us,",
+    "and there was no voice, and none that answered [1 Kings 18:26].",
+    "He said: Stand, stand!—and none turned back [Nah 2:9].",
+    "Then a spirit of jealousy clothed me [Num 5:14, Judg 6:34],",
+    "and I swore by the Lord of hosts",
+    "to perform a sign for them,",
+    "to see and to be seen,",
+    "whether we have a heart like theirs [Job 12:3] in rhetoric and in poems.",
+    "And I said to the rulers and to the nobles [Neh 4:8]:",
+    "Who is he, and where is he [Esth 7:5], that has argued with words [Job 15:3]",
+    "and made our savor stink [Exod 5:21] with his vanities?",
+    "Let no man's heart fail because of him;",
+    "your servant will go out to fight with him [1 Sam 17:32]!",
+    "And if I do not turn back the edge of his sword [Ps 89:44]",
+    "and do not put his poems to shame,",
+    "then I shall bear the blame before you forever [Gen 43:9]!"
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "Then the men of my counsel said to me: Blessed be you, and blessed be your discernment [1 Sam 25:33]!",
+    "May God give you an answer of peace [Gen 41:16],",
+    "and may the Lord be with you [1 Sam 17:37]!",
+    "So I rose from my place and went to the man, to his place,",
+    "and I called the man by his name,",
+    "and I said: O despised, shattered, petty idol [Jer 22:28],",
+    "who boasts of poems and rhetoric and their rules,",
+    "and has said of our poems that their expectation is put to shame [Zech 9:5]—",
+    "behold, I have come out to be an adversary to you [Num 22:32]!",
+    "And if you are Job—I am Elihu.",
+    "What do you know that we do not know? What do you understand that is not with us [Job 15:9]?",
+    "By the life of the covenant! If you are the sea of wisdom—I am its bar [Job 38:10];",
+    "the Lord of hosts has sent me, and His spirit [Isa 48:16].",
+    "I compose poems with a balance, and weigh rhetoric in scales [Isa 40:12].",
+    "Whom have you taunted and blasphemed? And against whom have you raised your voice [2 Kings 19:22]?",
+    "Behold, I am the least of the servants of my masters,",
+    "and in the running of my intellect I have not attained to the dust of the rank of my fathers;",
+    "yet you in your own eyes are Heman and Calcol [1 Kings 5:11],",
+    "a great master who forms all things [Prov 26:10].",
+    "Let us draw near together [Isa 41:1] to the battle line of the test.",
+    "Behold, my sheaf arose and also stood upright [Gen 37:7]!",
+    "I will answer if you ask me,",
+    "or I will speak, and you answer me [Job 13:22]."
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And the man answered and said: All my salvation and my desire [2 Sam 23:5]",
+    "is to test you according to what I have seen in my land:",
+    "the questioner stands and asks,",
+    "and says to his fellow: If you will redeem it, redeem it [Ruth 4:4];",
+    "and he answers the questioner regarding his question,",
+    "and his answer must be in the words of a biblical verse,",
+    "and it must fulfill the question of the questioner and its subject,",
+    "a word fitly spoken [Prov 25:11].",
+    "And now, behold, I will draw up the battle line of my questions and their camps,",
+    "just as I devise them out of my own heart [Neh 6:8];",
+    "and if their answers are in the words of a verse,",
+    "I shall know that you are men of renown [Gen 6:4],",
+    "and that in the houses of wisdom and within her walls you have a monument and a name [Isa 56:5]."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "Then I said in the sight of the assemblies,",
+    "as one mocking him and seeking pretexts:",
+    "My lord, what will be the number of the questions?",
+    "And the man answered in a loud voice:",
+    "The questions are fifty in number.",
+    "And I answered and said:",
+    "Let not my lord be angry, and I will speak [Gen 18:30]:",
+    "Perhaps"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "the fifty questions shall lack five [Gen 18:28]—",
+    "will you answer me harshly [1 Kings 12:13] on account of this?",
+    "And he said: I will not destroy if I find there forty-five [Gen 18:28].",
+    "And I continued further to speak mockery to him,",
+    "and I said: Perhaps forty shall be found there [Gen 18:29]—",
+    "will you subject me to reviling on account of this?",
+    "And the man said: You are idle, you are idle [Exod 5:17]!",
+    "Therefore you go from one tottering step to another.",
+    "Who has lifted his hand against us and lived?",
+    "For us the waters of wisdom flow [Song 4:15]—and for you, the hollow place that is in the jaw [Judg 15:19]!"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Be ready, and prepare yourself [Ezek 38:7], you madman [Prov 26:18]!",
+    "Ask it either in the depth, or in the height above [Isa 7:11],",
+    "and multiply the host of your questions and their camps",
+    "like the stars of the heavens [Gen 22:17]—and I will set forth their answers.",
+    "Then a great assembly gathered about us [Neh 5:7]",
+    "to see to whom belonged the glory of rhetoric and its praise.",
+    "And the man asked his questions,",
+    "and I answered according to his rules.",
+    "And the notables and the eminent men commanded us",
+    "that the questions and the answers should be written in a book,",
+    "so that they might endure for many days [Jer 32:14]."
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And these are the questions of the man to me: What says Saturn? ⚠1"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "prose",
+   "en": [
+    "And these are my answers: Every man of you shall fear his mother and his father, and My Sabbaths [Lev 19:3]."
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "And what says his sphere in my ears?",
+    "I will lead on slowly, according to the pace of the work that is before me [Gen 33:14]."
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And what did he do when he spread his net [Hos 7:12]?",
+    "He made the world like a wilderness and destroyed its cities [Isa 14:17]."
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "prose",
+   "en": [
+    "What is the nature of Jupiter? ⚠2",
+    "He judges and seeks justice and is swift in righteousness [Isa 16:5]."
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "prose",
+   "en": [
+    "What says Mars when he grows red?",
+    "Cursed be he that keeps back his sword from blood [Jer 48:10]!"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "prose",
+   "en": [
+    "Do you know the words that the Sun speaks?",
+    "All the bright lights of heaven will I make dark [Ezek 32:8]."
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "prose",
+   "en": [
+    "What do those who know her nature call Venus?",
+    "She that sells nations through her harlotries [Nah 3:4]."
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "prose",
+   "en": [
+    "And Mercury, what is his nature?",
+    "A scribe's inkhorn is at his waist [Ezek 9:2]."
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "prose",
+   "en": [
+    "And the Moon, what is his way?",
+    "His palate is smoother than oil [Prov 5:3]."
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "prose",
+   "en": [
+    "Tishri, what are its days above other days?",
+    "For by them He judges the peoples [Job 36:31]."
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "prose",
+   "en": [
+    "And on the first day of it, what is its nature?",
+    "The Lord enters into judgment [Isa 3:14]."
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "prose",
+   "en": [
+    "And what do its days declare?",
+    "The judgment was set, and the books were opened [Dan 7:10]."
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "prose",
+   "en": [
+    "And on the tenth of it, what is its nature?",
+    "A sojourner and a hired servant shall not eat of it [Exod 12:45]. ⚠3"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "prose",
+   "en": [
+    "And on the fourteenth of it, what is its work?",
+    "He becomes surety in the presence of his neighbor [Prov 17:18]. ⚠4"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "prose",
+   "en": [
+    "And on the fifteenth in the evening?",
+    "They sit in the booth for an ambush [Ps 10:8]."
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "prose",
+   "en": [
+    "And on the twenty-first day?",
+    "The willow is bread for him for the young men [Prov 20:17, 27:27]. ⚠5"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "prose",
+   "en": [
+    "And destructive Marḥeshvan?",
+    "His lightnings lightened the world [Ps 97:4]."
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "prose",
+   "en": [
+    "And Kislev, what is its nature?",
+    "The shield-bearer goes before him [1 Sam 17:7]. ⚠6"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "prose",
+   "en": [
+    "And Shevat, which turns cruel [Job 30:21]?",
+    "He gives snow like wool; He scatters frost like ashes [Ps 147:16]."
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "prose",
+   "en": [
+    "What do they say in Adar?",
+    "The vine-blossom has opened [Song 7:13]."
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "And what does Nisan proclaim?",
+    "The flowers appear on the earth; the time of singing has come [Song 2:12]."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "In Sivan, what says the messenger?",
+    "The grass is withered [Isa 15:6]."
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "prose",
+   "en": [
+    "And on the sixth of the month?",
+    "He shone forth from Mount Paran, and He came from the myriads of holy ones [Deut 33:2]."
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "prose",
+   "en": [
+    "And in Tammuz, what says the messenger?",
+    "Put in the sickle, for the harvest is ripe [Joel 4:13]."
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And the month of Av, what is its nature?",
+    "Let it not come into the number of the months [Job 3:6]."
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "prose",
+   "en": [
+    "And what says Av? ⚠7",
+    "Will a wise son make a father glad [Prov 10:1]?"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And what says he who fasts in it and endangers himself?",
+    "We have an old father [Gen 44:20]. ⚠8"
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And in Elul, what do the elders do?",
+    "They come with weeping, and with supplications [Jer 31:9]."
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "What do you say of the beginning of Aries?",
+    "An east wind shall come, the wind of the Lord coming up from the wilderness [Hos 13:15]."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And as a whole, what is its nature?",
+    "He thunders with the voice of His majesty [Job 37:4]."
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And the beginning of Taurus and its stars?",
+    "Clouds and thick darkness are round about Him [Ps 97:2]."
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "prose",
+   "en": [
+    "Gemini, what is in its hand?",
+    "They distil rain from His mist [Job 36:27]."
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "What says Virgo? ⚠9",
+    "And they shall spread the garment [Deut 22:17]."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And her stars that are in the heavens?",
+    "Maidens going out to draw water [Gen 24:11]."
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "prose",
+   "en": [
+    "And in Libra?",
+    "He causes His wind to blow, and the waters flow [Ps 147:18]."
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "prose",
+   "en": [
+    "And in Scorpio?",
+    "The skies drop down; they distil upon man abundantly [Job 36:28]."
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "Sagittarius, which is in the heavens?",
+    "He draws up the drops of water [Job 36:27]."
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "prose",
+   "en": [
+    "And the end of Capricorn and its stars?",
+    "He binds up the waters in His thick clouds [Job 26:8]."
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And Aquarius, what is its rule [Job 38:33]?",
+    "Stormy wind, fulfilling His word [Ps 148:8]."
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And Pisces in its dominions [Ps 114:2]?",
+    "He waters the mountains from His upper chambers [Ps 104:13]."
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "prose",
+   "en": [
+    "What says Samson?",
+    "Death and life are in the power of the tongue [Prov 18:21]."
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "prose",
+   "en": [
+    "And when the Philistine bored out his eyes [Judg 16:21]?",
+    "My strength has failed me; and the light of my eyes—they also are gone from me [Ps 38:11]."
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "What says Haman?",
+    "To everything there is a season [Eccl 3:1]."
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "prose",
+   "en": [
+    "And Zeresh?",
+    "You shall not curse the deaf [Lev 19:14]."
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "When did King David act wisely?",
+    "When he changed his demeanor before Abimelech [Ps 34:1]."
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "prose",
+   "en": [
+    "Whom do you bless when you see the beloved?",
+    "Her, and those who brought her, and her that bore her, and him that strengthened her [Dan 11:6]."
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "prose",
+   "en": [
+    "Do you know what is in my heart?",
+    "I know that you delight in me [Ps 41:12]."
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "prose",
+   "en": [
+    "And what did you say when I became a stranger [Job 19:17]?",
+    "I said: I am cut off [Lam 3:54]!"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "prose",
+   "en": [
+    "What does a man wear and become impoverished?",
+    "Crimson worm and fine linen [Exod 35:25]."
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "What said Amalek?",
+    "I will pursue, I will overtake, I will divide [Exod 15:9]."
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "prose",
+   "en": [
+    "And Sihon and Og?",
+    "Among the profane mockers for a cake [Ps 35:16]."
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "prose",
+   "en": [
+    "And Jeroboam?",
+    "Make me a ruler of the people [Isa 3:6]."
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "prose",
+   "en": [
+    "And Ahab?",
+    "Only his flesh upon him shall have pain [Job 14:22]."
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "prose",
+   "en": [
+    "And Elijah?",
+    "I shall not die, but live, and declare the works of the Lord [Ps 118:17]."
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "prose",
+   "en": [
+    "To whom does God impart of His glory?",
+    "To those who wait for His mercy [Ps 33:18]."
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "prose",
+   "en": [
+    "And whom did He remember in mercy?",
+    "An unblemished male [Lev 1:3]. ⚠10"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "prose",
+   "en": [
+    "What says the bat?",
+    "A bribe blinds the eyes of the wise, and perverts [Deut 16:19]."
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "prose",
+   "en": [
+    "And the osprey?",
+    "It shall eat flesh, from the blood of the slain and the captives [Deut 32:42]."
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "prose",
+   "en": [
+    "What is the end of the churl?",
+    "He is borne to the grave [Job 21:32]."
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "prose",
+   "en": [
+    "And the fool?",
+    "Him I cannot endure [Ps 101:5]."
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "prose",
+   "en": [
+    "What do men of scorn [Isa 28:14] do?",
+    "Slaying oxen and killing sheep [Isa 22:13]."
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "prose",
+   "en": [
+    "And what does the man of discipline ask for?",
+    "Sufficient for his need, in that which he lacks [Deut 15:8]."
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "prose",
+   "en": [
+    "And he who subdues the bridle of his desire?",
+    "Bread to eat and raiment to put on [Gen 28:20]."
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "prose",
+   "en": [
+    "What do men of pleasure say?",
+    "Let us eat and drink, for tomorrow we die [Isa 22:13]."
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "prose",
+   "en": [
+    "What do men of folly wear?",
+    "White cotton and blue [Esth 1:6]."
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "prose",
+   "en": [
+    "What brought so-and-so out of his poverty?",
+    "The deposit that was deposited with him [Lev 5:23]."
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "prose",
+   "en": [
+    "What of so-and-so the scholar?",
+    "He has all turned white [Lev 13:13]."
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "prose",
+   "en": [
+    "And what of the eldest of his sons?",
+    "A conspicuous horn between his eyes [Dan 8:5]."
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "prose",
+   "en": [
+    "What does he say to the maidservant?",
+    "Behold, I will engrave the engraving thereof [Zech 3:9]. ⚠11"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "prose",
+   "en": [
+    "And what of his wife whom he newly married?",
+    "Whatsoever touches her flesh shall become holy [Hag 2:12]. ⚠12"
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "prose",
+   "en": [
+    "Is she old and lowly, as they say of her?",
+    "There is no white hair in her, and she is not lower [Lev 13:21]. ⚠13"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "prose",
+   "en": [
+    "What do you say to the anointed of your lords?",
+    "Your ass is violently taken away from before your face [Deut 28:31]."
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "prose",
+   "en": [
+    "Whereby are the plagues of the head and their sickness healed?",
+    "On the day when he anoints them [Lev 7:36]."
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "prose",
+   "en": [
+    "When is the fettered prisoner loosed [Isa 51:14]?",
+    "When his ass goes astray [Exod 23:4]."
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "prose",
+   "en": [
+    "Where is the desire of every eye [Ezek 24:16]?",
+    "In bowls of wine [Amos 6:6]."
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "prose",
+   "en": [
+    "What have you seen in the land?",
+    "The generations of Perez [Ruth 4:18]. ⚠14"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "prose",
+   "en": [
+    "And on the dry land?",
+    "Vanity and a great evil [Eccl 2:21]."
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "prose",
+   "en": [
+    "And in the world?",
+    "A destroyer to work ruin [Isa 54:16]."
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "prose",
+   "en": [
+    "Why do the people grow poor?",
+    "Through the counsel of Balaam [Num 31:16]. ⚠15"
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "prose",
+   "en": [
+    "What do you say to the dog when it makes its voice heard outside?",
+    "A foreigner you may bite, but your brother not [Deut 23:21]. ⚠16"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "prose",
+   "en": [
+    "Have you seen a woman drinking in understanding in the streets?",
+    "Who can bring a clean thing out of an unclean [Job 14:4]?"
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "prose",
+   "en": [
+    "What do you say to your soul when it is in turmoil?",
+    "Hope in God [Ps 42:6]!"
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "prose",
+   "en": [
+    "And to him who has not walked in the counsel of the wicked [Ps 1:1]?",
+    "Take the persons and the goods for yourself [Gen 14:21]!"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "prose",
+   "en": [
+    "What do you say to him who plunders you?",
+    "Give me the persons, and take the goods for yourself [Gen 14:21]."
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "prose",
+   "en": [
+    "What is the end of the humble man?",
+    "His reward is with him, and his recompense before him [Isa 40:10]."
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "prose",
+   "en": [
+    "What of the merchant's wife?",
+    "Let her grind for another [Job 31:10]. ⚠17"
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "prose",
+   "en": [
+    "Why is the delight of souls not sought out?",
+    "Because it was not declared [Lev 24:12]."
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "prose",
+   "en": [
+    "What do the shepherds willingly eat?",
+    "Curd of kine and milk of sheep [Deut 32:14]."
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "prose",
+   "en": [
+    "Where is it the way of lovers to rest?",
+    "Under one of the bushes [Gen 21:15]."
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "prose",
+   "en": [
+    "Have you seen the eyes of Yemah?",
+    "They are the joy of my heart [Ps 119:111]."
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "prose",
+   "en": [
+    "For whom is the desire of Yemah?",
+    "For the holy ones that are in the earth [Ps 16:3]."
+   ]
+  },
+  {
+   "b": 100,
+   "kind": "prose",
+   "en": [
+    "What says the raven when it cries [Ps 147:9]?",
+    "It says: Cry [Isa 40:6]!"
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "prose",
+   "en": [
+    "And Esau?",
+    "Let Israel rejoice in his Maker [Ps 149:2]. ⚠18"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "prose",
+   "en": [
+    "And Edom?",
+    "The heaven is My throne, and the earth is a footstool [Isa 66:1]."
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "prose",
+   "en": [
+    "And Ishmael?",
+    "Will God hear his cry [Job 27:9]?"
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "prose",
+   "en": [
+    "And Babylon?",
+    "Behold, I have created the destroyer to work ruin [Isa 54:16]."
+   ]
+  },
+  {
+   "b": 105,
+   "kind": "prose",
+   "en": [
+    "Why is so-and-so always found with so-and-so his neighbor?",
+    "Every raven after its kind [Lev 11:15, b. Bava Kamma 92b]."
+   ]
+  },
+  {
+   "b": 106,
+   "kind": "prose",
+   "en": [
+    "Did his father have this wealth that I have seen him have?",
+    "Neither his father nor his mother have I seen [Deut 33:9]."
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "prose",
+   "en": [
+    "And how did he come out of his poverty?",
+    "The lost thing which he found [Lev 5:22]."
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "prose",
+   "en": [
+    "From where did Akiva grow rich?",
+    "He found a lost thing and dealt falsely therein [Lev 5:22]."
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "prose",
+   "en": [
+    "Is there any news of such-and-such a woman?",
+    "She loves to tread [Hos 10:11]. ⚠19"
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "prose",
+   "en": [
+    "And what of her daughter Shoshannah?",
+    "For the sin-offering first [Lev 5:8]. ⚠20"
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "prose",
+   "en": [
+    "And when will Time turn back the edge of her sword [Ps 89:44]?",
+    "In the day when she shall be spoken for [Song 8:8]."
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "prose",
+   "en": [
+    "And what was the thing that happened to so-and-so with her?",
+    "Between her feet he bowed [Judg 5:27]."
+   ]
+  },
+  {
+   "b": 113,
+   "kind": "prose",
+   "en": [
+    "My heart is wroth against you up to the heavens!",
+    "You shall pour it out upon the earth like water [Deut 12:24]!"
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "prose",
+   "en": [
+    "Why does a man speak with a female?",
+    "To defile himself with her [Lev 18:20]."
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "prose",
+   "en": [
+    "Where is the place of broad rivers and streams [Isa 33:21]?",
+    "Before the flocks of Egypt. ⚠21"
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "prose",
+   "en": [
+    "Where does a man find cinnamon?",
+    "He finds it in a desert land, and in the waste howling wilderness [Deut 32:10]."
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "prose",
+   "en": [
+    "Do you know the Ineffable Name and its nature?",
+    "Seventy-two letters. ⚠22"
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "prose",
+   "en": [
+    "What shall I do to men that I may have their love?",
+    "You shall seek their peace and their good [Deut 23:7]."
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "prose",
+   "en": [
+    "When shall a man of afflicted soul be redeemed?",
+    "Until a full year has elapsed for him [Lev 25:30]."
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "prose",
+   "en": [
+    "What is written in the sciences and in their commentary?",
+    "You shall see it from there [Num 23:13]."
+   ]
+  },
+  {
+   "b": 121,
+   "kind": "prose",
+   "en": [
+    "What do the rivers and their waves [Ps 93:3] do?",
+    "They go unto the sea [Eccl 1:7]."
+   ]
+  },
+  {
+   "b": 122,
+   "kind": "prose",
+   "en": [
+    "Where are the praised fishes?",
+    "In the seas and in the streams [Lev 11:9]."
+   ]
+  },
+  {
+   "b": 123,
+   "kind": "prose",
+   "en": [
+    "Do you know the number of their fish?",
+    "Bring them out to us, that we may know them [Gen 19:5]."
+   ]
+  },
+  {
+   "b": 124,
+   "kind": "prose",
+   "en": [
+    "What is the sign of the fish of pure lineage?",
+    "Fins and scales [Lev 11:9]."
+   ]
+  },
+  {
+   "b": 125,
+   "kind": "prose",
+   "en": [
+    "What says the wife of Eliakim?",
+    "Cursed be he that does not raise up [Deut 27:26]! ⚠23"
+   ]
+  },
+  {
+   "b": 126,
+   "kind": "prose",
+   "en": [
+    "Why is so-and-so like a bow of bronze [2 Sam 22:35]?",
+    "He remembered the lying with a woman [Num 31:17]."
+   ]
+  },
+  {
+   "b": 127,
+   "kind": "prose",
+   "en": [
+    "What says my inclination to Moses?",
+    "Do you think to kill me, as you killed the Egyptian [Exod 2:14]?"
+   ]
+  },
+  {
+   "b": 128,
+   "kind": "prose",
+   "en": [
+    "Why are we careful to offer a burnt-offering? ⚠24",
+    "Lest the great fire consume us [Deut 5:22]."
+   ]
+  },
+  {
+   "b": 129,
+   "kind": "prose",
+   "en": [
+    "What becomes of the soul of a man who contends with Time?",
+    "To Sheol he shall be brought down [Isa 14:15]."
+   ]
+  },
+  {
+   "b": 130,
+   "kind": "prose",
+   "en": [
+    "Whereby do we recognize him who goes after his unjust gain?",
+    "His fellow tells concerning him [Job 36:33]."
+   ]
+  },
+  {
+   "b": 131,
+   "kind": "prose",
+   "en": [
+    "Who are they that lift up their voice and their waves [Ps 93:3]?",
+    "The deeps in the heart of the sea [Exod 15:8]."
+   ]
+  },
+  {
+   "b": 132,
+   "kind": "prose",
+   "en": [
+    "How are the eyes of the exiles?",
+    "The flowing waters stood upright as a heap [Exod 15:8]."
+   ]
+  },
+  {
+   "b": 133,
+   "kind": "prose",
+   "en": [
+    "He who marries a wife and does not gladden her [Deut 24:5]?",
+    "He shall die in the battle, and another man shall take her [Deut 20:7]."
+   ]
+  },
+  {
+   "b": 134,
+   "kind": "prose",
+   "en": [
+    "He who kisses her lip and does not bite it?",
+    "He shall die in the battle, and another man shall dedicate it [Deut 20:5]."
+   ]
+  },
+  {
+   "b": 135,
+   "kind": "prose",
+   "en": [
+    "And he who comes into her garden and does not praise it?",
+    "He shall die in the battle, and another man shall enjoy its fruit [Deut 20:6]. ⚠25"
+   ]
+  },
+  {
+   "b": 136,
+   "kind": "prose",
+   "en": [
+    "What say the women?",
+    "Let the work be laid heavily upon the men [Exod 5:9]!"
+   ]
+  },
+  {
+   "b": 137,
+   "kind": "prose",
+   "en": [
+    "Until when shall the children of Israel strip themselves of their ornaments [Exod 33:6]?",
+    "Until Miriam was brought in again [Num 12:15]. ⚠26"
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "prose",
+   "en": [
+    "Who is bound in the hooks of Time?",
+    "He who perishes for lack of clothing [Job 24:7]."
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "prose",
+   "en": [
+    "And he in whose heart is the law of his God [Ps 37:31]?",
+    "The Lord your God shall choose him [Deut 18:5]."
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "prose",
+   "en": [
+    "My inclination prevails over my thoughts!",
+    "You shall sacrifice it to the Lord [Deut 15:21]."
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "prose",
+   "en": [
+    "What do rebellious children say?",
+    "Bind up the testimony, seal the law [Isa 8:16]!"
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "prose",
+   "en": [
+    "And men of naught?",
+    "Mighty to drink wine [Isa 5:22]."
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "prose",
+   "en": [
+    "And the foreigners?",
+    "To mingle strong drink [Isa 5:22]."
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "prose",
+   "en": [
+    "What is the condition of him who eats in haste [Exod 12:11]?",
+    "Among his fat ones, leanness [Isa 10:16]."
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "prose",
+   "en": [
+    "Whom do you exalt among the graceful does [Prov 5:19]?",
+    "I have exalted virgins [Isa 23:4]."
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "prose",
+   "en": [
+    "What says gold? I love those who love me [Prov 8:17]."
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "prose",
+   "en": [
+    "And bronze? Neither a help nor a profit, but a shame [Isa 30:5]."
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "prose",
+   "en": [
+    "And iron?",
+    "It is bad, it is bad, says the buyer, and goes his way [Prov 20:14]."
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "prose",
+   "en": [
+    "Why have I seen your heart hastening after wealth [Prov 28:22]?",
+    "Lest my enemy say: I have prevailed against him [Ps 13:5]."
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "prose",
+   "en": [
+    "What ails the people that they run?",
+    "They delight in the nearness of God [Isa 58:2]."
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "prose",
+   "en": [
+    "What says the ox?",
+    "My foot stands in an even place [Ps 26:12]."
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "prose",
+   "en": [
+    "And the ass?",
+    "Every matter of trespass, whether it be for ox, for ass [Exod 22:8]."
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "prose",
+   "en": [
+    "And the camel?",
+    "I came forth out of the womb to see labor [Jer 20:18]."
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "prose",
+   "en": [
+    "And the wild ox?",
+    "He despoils his father and chases away his mother [Prov 19:26]."
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "prose",
+   "en": [
+    "And the wild ass?",
+    "It is said: Like Nimrod [Gen 10:9]."
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "prose",
+   "en": [
+    "What shall I do when I am with a stranger?",
+    "You shall turn cruel [Job 30:21]."
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "prose",
+   "en": [
+    "Who is she that sways to and fro?",
+    "A pregnant woman that draws near to give birth [Isa 26:17]."
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "prose",
+   "en": [
+    "What are the places of the bats?",
+    "Holes of the earth and rocks [Job 30:6]."
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "prose",
+   "en": [
+    "What does the bird do when they shoot at it?",
+    "It flies away, and they cannot find it [Job 20:8]."
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "prose",
+   "en": [
+    "What do you say of those who get drunk on the blood of the grape [Deut 32:14]?",
+    "They shout after them as after a thief [Job 30:5]."
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "prose",
+   "en": [
+    "And those who have become poor?",
+    "They are driven forth from the midst of men [Job 30:5]."
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "prose",
+   "en": [
+    "And he who hides a snare for his fellow?",
+    "A fire not blown by man shall consume him [Job 20:26]."
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "prose",
+   "en": [
+    "What shall I do when I am before a man who walks uprightly [Isa 57:2]?",
+    "Hasten to speak clearly [Isa 32:4]."
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "prose",
+   "en": [
+    "What do you say to Moab and Ammon?",
+    "These two things in a moment, in one day: loss of children and widowhood [Isa 47:9]."
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "prose",
+   "en": [
+    "What is between Laban and Tophel [Deut 1:1]?",
+    "A land of thick darkness, as darkness itself [Job 10:22]."
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "prose",
+   "en": [
+    "And in Iye-abarim [Num 21:11]?",
+    "The shadow of death, without any order [Job 10:22]."
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "prose",
+   "en": [
+    "And beyond the mountains of Ararat [Gen 8:4]?",
+    "A nation tall and smooth [Isa 18:2]."
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "prose",
+   "en": [
+    "What do you say of the place where the bird of prey goes?",
+    "No galley with oars shall go in it [Isa 33:21]."
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "prose",
+   "en": [
+    "Who are the judges of the earth and their princes?",
+    "Princes who have gold [Job 3:15]."
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "prose",
+   "en": [
+    "Who is fit for Sheol and Abaddon [Prov 15:11]?",
+    "He who pampers his servant from youth [Prov 29:21]."
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "prose",
+   "en": [
+    "What is the clear commandment?",
+    "You shall not murder [Exod 20:13]."
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "prose",
+   "en": [
+    "And that which arouses wrath?",
+    "You shall not commit adultery [Exod 20:13]."
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "prose",
+   "en": [
+    "And that which puts a knife to your throat [Prov 23:2]?",
+    "You shall not covet your neighbor's wife [Exod 20:14]."
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "prose",
+   "en": [
+    "And that which gives anguish of heart [Lam 3:65]?",
+    "You shall not boil a kid in milk [Exod 23:19]."
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "prose",
+   "en": [
+    "What happens to the soul for its trespass?",
+    "It goes up upon the fire [Lev 6:2]. ⚠27"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "prose",
+   "en": [
+    "And what does the soul mourn over?",
+    "The degrees by which it has gone down [Isa 38:8]."
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "prose",
+   "en": [
+    "And when is the soul grieved?",
+    "When it sins through error [Lev 4:2]."
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "prose",
+   "en": [
+    "What is the difference between the ugly woman and the comely one?",
+    "The one is loved, and the other is hated [Deut 21:15]."
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "prose",
+   "en": [
+    "Who magnifies himself?",
+    "The rich man before the poor [Job 34:19]."
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "prose",
+   "en": [
+    "And who is the man of sorrow?",
+    "The afflicted in the gate [Prov 22:22]."
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "prose",
+   "en": [
+    "Will you give me your horse?",
+    "Will he spend the night at your crib [Job 39:9]?"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "prose",
+   "en": [
+    "Who is far from his peace [Lam 3:17]?",
+    "A man who wanders from his place [Prov 27:8]."
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "prose",
+   "en": [
+    "And he with whom is a spirit of dizziness [Isa 19:14]?",
+    "Isaac after his mother [Gen 24:67]. ⚠28"
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "prose",
+   "en": [
+    "And he who is far from God?",
+    "He mocks at the God of his father [Gen 46:1]. ⚠29"
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "prose",
+   "en": [
+    "And a wise-hearted woman [Exod 35:25]?",
+    "She will not boil a kid in milk [Exod 23:19]."
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "prose",
+   "en": [
+    "Toward whom does the gazelle direct her eyelids [Prov 4:25]?",
+    "After the young men, whether poor or rich [Ruth 3:10]."
+   ]
+  },
+  {
+   "b": 187,
+   "kind": "prose",
+   "en": [
+    "What do men of understanding say of the goose?",
+    "A widow, or a divorced woman, or a profaned woman, or a harlot [Lev 21:14]. ⚠30"
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "prose",
+   "en": [
+    "Do the masters of assemblies [Eccl 12:11] say anything else of it?",
+    "Fire and brimstone and a burning wind [Ps 11:6]."
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "prose",
+   "en": [
+    "Will you lend me such-and-such your maidservant?",
+    "In the sight of the sons of my people I give her to you; bury your dead [Gen 23:11]! ⚠31"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "prose",
+   "en": [
+    "With what has Time favored the wife of the pious man?",
+    "To eat to satiety and for stately clothing [Isa 23:18]."
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "prose",
+   "en": [
+    "And those who have a contentious woman and a shared house [Prov 21:9]?",
+    "They rejoice when they can find the grave [Job 3:22]."
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "prose",
+   "en": [
+    "And the forgotten harlot [Isa 23:16]?",
+    "She does away with fear, and diminishes devotion [Job 15:4]."
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "prose",
+   "en": [
+    "And the glazed earthen vessel [Prov 26:23]?",
+    "Suddenly it shall be broken, and that without remedy [Prov 6:15]."
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "prose",
+   "en": [
+    "And a man who has eaten and is sated and grown fat [Deut 31:20]?",
+    "He sleeps all the night [b. Sanhedrin 71b]."
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "prose",
+   "en": [
+    "And he who persists in his rebellion?",
+    "An arrow shall cleave through his liver [Prov 7:23]."
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "prose",
+   "en": [
+    "When is the world saved?",
+    "When a wicked man dies [Prov 11:7]."
+   ]
+  },
+  {
+   "b": 197,
+   "kind": "prose",
+   "en": [
+    "What does your Maker do?",
+    "He rides upon the heavens as your help [Deut 33:26]."
+   ]
+  },
+  {
+   "b": 198,
+   "kind": "prose",
+   "en": [
+    "Why do the sheep bleat in their flocks?",
+    "The hands of compassionate women have boiled their children [Lam 4:10]."
+   ]
+  },
+  {
+   "b": 199,
+   "kind": "prose",
+   "en": [
+    "What does a house without a chimney do?",
+    "It is filled with smoke [Isa 6:4]."
+   ]
+  },
+  {
+   "b": 200,
+   "kind": "prose",
+   "en": [
+    "What does a wife ask of her husband by covenant [Mal 2:14]?",
+    "Her food, her raiment, and her conjugal rights [Exod 21:10]."
+   ]
+  },
+  {
+   "b": 201,
+   "kind": "prose",
+   "en": [
+    "What is the nature of the fat woman?",
+    "Length of days is in her right hand [Prov 3:16]."
+   ]
+  },
+  {
+   "b": 202,
+   "kind": "prose",
+   "en": [
+    "And what is in the bosom of the lean woman?",
+    "In the bosom is fierce wrath [Prov 21:14]."
+   ]
+  },
+  {
+   "b": 203,
+   "kind": "prose",
+   "en": [
+    "What seems to you of the dark woman?",
+    "Fierce anger, wrath, and trouble [Ps 78:49]."
+   ]
+  },
+  {
+   "b": 204,
+   "kind": "prose",
+   "en": [
+    "And what does the husband of an ugly woman do?",
+    "He puts out her lamp at night [Prov 31:18]."
+   ]
+  },
+  {
+   "b": 205,
+   "kind": "prose",
+   "en": [
+    "And what is the fitting woman?",
+    "Reddish or white [Lev 13:19]."
+   ]
+  },
+  {
+   "b": 206,
+   "kind": "prose",
+   "en": [
+    "How do you fare with your scall [Lev 13:30]?",
+    "Carry it in your bosom [Num 11:12]!"
+   ]
+  },
+  {
+   "b": 207,
+   "kind": "prose",
+   "en": [
+    "What is the end of him who breaks a covenant?",
+    "Let his posterity be cut off [Ps 109:13]."
+   ]
+  },
+  {
+   "b": 208,
+   "kind": "prose",
+   "en": [
+    "What is the thing that is past?",
+    "That which has already been [Eccl 3:15]."
+   ]
+  },
+  {
+   "b": 209,
+   "kind": "prose",
+   "en": [
+    "What do the madmen say?",
+    "A time to cast away stones [Eccl 3:5]."
+   ]
+  },
+  {
+   "b": 210,
+   "kind": "prose",
+   "en": [
+    "How is the condition of the sickly man?",
+    "He lacks for his soul of all that he desires [Eccl 6:2]."
+   ]
+  },
+  {
+   "b": 211,
+   "kind": "prose",
+   "en": [
+    "Do you desire a storm of hail [Isa 28:2] and shattered stones [Isa 27:9]?",
+    "I have no pleasure in them [Eccl 12:1]."
+   ]
+  },
+  {
+   "b": 212,
+   "kind": "prose",
+   "en": [
+    "What did you say when you corrupted your way?",
+    "I have called to the pit: You are my father [Job 17:14]!"
+   ]
+  },
+  {
+   "b": 213,
+   "kind": "prose",
+   "en": [
+    "What is the nature of him who joins himself to evil men?",
+    "He shall forever be called a seed of evildoers [Isa 1:4, 14:20]."
+   ]
+  },
+  {
+   "b": 214,
+   "kind": "prose",
+   "en": [
+    "What is the way of strife?",
+    "To quench love [Song 8:7]."
+   ]
+  },
+  {
+   "b": 215,
+   "kind": "prose",
+   "en": [
+    "What says Sarah?",
+    "Sing, O barren one [Isa 54:1]!"
+   ]
+  },
+  {
+   "b": 216,
+   "kind": "prose",
+   "en": [
+    "And Rebekah when she was remembered [1 Sam 2:21]?",
+    "Sing, O barren one, you that did not bear [Isa 54:1]!"
+   ]
+  },
+  {
+   "b": 217,
+   "kind": "prose",
+   "en": [
+    "And Hannah?",
+    "Sing, O barren one, you that did not bear; break forth into singing [Isa 54:1]!"
+   ]
+  },
+  {
+   "b": 218,
+   "kind": "prose",
+   "en": [
+    "And Rachel?",
+    "My eyes fail while I wait [Ps 69:4]."
+   ]
+  },
+  {
+   "b": 219,
+   "kind": "prose",
+   "en": [
+    "Against whom is the wolf filled with fury?",
+    "Against the shepherds is his anger kindled [Zech 10:3]."
+   ]
+  },
+  {
+   "b": 220,
+   "kind": "prose",
+   "en": [
+    "What do you say of the blood of grapes [Gen 49:11]?",
+    "It pours contempt upon princes [Ps 107:40]."
+   ]
+  },
+  {
+   "b": 221,
+   "kind": "prose",
+   "en": [
+    "Why is the house of such-and-such a woman shut up?",
+    "Her own feet carry her afar off to sojourn [Isa 23:7]."
+   ]
+  },
+  {
+   "b": 222,
+   "kind": "prose",
+   "en": [
+    "What is a surface and its parts?",
+    "Line by line, line by line [Isa 28:10]."
+   ]
+  },
+  {
+   "b": 223,
+   "kind": "prose",
+   "en": [
+    "What is in the mouth of such-and-such a lady?",
+    "The wedge of gold and the mantle [Josh 7:21]. ⚠32"
+   ]
+  },
+  {
+   "b": 224,
+   "kind": "prose",
+   "en": [
+    "And on the lips of the comely woman?",
+    "The rivers, the streams of honey and curd [Job 20:17]."
+   ]
+  },
+  {
+   "b": 225,
+   "kind": "prose",
+   "en": [
+    "And what are her praises?",
+    "Her knops and her flowers [Exod 25:31]."
+   ]
+  },
+  {
+   "b": 226,
+   "kind": "prose",
+   "en": [
+    "And what do you say of the heavy man?",
+    "He shall perish forever like his own dung [Job 20:7]."
+   ]
+  },
+  {
+   "b": 227,
+   "kind": "prose",
+   "en": [
+    "What is wisdom and its graceful arrangement [Job 41:4]?",
+    "God understands the way thereof [Job 28:23]."
+   ]
+  },
+  {
+   "b": 228,
+   "kind": "prose",
+   "en": [
+    "What says the cypress?",
+    "I was set up from everlasting, from the beginning [Prov 8:23]."
+   ]
+  },
+  {
+   "b": 229,
+   "kind": "prose",
+   "en": [
+    "And the thornbush?",
+    "Only oppressed and crushed [Deut 28:33]."
+   ]
+  },
+  {
+   "b": 230,
+   "kind": "prose",
+   "en": [
+    "And the brier?",
+    "Under him are sharp potsherds; he spreads [Job 41:22]."
+   ]
+  },
+  {
+   "b": 231,
+   "kind": "prose",
+   "en": [
+    "For what does the soul of men of iniquity pant?",
+    "It pants for the night to come up [Job 7:4, 36:20]."
+   ]
+  },
+  {
+   "b": 232,
+   "kind": "prose",
+   "en": [
+    "What does a continual dropping [Prov 27:15] do?",
+    "It comes down upon the head [Ps 7:17]."
+   ]
+  },
+  {
+   "b": 233,
+   "kind": "prose",
+   "en": [
+    "Whereby do we recognize a man and his desirable qualities?",
+    "According to his measures [1 Kings 7:9]. ⚠33"
+   ]
+  },
+  {
+   "b": 234,
+   "kind": "prose",
+   "en": [
+    "Where has the heart of the graceful does [Prov 5:19] turned?",
+    "To the hill of the foreskins [Josh 5:3]."
+   ]
+  },
+  {
+   "b": 235,
+   "kind": "prose",
+   "en": [
+    "Whom does the graceful doe desire?",
+    "A man who has a foreskin [Gen 34:14]."
+   ]
+  },
+  {
+   "b": 236,
+   "kind": "prose",
+   "en": [
+    "And when Time casts forth his ice like morsels [Ps 147:17]?",
+    "For a hundred foreskins of the Philistines [1 Sam 18:25]."
+   ]
+  },
+  {
+   "b": 237,
+   "kind": "prose",
+   "en": [
+    "And why does she desire their foreskins?",
+    "That they may minister to her with them [Exod 29:33]."
+   ]
+  },
+  {
+   "b": 238,
+   "kind": "prose",
+   "en": [
+    "And what does she say when she beholds them?",
+    "You shall bring them in, and plant them [Exod 15:17]."
+   ]
+  },
+  {
+   "b": 239,
+   "kind": "prose",
+   "en": [
+    "Where is the soul of innocent needy ones [Jer 2:34] found?",
+    "It is found in the land of the living [Job 28:13]."
+   ]
+  },
+  {
+   "b": 240,
+   "kind": "prose",
+   "en": [
+    "And he upon whose face is the fear of the Lord?",
+    "He shall judge by the sight of his eyes, and not by the hearing of his ears [Isa 11:3]."
+   ]
+  },
+  {
+   "b": 241,
+   "kind": "prose",
+   "en": [
+    "What said Daniel in his wisdom?",
+    "I have dreamed a dream, and there is none that can interpret it [Gen 41:15]."
+   ]
+  },
+  {
+   "b": 242,
+   "kind": "prose",
+   "en": [
+    "What of so-and-so and his gold?",
+    "Overlaid with gold and silver, and there is no breath at all in the midst of it [Hab 2:19]."
+   ]
+  },
+  {
+   "b": 243,
+   "kind": "prose",
+   "en": [
+    "What does wine do to men of error [Isa 32:6]?",
+    "It increases their evil report [Gen 37:2]. ⚠34"
+   ]
+  },
+  {
+   "b": 244,
+   "kind": "prose",
+   "en": [
+    "Are there any fruits like the esteemed figs?",
+    "Do not forget grapes!"
+   ]
+  },
+  {
+   "b": 245,
+   "kind": "prose",
+   "en": [
+    "Have you seen my mighty words and my graceful arrangement [Job 41:4]?",
+    "How sweet are they to my taste [Ps 119:103]!"
+   ]
+  },
+  {
+   "b": 246,
+   "kind": "prose",
+   "en": [
+    "Why has the Redeemer not come?",
+    "Israel has sinned [Josh 7:11]."
+   ]
+  },
+  {
+   "b": 247,
+   "kind": "prose",
+   "en": [
+    "To whom has God allottedhumiliations?",
+    "Contempt for the proud [Ps 123:4]."
+   ]
+  },
+  {
+   "b": 248,
+   "kind": "prose",
+   "en": [
+    "Who is far from salvation [Ps 22:2]?",
+    "The rod of wickedness [Ps 125:3]."
+   ]
+  },
+  {
+   "b": 249,
+   "kind": "prose",
+   "en": [
+    "How are the teeth of the graceful does [Prov 5:19]?",
+    "Like a flock of ewes [Song 6:6]."
+   ]
+  },
+  {
+   "b": 250,
+   "kind": "prose",
+   "en": [
+    "What shall men do that they may deliver their souls?",
+    "Let them consider their latter end [Deut 32:29]."
+   ]
+  },
+  {
+   "b": 251,
+   "kind": "prose",
+   "en": [
+    "Have you seen that the days—their molten image is falsehood [Jer 10:14]? ⚠35",
+    "Satan also is among them [Job 1:6]."
+   ]
+  },
+  {
+   "b": 252,
+   "kind": "prose",
+   "en": [
+    "What is the deed that I should do?",
+    "If iniquity be in your hand, put it far away [Job 11:14]."
+   ]
+  },
+  {
+   "b": 253,
+   "kind": "prose",
+   "en": [
+    "Who at this time soars on high [Job 39:18]?",
+    "The family of the Jezerites [Num 26:49]. ⚠36"
+   ]
+  },
+  {
+   "b": 254,
+   "kind": "prose",
+   "en": [
+    "Has it sinned against you all its life?",
+    "The yoke of my transgressions is in its hand [Lam 1:14]."
+   ]
+  },
+  {
+   "b": 255,
+   "kind": "prose",
+   "en": [
+    "To whom do the prophets of Baal join themselves?",
+    "To a wicked king."
+   ]
+  },
+  {
+   "b": 256,
+   "kind": "prose",
+   "en": [
+    "What does a man do in the time of his old age?",
+    "He commands his children and his household [Gen 18:19]."
+   ]
+  },
+  {
+   "b": 257,
+   "kind": "prose",
+   "en": [
+    "When is the time for love [Ezek 16:8]?",
+    "At the time of evening, the time that women go out to draw water [Gen 24:11]."
+   ]
+  },
+  {
+   "b": 258,
+   "kind": "prose",
+   "en": [
+    "What do you say when you see men striving [Exod 2:13]?",
+    "Behold the fire and the wood [Gen 22:7]!"
+   ]
+  },
+  {
+   "b": 259,
+   "kind": "prose",
+   "en": [
+    "Do you recognize the ass of so-and-so your fellow?",
+    "So shall your seed be [Gen 15:5]!"
+   ]
+  },
+  {
+   "b": 260,
+   "kind": "prose",
+   "en": [
+    "What do you want from the widow?",
+    "The right thigh for a portion [Lev 7:33]."
+   ]
+  },
+  {
+   "b": 261,
+   "kind": "prose",
+   "en": [
+    "And from the beautiful woman?",
+    "The breast of waving [Lev 7:34]."
+   ]
+  },
+  {
+   "b": 262,
+   "kind": "prose",
+   "en": [
+    "And from the fat woman?",
+    "Her thigh and her shaft [Exod 25:31]."
+   ]
+  },
+  {
+   "b": 263,
+   "kind": "prose",
+   "en": [
+    "What will you do when you die? Answer me!",
+    "My Maker will bear me away [Job 32:22]."
+   ]
+  },
+  {
+   "b": 264,
+   "kind": "prose",
+   "en": [
+    "What do you say of the honorable poems?",
+    "Stanzas that stand alone [Exod 26:37]. ⚠37"
+   ]
+  },
+  {
+   "b": 265,
+   "kind": "prose",
+   "en": [
+    "What is the condition of the old man? Like a bird that wanders from its nest [Prov 27:8]."
+   ]
+  },
+  {
+   "b": 266,
+   "kind": "prose",
+   "en": [
+    "And if he lusts?",
+    "He shall lean upon his house, but it shall not stand [Job 8:15]."
+   ]
+  },
+  {
+   "b": 267,
+   "kind": "prose",
+   "en": [
+    "Who are the men of despised souls?",
+    "Those who dwell in unwalled towns [Deut 3:5, Esth 9:19]."
+   ]
+  },
+  {
+   "b": 268,
+   "kind": "prose",
+   "en": [
+    "How do sorrows multiply?",
+    "According to the multitude of years [Lev 25:16]."
+   ]
+  },
+  {
+   "b": 269,
+   "kind": "prose",
+   "en": [
+    "What chases the pursued man?",
+    "The sound of a driven leaf [Lev 26:36]."
+   ]
+  },
+  {
+   "b": 270,
+   "kind": "prose",
+   "en": [
+    "What is the eye that shall languish?",
+    "The eye that mocks at a father [Prov 30:17]."
+   ]
+  },
+  {
+   "b": 271,
+   "kind": "prose",
+   "en": [
+    "How is the neck of the gazelles?",
+    "Built for turrets [Song 4:4]."
+   ]
+  },
+  {
+   "b": 272,
+   "kind": "prose",
+   "en": [
+    "What is the judgment of a man of strife?",
+    "Stoning him with stones [Num 15:35]."
+   ]
+  },
+  {
+   "b": 273,
+   "kind": "prose",
+   "en": [
+    "Have you seen heaviness and sighing?",
+    "To you have I given them as a portion [Num 18:8]."
+   ]
+  },
+  {
+   "b": 274,
+   "kind": "prose",
+   "en": [
+    "Why are the sanctuary and the host trampled underfoot [Dan 8:13]?",
+    "Because the earth is filled with violence [Gen 6:13]."
+   ]
+  },
+  {
+   "b": 275,
+   "kind": "prose",
+   "en": [
+    "What do you say of him who practices hypocrisy?",
+    "He shall be filled with reproach [Lam 3:30]."
+   ]
+  },
+  {
+   "b": 276,
+   "kind": "prose",
+   "en": [
+    "What have you seen in No-amon [Nah 3:8]?",
+    "Calamus and cinnamon [Song 4:14]."
+   ]
+  },
+  {
+   "b": 277,
+   "kind": "prose",
+   "en": [
+    "And on the cheeks of the beloved ones?",
+    "Henna with spikenard [Song 4:13]."
+   ]
+  },
+  {
+   "b": 278,
+   "kind": "prose",
+   "en": [
+    "What did you want to know when you touched the joyous maiden?",
+    "Whether she is fat or lean [Num 13:20]."
+   ]
+  },
+  {
+   "b": 279,
+   "kind": "prose",
+   "en": [
+    "What shall I do to him who asks me for his debt?",
+    "Avoid him, do not pass by him [Prov 4:15]. ⚠38"
+   ]
+  },
+  {
+   "b": 280,
+   "kind": "prose",
+   "en": [
+    "And if I have nothing with which to pay [Exod 22:2, Prov 22:27]?",
+    "You may hide yourself [Deut 22:3]."
+   ]
+  },
+  {
+   "b": 281,
+   "kind": "prose",
+   "en": [
+    "And if I cannot?",
+    "I know that you can do everything [Job 42:2]."
+   ]
+  },
+  {
+   "b": 282,
+   "kind": "prose",
+   "en": [
+    "Who caused Esau to fall into the snares?",
+    "Bread and pottage of lentils [Gen 25:34]."
+   ]
+  },
+  {
+   "b": 283,
+   "kind": "prose",
+   "en": [
+    "What says the grinding-woman to her companion?",
+    "And you shall take fine flour, and bake it [Lev 24:5]."
+   ]
+  },
+  {
+   "b": 284,
+   "kind": "prose",
+   "en": [
+    "And the cruel tailor?",
+    "Take his garment, for he has become surety for a stranger [Prov 20:16]."
+   ]
+  },
+  {
+   "b": 285,
+   "kind": "prose",
+   "en": [
+    "And a son who treats his father with contempt [Mic 7:6]?",
+    "Moab to the spoil [2 Kings 3:23]!"
+   ]
+  },
+  {
+   "b": 286,
+   "kind": "prose",
+   "en": [
+    "What is the nature of the physician?",
+    "A lion upon the watchtower [Isa 21:8]."
+   ]
+  },
+  {
+   "b": 287,
+   "kind": "prose",
+   "en": [
+    "Will he heal the sick man of his sickness?",
+    "A wicked man prolonging his life in his evil-doing [Eccl 7:15]. ⚠39"
+   ]
+  },
+  {
+   "b": 288,
+   "kind": "prose",
+   "en": [
+    "And what did you say to the physician whom you met?",
+    "Have you murdered, and also taken possession [1 Kings 21:19]?"
+   ]
+  },
+  {
+   "b": 289,
+   "kind": "prose",
+   "en": [
+    "And to the physicians my neighbors?",
+    "You have killed the people of the Lord [Num 17:6]!"
+   ]
+  },
+  {
+   "b": 290,
+   "kind": "prose",
+   "en": [
+    "And for what does the soul of the butcher pant?",
+    "He fills his caves and his dens with torn prey [Nah 2:13]. ⚠40"
+   ]
+  },
+  {
+   "b": 291,
+   "kind": "prose",
+   "en": [
+    "And what does he steal from the beast that he sells?",
+    "One of its ribs, and closes up the flesh instead thereof [Gen 2:21]."
+   ]
+  },
+  {
+   "b": 292,
+   "kind": "prose",
+   "en": [
+    "And what is the way of the corrupt butcher?",
+    "A deceiver, who has in his flock a male, and vows, and sacrifices a blemished thing [Mal 1:14]."
+   ]
+  },
+  {
+   "b": 293,
+   "kind": "prose",
+   "en": [
+    "What do you call the goldsmith?",
+    "A tearing lion [Ps 22:14]."
+   ]
+  },
+  {
+   "b": 294,
+   "kind": "prose",
+   "en": [
+    "And what does he say when he grows insolent?",
+    "Plunder the silver, plunder the gold [Nah 2:10]!"
+   ]
+  },
+  {
+   "b": 295,
+   "kind": "prose",
+   "en": [
+    "And the scholar and man of sound wisdom?",
+    "He who does the work of the Lord deceitfully [Jer 48:10]."
+   ]
+  },
+  {
+   "b": 296,
+   "kind": "prose",
+   "en": [
+    "With what did the counselor's wife strike you?",
+    "She gave me of the tree [Gen 3:12]. ⚠41"
+   ]
+  },
+  {
+   "b": 297,
+   "kind": "prose",
+   "en": [
+    "What is the way of the wayward daughters?",
+    "Now in the street, now in the broad places [Prov 7:12]."
+   ]
+  },
+  {
+   "b": 298,
+   "kind": "prose",
+   "en": [
+    "What says the science of music to the Christians?",
+    "For indeed I was stolen away out of the land of the Hebrews [Gen 40:15]."
+   ]
+  },
+  {
+   "b": 299,
+   "kind": "prose",
+   "en": [
+    "What do you say to Him who pardons and forgives in your prayer?",
+    "I will serve you seven years for Rachel your daughter [Gen 29:18]. ⚠42"
+   ]
+  },
+  {
+   "b": 300,
+   "kind": "prose",
+   "en": [
+    "And Rachel, what is her way?",
+    "She draws out Leviathan with a fishhook [Job 40:25]."
+   ]
+  },
+  {
+   "b": 301,
+   "kind": "prose",
+   "en": [
+    "How is the way of the wayward man?",
+    "In pride and in arrogance of heart [Isa 9:8]."
+   ]
+  },
+  {
+   "b": 302,
+   "kind": "prose",
+   "en": [
+    "What do men of naught say?",
+    "Every jar shall be filled with wine [Jer 13:12]. ⚠43"
+   ]
+  },
+  {
+   "b": 303,
+   "kind": "prose",
+   "en": [
+    "What says the perverse man?",
+    "I sat in the company of merrymakers and rejoiced [Jer 15:17]."
+   ]
+  },
+  {
+   "b": 304,
+   "kind": "prose",
+   "en": [
+    "Why does the rich man grow insolent?",
+    "He made its pillars of silver, its couch of gold [Song 3:10]."
+   ]
+  },
+  {
+   "b": 305,
+   "kind": "prose",
+   "en": [
+    "What says the foolish man?",
+    "I have made gold my purse [Job 31:24]. ⚠44"
+   ]
+  },
+  {
+   "b": 306,
+   "kind": "prose",
+   "en": [
+    "What have I sinned against you, that you treat me as a man under your ban [1 Kings 20:42]?",
+    "You would take away your daughters from me by force [Gen 31:31]."
+   ]
+  },
+  {
+   "b": 307,
+   "kind": "prose",
+   "en": [
+    "To whom belonged the faithful prophecy?",
+    "To Moses it was for a portion [Lev 8:29]."
+   ]
+  },
+  {
+   "b": 308,
+   "kind": "prose",
+   "en": [
+    "Why has Time changed his laws?",
+    "Because of the provocation of his sons and his daughters [Deut 32:19]."
+   ]
+  },
+  {
+   "b": 309,
+   "kind": "prose",
+   "en": [
+    "When does a man's heart leap from its trembling [Job 37:1]?",
+    "When the king's commandment and his decree are heard [Esth 2:8]."
+   ]
+  },
+  {
+   "b": 310,
+   "kind": "prose",
+   "en": [
+    "Whom has passion wronged?",
+    "The mouth that has not kissed [1 Kings 19:18]."
+   ]
+  },
+  {
+   "b": 311,
+   "kind": "prose",
+   "en": [
+    "Who are the wicked daughters [1 Sam 1:16]?",
+    "Those who have not bowed down to the husband [1 Kings 19:18]. ⚠45"
+   ]
+  },
+  {
+   "b": 312,
+   "kind": "prose",
+   "en": [
+    "And she who has turned aside from the way of truth?",
+    "A young pigeon, or a turtledove, for a sin-offering [Lev 12:6]."
+   ]
+  },
+  {
+   "b": 313,
+   "kind": "prose",
+   "en": [
+    "Why do the gazelles go about in the palaces of the lovers?",
+    "It was not known that they had come into them [Gen 41:21]. ⚠46"
+   ]
+  },
+  {
+   "b": 314,
+   "kind": "prose",
+   "en": [
+    "What did the barber do in the house of the lady?",
+    "He saw it, and trimmed it; he prepared it, yes, and searched it out [Job 28:27]. ⚠47"
+   ]
+  },
+  {
+   "b": 315,
+   "kind": "prose",
+   "en": [
+    "What does the female give to the lovers?",
+    "The shoulder, and the two cheeks, and the maw [Deut 18:3]."
+   ]
+  },
+  {
+   "b": 316,
+   "kind": "prose",
+   "en": [
+    "What says the poor man?",
+    "I am the man that has seen affliction [Lam 3:1]."
+   ]
+  },
+  {
+   "b": 317,
+   "kind": "prose",
+   "en": [
+    "What do you say of passion and of those who treasure it up?",
+    "He has gathered the wind in his fists [Prov 30:4]."
+   ]
+  },
+  {
+   "b": 318,
+   "kind": "prose",
+   "en": [
+    "And of him who binds up the love of a graceful doe?",
+    "He has bound the waters in a garment [Prov 30:4]."
+   ]
+  },
+  {
+   "b": 319,
+   "kind": "prose",
+   "en": [
+    "What is the portion of men of drunkenness?",
+    "There shall be no remembrance of them [Eccl 1:11]."
+   ]
+  },
+  {
+   "b": 320,
+   "kind": "prose",
+   "en": [
+    "What grieves a man in his affairs?",
+    "The sluggard to those who send him [Prov 10:26]."
+   ]
+  },
+  {
+   "b": 321,
+   "kind": "prose",
+   "en": [
+    "And if the messenger is faithful?",
+    "Like the cold of snow in the time of harvest [Prov 25:13]."
+   ]
+  },
+  {
+   "b": 322,
+   "kind": "prose",
+   "en": [
+    "What of the scholar's wife?",
+    "She has turned the hair white [Lev 13:10]."
+   ]
+  },
+  {
+   "b": 323,
+   "kind": "prose",
+   "en": [
+    "And the bride?",
+    "A swift young camel [Jer 2:23]."
+   ]
+  },
+  {
+   "b": 324,
+   "kind": "prose",
+   "en": [
+    "Who are the arrows of the mighty [Ps 127:4]?",
+    "The sons of youth [Ps 127:4]."
+   ]
+  },
+  {
+   "b": 325,
+   "kind": "prose",
+   "en": [
+    "Whom do you call the sons of Beriah [1 Chr 7:23]? ⚠48",
+    "Those who sow in tears [Ps 126:5]."
+   ]
+  },
+  {
+   "b": 326,
+   "kind": "prose",
+   "en": [
+    "What do you say of the maiden? Pure gold cannot be given for her, nor can silver be weighed for her price [Job 28:15]."
+   ]
+  },
+  {
+   "b": 327,
+   "kind": "prose",
+   "en": [
+    "What do the misers say?",
+    "Let your garments be always white [Eccl 9:8]. ⚠49"
+   ]
+  },
+  {
+   "b": 328,
+   "kind": "prose",
+   "en": [
+    "What do you say of those upon whom the sun has risen [2 Sam 23:4]?",
+    "Their shadow has departed from them [Num 14:9]."
+   ]
+  },
+  {
+   "b": 329,
+   "kind": "prose",
+   "en": [
+    "And he whose shadows have fled away [Song 2:17]?",
+    "The sun has risen upon him [Gen 32:32]."
+   ]
+  },
+  {
+   "b": 330,
+   "kind": "prose",
+   "en": [
+    "What do the sluggards crave?",
+    "Until the day breathe, and the shadows flee away [Song 2:17]."
+   ]
+  },
+  {
+   "b": 331,
+   "kind": "prose",
+   "en": [
+    "What says the sick man?",
+    "My loins are filled with burning [Ps 38:8]."
+   ]
+  },
+  {
+   "b": 332,
+   "kind": "prose",
+   "en": [
+    "Why does the gazelle adorn her head [2 Kings 9:30]?",
+    "To show the peoples and the princes her beauty [Esth 1:11]."
+   ]
+  },
+  {
+   "b": 333,
+   "kind": "prose",
+   "en": [
+    "Why were the pit of destruction and the miry clay [Ps 40:3] created?",
+    "That the workers of iniquity may hide themselves there [Job 34:22]."
+   ]
+  },
+  {
+   "b": 334,
+   "kind": "prose",
+   "en": [
+    "What did she who sits upon the birthstool think?",
+    "She thought she was about to be broken [Jonah 1:4]."
+   ]
+  },
+  {
+   "b": 335,
+   "kind": "prose",
+   "en": [
+    "What says Israel to his Maker [Ps 149:2]?",
+    "Deliver me, I pray, from the hand of my brother, from the hand of Esau [Gen 32:12]."
+   ]
+  },
+  {
+   "b": 336,
+   "kind": "prose",
+   "en": [
+    "Whereby shall hidden things be known?",
+    "By the judgment of the Urim [Num 27:21]."
+   ]
+  },
+  {
+   "b": 337,
+   "kind": "prose",
+   "en": [
+    "Where are the hearts of the lovers, and who has taken them?",
+    "Rachel stole them [Gen 31:19]."
+   ]
+  },
+  {
+   "b": 338,
+   "kind": "prose",
+   "en": [
+    "What do the rich men of our land say?",
+    "We do not know who put our money in our sacks [Gen 43:22]."
+   ]
+  },
+  {
+   "b": 339,
+   "kind": "prose",
+   "en": [
+    "What is the way of the sluggard?",
+    "Like a servant who earnestly desires the shadow [Job 7:2]."
+   ]
+  },
+  {
+   "b": 340,
+   "kind": "prose",
+   "en": [
+    "And he who has pity on his body?",
+    "What profit has he that he labors [Eccl 3:9]? ⚠50"
+   ]
+  },
+  {
+   "b": 341,
+   "kind": "prose",
+   "en": [
+    "What is it the way of the scales to bring about?",
+    "To set up on high those that are low [Job 5:11]."
+   ]
+  },
+  {
+   "b": 342,
+   "kind": "prose",
+   "en": [
+    "Will you recite a psalm over the sailors?",
+    "Stay here with the ass [Gen 22:5]!"
+   ]
+  },
+  {
+   "b": 343,
+   "kind": "prose",
+   "en": [
+    "And what do you call the despised bearded men?",
+    "He-goats [Lev 16:5]."
+   ]
+  },
+  {
+   "b": 344,
+   "kind": "prose",
+   "en": [
+    "Can an ignorant man be found who is a man of good deeds?",
+    "Shall horses run upon the rock [Amos 6:12]?"
+   ]
+  },
+  {
+   "b": 345,
+   "kind": "prose",
+   "en": [
+    "Whereby do we recognize flint knives [Josh 5:2]?",
+    "By the breach which they make."
+   ]
+  },
+  {
+   "b": 346,
+   "kind": "prose",
+   "en": [
+    "And he who makes no distinction between good and bad [Lev 27:33]?",
+    "Will you put out the eyes of those men [Num 16:14]?"
+   ]
+  },
+  {
+   "b": 347,
+   "kind": "prose",
+   "en": [
+    "And whose head is torn in woof and warp [Lev 13:48]?",
+    "From him who errs and from the simpleton [Ezek 45:20]."
+   ]
+  },
+  {
+   "b": 348,
+   "kind": "prose",
+   "en": [
+    "Do you know Gershom?",
+    "He is a goring ox from yesterday and the day before [Exod 21:29]."
+   ]
+  },
+  {
+   "b": 349,
+   "kind": "prose",
+   "en": [
+    "And what of his son?",
+    "The plague has changed its color [Lev 13:55]. ⚠51"
+   ]
+  },
+  {
+   "b": 350,
+   "kind": "prose",
+   "en": [
+    "Who is buried while alive?",
+    "The mole and the mouse [Lev 11:29]."
+   ]
+  },
+  {
+   "b": 351,
+   "kind": "prose",
+   "en": [
+    "What preserved prudence for my soul?",
+    "Your dwelling in the midst of deceit [Jer 9:5]."
+   ]
+  },
+  {
+   "b": 352,
+   "kind": "prose",
+   "en": [
+    "What is the end of everyone who is greedy for gain [Prov 1:19]?",
+    "Wound for wound [Exod 21:25]."
+   ]
+  },
+  {
+   "b": 353,
+   "kind": "prose",
+   "en": [
+    "What did Moses do on Mount Sinai?",
+    "He stood there before the Lord [Lev 9:5]."
+   ]
+  },
+  {
+   "b": 354,
+   "kind": "prose",
+   "en": [
+    "And why was Mount Sinai hallowed?",
+    "Because the Lord descended upon it [Exod 19:18]."
+   ]
+  },
+  {
+   "b": 355,
+   "kind": "prose",
+   "en": [
+    "To whom do you give thanks when you see the maiden?",
+    "To her Maker and her Fashioner [Isa 22:11]."
+   ]
+  },
+  {
+   "b": 356,
+   "kind": "prose",
+   "en": [
+    "What do you say of the present generation?",
+    "This generation is a generation of vanity; they regard lying vanities [Ps 31:7]."
+   ]
+  },
+  {
+   "b": 357,
+   "kind": "prose",
+   "en": [
+    "When was Acre destroyed?",
+    "In the fulness of his sufficiency [Job 20:22]."
+   ]
+  },
+  {
+   "b": 358,
+   "kind": "prose",
+   "en": [
+    "And why was Acre destroyed?",
+    "For all flesh had corrupted its way [Gen 6:12]."
+   ]
+  },
+  {
+   "b": 359,
+   "kind": "prose",
+   "en": [
+    "And what says Acre?",
+    "See, O Lord, and behold, to whom You have done thus [Lam 2:20]!"
+   ]
+  },
+  {
+   "b": 360,
+   "kind": "prose",
+   "en": [
+    "What do you say of the husband of the gloomy woman?",
+    "He adds sorrow with her [Prov 10:22]."
+   ]
+  },
+  {
+   "b": 361,
+   "kind": "prose",
+   "en": [
+    "What do you say of the orphan?",
+    "From the sole of the foot even unto the head there is no soundness in him [Isa 1:6]."
+   ]
+  },
+  {
+   "b": 362,
+   "kind": "prose",
+   "en": [
+    "Can you redeem a brother from the hand of Sheol [Ps 49:8, 49:16]?",
+    "I cannot redeem it [Ruth 4:6]."
+   ]
+  },
+  {
+   "b": 363,
+   "kind": "prose",
+   "en": [
+    "What will God do to man in the end?",
+    "He will gather unto Himself his spirit and his breath [Job 34:14]."
+   ]
+  },
+  {
+   "b": 364,
+   "kind": "prose",
+   "en": [
+    "What have the wicked in Gehenna?",
+    "Wounds without cause [Prov 23:29]. ⚠52"
+   ]
+  },
+  {
+   "b": 365,
+   "kind": "prose",
+   "en": [
+    "And why is Pharaoh there?",
+    "For the iniquity of his covetousness [Isa 57:17]."
+   ]
+  },
+  {
+   "b": 366,
+   "kind": "prose",
+   "en": [
+    "Who will say: 'I will preach to you of wine and of strong drink' [Mic 2:11]?",
+    "The foreigner will say it [Deut 29:21]."
+   ]
+  },
+  {
+   "b": 367,
+   "kind": "prose",
+   "en": [
+    "What do you say of Him who forms the spirit of man within him [Zech 12:1]?",
+    "He is a shield to all who take refuge in Him [Ps 18:31]."
+   ]
+  },
+  {
+   "b": 368,
+   "kind": "prose",
+   "en": [
+    "Why do winebibbers [Prov 23:20] shout [Ps 65:14]? ⚠53",
+    "They reel through strong drink [Isa 28:7]."
+   ]
+  },
+  {
+   "b": 369,
+   "kind": "prose",
+   "en": [
+    "What do you say of the goldsmiths?",
+    "They have a two-thirds-of-a-shekel charge for filing [1 Sam 13:21]. ⚠54"
+   ]
+  },
+  {
+   "b": 370,
+   "kind": "prose",
+   "en": [
+    "With whom is the testimony—with Israel or with Ishmael?",
+    "The testimony is in Israel [Ruth 4:7]."
+   ]
+  },
+  {
+   "b": 371,
+   "kind": "prose",
+   "en": [
+    "What says the vine to the generous men?",
+    "Lift up your hand [Ps 10:12], do not forget grapes!"
+   ]
+  },
+  {
+   "b": 372,
+   "kind": "prose",
+   "en": [
+    "What says the goblet when the drunkard says: 'Whoever is on the Lord's side, come to me!' [Exod 32:26]?",
+    "I will not be afraid of ten thousands of people, that have set themselves against me round about [Ps 3:7]. ⚠55"
+   ]
+  },
+  {
+   "b": 373,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the man had finished asking his questions,",
+    "and saw that I had answered him according to his rules,",
+    "and had loosed the bands of his riddles",
+    "with words fitly spoken [Prov 25:11]—",
+    "none was weary nor stumbled among them [Isa 5:27]—",
+    "and that he could not prevail against me,",
+    "he confessed and was not ashamed [b. Berakhot 63b],",
+    "and said to me: As I live, you are the wonder of the age,",
+    "and a peg fastened in a sure place [Isa 22:23] for rhetoric!",
+    "We have seen in you what we have not seen in any man besides you;",
+    "are we indeed able to honor you [Num 22:37]?",
+    "And the princes and the people bowed down upon their knees",
+    "and fell upon their faces,",
+    "and said: Who would have believed our report? And upon whom has the arm of the Lord been revealed [Isa 53:1]?",
+    "This day we have seen in you what no eye has seen [Isa 64:3]!",
+    "You shall bear the majesty [Zech 6:13] of rhetoric and the crown of poetry, for to you it appertains [Jer 10:7]!",
+    "And the men of my congregation gloried in me,",
+    "while the poets of the age fled before me and hid themselves,",
+    "and the makers of poems went into confusion together [Isa 45:16]."
+   ]
+  },
+  {
+   "b": 374,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 375,
+   "kind": "verse",
+   "en": [
+    "My heart is a contender [Job 31:35] with the sons of song;",
+    "Let us argue it out [Isa 1:18], it says, and none answers [1 Kings 18:26]."
+   ]
+  },
+  {
+   "b": 376,
+   "kind": "verse",
+   "en": [
+    "Stand, stand, you who handle the harp [Gen 4:21]!",
+    "I call on the day of testing, and none turns back [Nah 2:9]!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "שבתאי / שבתותי",
+   "note": "Play on Shabbetai (Saturn) and shabbetotai ('My Sabbaths')."
+  },
+  "2": {
+   "he": "צדק",
+   "note": "Tsedek means both the planet Jupiter and 'righteousness'."
+  },
+  "3": {
+   "he": "לא יאכל בו",
+   "note": "In Exod 12:45: 'shall not eat of it' (the Passover); here: 'shall not eat on it' (the Day of Atonement, 10 Tishri)."
+  },
+  "4": {
+   "he": "ערבה",
+   "note": "Play on aruvah ('surety', Prov 17:18) and aravah ('willow branch', prepared on 14 Tishri for Sukkot)."
+  },
+  "5": {
+   "he": "ערבה לו לחם",
+   "note": "In Prov 20:17 aravah means 'is sweet'; here read as 'the willow branch' (for Hoshana Rabbah, 21 Tishri)."
+  },
+  "6": {
+   "he": "הצנה",
+   "note": "Tsinnah means both 'shield' (1 Sam 17:7) and 'cold'."
+  },
+  "7": {
+   "he": "אב",
+   "note": "Play on the month of Av and av ('father')."
+  },
+  "8": {
+   "he": "אב זקן",
+   "note": "Also: 'an old [month of] Av'."
+  },
+  "9": {
+   "he": "בתולה",
+   "note": "Betulah means both the constellation Virgo and 'a virgin' (as in Deut 22:17)."
+  },
+  "10": {
+   "he": "זכר",
+   "note": "Play on zakhar ('He remembered') and zakhar ('a male')."
+  },
+  "11": {
+   "he": "מפתח פתוחה",
+   "note": "Literally 'engraving its engraving', used here as 'opening her opening'."
+  },
+  "12": {
+   "he": "יקדש",
+   "note": "Yikdash ('shall become holy') also suggests kedeshah (a harlot) or venereal defilement."
+  },
+  "13": {
+   "he": "שפלה",
+   "note": "In Lev 13:21: 'deeper [than the skin]'; here: 'lowly'."
+  },
+  "14": {
+   "he": "תולדות פרץ",
+   "note": "Perets is both the biblical name Perez and 'breach, violence'."
+  },
+  "15": {
+   "he": "בלעם",
+   "note": "Balaam read as bela am ('swallowing up of the people')."
+  },
+  "16": {
+   "he": "תשיך",
+   "note": "In Deut 23:21: 'you may charge interest'; here read from nashakh, 'to bite'."
+  },
+  "17": {
+   "he": "תטחן לאחר",
+   "note": "Literally 'grind for another', a rabbinic euphemism for sexual intercourse (b. Sotah 10a)."
+  },
+  "18": {
+   "he": "בעושיו",
+   "note": "Play on Esav (Esau) and osav ('his Maker')."
+  },
+  "19": {
+   "he": "לדוש",
+   "note": "Literally 'to thresh, tread', used as a sexual euphemism."
+  },
+  "20": {
+   "he": "לחטאת",
+   "note": "Also: 'she is first for sin'."
+  },
+  "21": {
+   "he": "צאן מצרים",
+   "note": "Perhaps a pun on tso'an mitsrayim ('Zoan of Egypt', Num 13:22)."
+  },
+  "22": {
+   "he": "עבים רכובים",
+   "note": "Avim ('clouds', Ps 104:3) has the numerical value 72, and rekhuvim ('ridden / combined') refers to the 72-letter divine name."
+  },
+  "23": {
+   "he": "אליקים / יקים",
+   "note": "Play on the name Eliakim and yakim ('raises up', here with an erotic sense)."
+  },
+  "24": {
+   "he": "עולה",
+   "note": "If read avlah: 'Why are we careful not to do iniquity?'"
+  },
+  "25": {
+   "he": "יהללנו / יחללנו",
+   "note": "Play on yehallel ('praise') and yeḥallel ('redeem/enjoy the fruit of', Deut 20:6, or 'profane')."
+  },
+  "26": {
+   "he": "מרים",
+   "note": "Play on the name Miriam and meriyam ('their rebellion')."
+  },
+  "27": {
+   "he": "עולה",
+   "note": "In Lev 6:2 olah is 'a burnt-offering'; here 'it goes up'."
+  },
+  "28": {
+   "he": "יצחק",
+   "note": "Play on the name Isaac (Yitsḥak) and yitsḥak ('he laughs/mocks')."
+  },
+  "29": {
+   "he": "יצחק",
+   "note": "In Gen 46:1: 'the God of his father Isaac'; here yitsḥak is read as 'he laughs at / mocks'."
+  },
+  "30": {
+   "he": "אלמנה וגרושה וחללה זונה",
+   "note": "Punning on parts and preparations of the goose (cf. Immanuel's first maḥberet)."
+  },
+  "31": {
+   "he": "מתך",
+   "note": "'Your dead' used here as a double entendre for the male member."
+  },
+  "32": {
+   "he": "לשון הזהב",
+   "note": "Literally 'the tongue of gold'."
+  },
+  "33": {
+   "he": "מדותיו",
+   "note": "Middotav means both 'his measurements' and 'his moral qualities'."
+  },
+  "34": {
+   "he": "יוסף",
+   "note": "In Gen 37:2 Yosef is the name Joseph; here read as yosef ('it increases')."
+  },
+  "35": {
+   "he": "נסכם",
+   "note": "Also: 'it is agreed'."
+  },
+  "36": {
+   "he": "היצרי",
+   "note": "Play on ha-yitsri ('the Jezerites') and yetser ('the evil inclination')."
+  },
+  "37": {
+   "he": "בתים לבדים",
+   "note": "In Exod 26:37: 'places for the bars'; here batim ('stanzas') and le-vadim ('by themselves')."
+  },
+  "38": {
+   "he": "פרעהו",
+   "note": "In Prov 4:15: 'avoid it'; also means 'pay him'."
+  },
+  "39": {
+   "he": "מאריך ברעתו",
+   "note": "Also: 'he prolongs [the patient's] illness'."
+  },
+  "40": {
+   "he": "טרפה",
+   "note": "Terefah means both 'torn prey' and 'meat unfit under dietary law'."
+  },
+  "41": {
+   "he": "העץ",
+   "note": "'The tree' or 'the stick of wood'."
+  },
+  "42": {
+   "he": "ברחל בתך",
+   "note": "Perhaps playing on be-eraḥ ('when I am a guest') in betkha ('Your house')."
+  },
+  "43": {
+   "he": "נבל",
+   "note": "Nevel ('jar') also plays on naval ('churl, scoundrel')."
+  },
+  "44": {
+   "he": "כיס לי",
+   "note": "Play on kisli ('my confidence', Job 31:24) and kis li ('a purse for me')."
+  },
+  "45": {
+   "he": "לבעל",
+   "note": "Ba'al means both the god Baal and 'husband'."
+  },
+  "46": {
+   "he": "קרבנה",
+   "note": "In Gen 41:21: 'into them' (their belly); here 'into their midst'."
+  },
+  "47": {
+   "he": "ויספרה",
+   "note": "In Job 28:27: 'and declared it'; here read from sapper, 'to cut hair, trim'."
+  },
+  "48": {
+   "he": "בריעה",
+   "note": "Play on the name Beriah and bi-re'iyah ('in shouting/weeping')."
+  },
+  "49": {
+   "he": "לבנים",
+   "note": "Levanim ('white') read as le-vanim ('for the sons', i.e., handed down to one's children)."
+  },
+  "50": {
+   "he": "יתרון לו שיעמל",
+   "note": "Turning the rhetorical question of Eccl 3:9 ('What profit has he that labors?') into a statement: 'It is a profit to him that he labors'."
+  },
+  "51": {
+   "he": "עינו",
+   "note": "Ayin means both 'color/appearance' (Lev 13:55) and 'eye'."
+  },
+  "52": {
+   "he": "חנם",
+   "note": "Play on Gehenna (Gehinnom) and ḥinnam ('without cause')."
+  },
+  "53": {
+   "he": "יתרועעו",
+   "note": "Means both 'shout for joy' (Ps 65:14) and 'are broken / come to ruin' (Prov 18:24)."
+  },
+  "54": {
+   "he": "פצירה פים",
+   "note": "Also understood as 'hardship and a two-edged mouth'."
+  },
+  "55": {
+   "he": "שתו עלי",
+   "note": "Play on shatu ('have set themselves', Ps 3:7) and shatu ('have drunk')."
+  }
+ }
+}

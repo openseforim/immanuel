@@ -1,0 +1,472 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 73.1,
+ "cost": 0.126972,
+ "usage": {
+  "prompt_tokens": 7503,
+  "completion_tokens": 4848,
+  "total_tokens": 12351,
+  "cost": 0.126972,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.126972,
+   "upstream_inference_prompt_cost": 0.030012,
+   "upstream_inference_completions_cost": 0.09696
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "blocks": [
+  {
+   "b": 139,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when he had finished the praised song,",
+    "he uttered against us with his voice the sound of a tumult [Jer 11:16],",
+    "and the Prince trembled with a great trembling [Gen 27:33],",
+    "and said: This is the sound of the cry of mastery [Exod 32:18]!",
+    "This time we have not won the lady.",
+    "And I answered and said to the Prince: There is no trying anymore with songs,",
+    "for his are the pearls of sayings",
+    "and the diamonds of speeches.",
+    "Come, let us deal wisely with him [Exod 1:10] through secrets,",
+    "and let us propound riddles to him [Judg 14:12];",
+    "for though his hand has prevailed in song, his intellect is short;",
+    "perhaps he will be enticed, and we shall prevail against him [Jer 20:10].",
+    "And the Prince said: How very well has this villain spoken,",
+    "who shall be brought to the graves [Job 21:32],",
+    "and his flesh upon him shall have pain, and his soul within him shall mourn [Job 14:22]!",
+    "I see that the strength of the bearer of burdens has failed [Neh 4:4];",
+    "and now, propound to me your riddle, and relieve me in distress [Ps 4:2],",
+    "for my hand is too short to save [Isa 59:1],",
+    "and purpose is withheld from me [Job 42:2],",
+    "and my heart has retained no strength [Dan 10:8].",
+    "Then a spirit of jealousy clothed me [Num 5:14, 1 Chr 12:19],",
+    "and I said to the husband of the comely one: Let me now propound a riddle to you [Judg 14:12]!",
+    "If you can indeed declare it to me [Judg 14:12],",
+    "we shall leave to you the lady in her honor,",
+    "and we shall speak no more concerning her,",
+    "and we shall mock no more at her ruin [Lam 1:7].",
+    "And the man said: Swear to me this day [Gen 25:33]!",
+    "And we swore to him [Gen 25:33].",
+    "And the man rejoiced because his wealth was great [Job 31:25],",
+    "and he said: God has heard my voice [Ps 66:19];",
+    "indeed I have become rich, I have found power for myself [Hos 12:9]!",
+    "Behold my wife, whom you covet:",
+    "propound your riddle, that I may hear it [Judg 14:13]!",
+    "And if I stand still for a moment and do not know it,",
+    "take my wife for yourselves,",
+    "whom I took from your hand with my sword and with my bow [Gen 48:22],",
+    "and abuse her before my face to my shame!"
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "verse",
+   "en": [
+    "Stammerers of speech [Isa 33:19] cannot contend with me,",
+    "indolent ones and scoffers who delight in scoffing [Prov 1:22];"
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "verse",
+   "en": [
+    "for all the pastures of song are accounted to me",
+    "as pastures of shepherds' dugouts and folds for flocks [Zeph 2:6]!"
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let not him who girds on boast as him who unbuckles [1 Kings 20:11];",
+    "for perhaps to the lock of my riddle you will find no key.",
+    "And the sage said: Man should not mourn over the ruin of a day,",
+    "nor rejoice at the time he finds ransom;",
+    "for all is by the decree of the Awesome and Terrible One,",
+    "and you do not know what a day may bring forth [Prov 27:1]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "verse",
+   "en": [
+    "Do not grieve, friend, over the ruin of a day;",
+    "do not rejoice on the day you find ransom."
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "verse",
+   "en": [
+    "Agree with the Everlasting God, and be at peace [Job 22:21]—",
+    "He is the Awesome One, He is the Terrible One—"
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "verse",
+   "en": [
+    "and do not boast of tomorrow,",
+    "for you do not know what a day may bring forth [Prov 27:1]!"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "prose",
+   "en": [
+    "And the man said: How long will you withhold your riddle within your palate [Job 20:13]?",
+    "Propound your riddle, that I may hear it [Judg 14:13]!"
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Here is the riddle for you;",
+    "set your face to declare it.",
+    "Say now: Who is the woman who has broken out for herself a breach [Gen 38:29],",
+    "and was born when the heavens and the earth were created [Gen 2:4];",
+    "and on the day that she was born [Ezek 16:4]",
+    "she kept watch at the house of adulterers,",
+    "and with all upon whom she doted [Ezek 23:7] she dealt treacherously,",
+    "and in the council of the watchers and the holy ones [Dan 4:14] she did not stand?",
+    "And she is married to a husband [Gen 20:3],",
+    "yet she desired one with a flux and a base fellow,",
+    "and against her lovers she committed a trespass [Num 5:12].",
+    "She does nothing, yet is acted upon; ⚠1",
+    "she desires strangers, and loathes her husband.",
+    "She has known no widowhood [Isa 47:8] to terrify her;",
+    "her years are many, yet she is not old.",
+    "Behold this, we have searched it out, it is true; hear it [Job 5:27],",
+    "for in order to show you was she brought here [Esth 1:11, Ezek 40:4]. And the man said: Did you count this for judgment [Job 35:2], O master of the tongue [Eccl 10:11]?",
+    "The riddle that you propounded is Prime Matter! ⚠2"
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "They said: And what is a woman married to a husband [Gen 20:3],"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "who indeed was born on the day the mountains were born [Ps 90:2];"
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "the day she was born, she kept watch at the house of adulterers,"
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "verse",
+   "en": [
+    "and against her lovers she commits a trespass [Num 5:12]?"
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "verse",
+   "en": [
+    "She desires one with a flux and a base fellow,"
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "verse",
+   "en": [
+    "and with all upon whom she doted [Ezek 23:7] she dealt treacherously;"
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "verse",
+   "en": [
+    "she has known no widowhood [Isa 47:8], and she did not stand"
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "verse",
+   "en": [
+    "to gaze in the council of the watchers [Dan 4:14] and the gods on high."
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "verse",
+   "en": [
+    "She has done nothing, yet is acted upon;"
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "verse",
+   "en": [
+    "her years are many, yet she has not grown old;"
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "verse",
+   "en": [
+    "she desires strangers, she loathes her husband."
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "verse",
+   "en": [
+    "And I answered: Your riddle has hidden"
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "verse",
+   "en": [
+    "a secret: for 'Be mine!' [Hos 3:3] the foolish adulteress ⚠3"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "verse",
+   "en": [
+    "calls out—and that is the secret that it concealed!"
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the man had finished declaring the riddle,",
+    "that the Prince trembled with a trembling,",
+    "and the man shouted against us a great shout [Josh 6:5].",
+    "Then a congregation gathered against us,",
+    "and our distress was doubled,",
+    "for the neighbors said",
+    "to stone us with stones [Exod 17:4].",
+    "And the lady, who had been looking out through the window [Judg 5:28],",
+    "swept away like whirlwinds in the south [Isa 21:1],",
+    "and her eyes dropped like rain [Deut 32:2],",
+    "waters flowed and streams overflowed [Ps 78:20];",
+    "and he laid her vine waste and her fig tree a splintering [Joel 1:7],",
+    "and a wrathful one stood over us, ⚠4",
+    "and we did not see her for a continuous year [m. Arakhin 9:3].",
+    "And we were sated with shame rather than glory [Hab 2:16],",
+    "and the way of peace we did not know [Isa 59:8],",
+    "and we returned to our house in shame and in disgrace,",
+    "like people who are ashamed when they flee in battle [2 Sam 19:4]. And it came to pass, when we came to the house of the Prince, everyone who saw us trembled and was appalled,",
+    "for the face of the Prince was not as yesterday and the day before [Gen 31:2];",
+    "and at everything that he saw he rebuked and fought.",
+    "And all his sons and all his daughters rose up to comfort him, but he refused to be comforted [Gen 37:35].",
+    "And his sister stood afar off [Exod 2:4]",
+    "and opened her mouth without measure [Isa 5:14],",
+    "perhaps from his distress she might diminish and wipe away;",
+    "and the Prince said: It is no time to laugh [Eccl 3:4],",
+    "for the days have transgressed the laws, they have violated the statute [Isa 24:5]!",
+    "And food was set before him to eat, and he said: I will not eat [Gen 24:33],",
+    "for the troubles of my heart have enlarged [Ps 25:17], and I have become food for the arrows of worries,",
+    "and I am weary of enduring, and I cannot [Jer 20:9]!",
+    "And when I saw that all our deeds were not acceptable to the Prince,",
+    "I went in the heat of my spirit [Ezek 3:14] and took a kid of the goats from the flock [Gen 27:9],",
+    "tender and good [Gen 18:7], a male without blemish [Lev 1:3],",
+    "and his mother made savory food [Gen 27:14].",
+    "And when I saw that his wrath had almost ceased,",
+    "and the Asherah of worry that was upon it was cut down [Judg 6:28],",
+    "I took in my hand the savory food and the bread that she had made [Gen 27:17],",
+    "and I said: Let my father arise [Gen 27:31], prince of the testimony,",
+    "and eat, for the time of the meal has passed!",
+    "And he swore and said: By the law and by the testimony [Isa 8:20]!",
+    "Even if Tamar should arise, I would not eat from her hand [2 Sam 13:6]! And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "verse",
+   "en": [
+    "My heart trembles, my foot slips—",
+    "how could I dine, friend, on a fat sheep [Ezek 34:20]?"
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "verse",
+   "en": [
+    "As I live, even if Tamar should arise,",
+    "I would not eat the food from her hand [2 Sam 13:6, 13:10]!"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "prose",
+   "en": [
+    "And the Prince asked me: Did you see what the desirable lady did",
+    "when the son of a perverse rebellious woman [1 Sam 20:30] declared the riddle?"
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I saw, and her eyes were running down with water [Lam 1:16],",
+    "as though the fountains of the great deep were burst open and the windows of the heavens were opened [Gen 7:11]."
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "verse",
+   "en": [
+    "My soul did not know [Song 6:12], when I beheld the clouds",
+    "of the gazelle's eyes shedding tears in weeping [Jer 13:17],"
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "verse",
+   "en": [
+    "whether they were the windows of the skies opened,",
+    "or the waters of the great deep that were burst open [Gen 7:11]."
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "prose",
+   "en": [
+    "And the Prince wept over the distress of the lady,",
+    "and said: May God rescue her from every distress [1 Sam 26:24],",
+    "for I know that her soul melts away from sorrow [Ps 119:28]!",
+    "And he prayed for the dove to the LORD his God from the belly of worry [Jonah 2:2]. ⚠5"
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "prose",
+   "en": [
+    "And he took up his parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "verse",
+   "en": [
+    "O God, in Your strength, lead to Your haven [Ps 107:30]",
+    "an afflicted captive woman, whom the river of a foe has swept away [Isa 18:2];"
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "verse",
+   "en": [
+    "Time has devoured her, has crushed her [Jer 51:34]—how long?—",
+    "patches of travail he patched upon her, he suspended her;"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "and while she is trampled under his feet, she goes",
+    "facing him, like the likeness of the tail of the lizard [m. Ohalot 1:6]; ⚠6"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "verse",
+   "en": [
+    "and she did not fall sick on the day evil Time slew her,",
+    "and she became at her death a healthy creature! ⚠7"
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "verse",
+   "en": [
+    "The glorious one [Ps 45:14], who became sick and turned,",
+    "in exchange for her healing, into a shade of Shades! ⚠8"
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I saw that the Prince would not be comforted,",
+    "and terrified all who saw him and glared at them with his eyes [Job 15:12],",
+    "I fled from the house of the Prince with a terrified soul [Ps 6:4]",
+    "to the place where my tent had been at the beginning [Gen 13:3]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "איננה פועלת דבר אך מתפעלת",
+   "note": "In medieval philosophical Hebrew, פועל and מתפעל mean 'active' and 'passive' (said of Prime Matter); in everyday sense, 'she does nothing, yet is excited/moved'."
+  },
+  "2": {
+   "he": "החמר הראשון",
+   "note": "Prime Matter (hylic matter), which in Maimonidean philosophy (Guide I:17, III:8) is compared to a married harlot who constantly changes forms (husbands/lovers), never perishes, and is purely passive."
+  },
+  "3": {
+   "he": "היו לי",
+   "note": "Pun on הֲיוּלִי (hayuli, 'hylic / Prime Matter' from Greek hyle) and הֱיוּ לִי ('Be mine!', Hos 3:3)."
+  },
+  "4": {
+   "he": "ועמדה עלינו קצופה",
+   "note": "Or 'and she stood against us in wrath', or 'and anger stood over us'."
+  },
+  "5": {
+   "he": "היונה ... ממעי הדאגה",
+   "note": "Pun on Jonah (יונה) praying from the belly of the fish (ממעי הדגה, Jonah 2:2) and 'the dove' (היונה, the lady) / 'the belly of worry' (ממעי הדאגה)."
+  },
+  "6": {
+   "he": "זנב הלטאה",
+   "note": "Allusion to m. Ohalot 1:6, the severed tail of a lizard that continues to twitch in place."
+  },
+  "7": {
+   "he": "בריאה בריאה",
+   "note": "Homonymic rhyme: בְּרִיאָה ('healthy') and בְּרִיאָה ('creature' or 'a new creation', Num 16:30)."
+  },
+  "8": {
+   "he": "רפאה רפאה",
+   "note": "Homonymic pun on רְפָאָהּ ('her healing') and רְפָאָה ('a shade / ghost', singular formed from רְפָאִים, Shades of the dead; or repeated: 'Heal her! Heal her!')."
+  }
+ }
+}

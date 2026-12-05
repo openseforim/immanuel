@@ -150,6 +150,10 @@ def _balance(c):
             if not stack:
                 continue
             ch = stack.pop()
+            while out and out[-1].isspace():
+                out.pop()
+            if out and out[-1] == ",":     # trailing comma: "...",]} (m09-1, m13-1, m18-1, m19-2, m20-2)
+                out.pop()
         out.append(ch)
     return "".join(out) + "".join(reversed(stack))
 
@@ -218,6 +222,13 @@ def regroup(n, k, d):
                 i = j
                 break
         i += 1
+    for i in idx:     # a one-line Hebrew block with 2-3 English lines and no neighbour to share them: join (m16-1)
+        b = got.get(i + 1)
+        if b and len(he["blocks"][i]) == 1 and 1 < len(b.get("en", [])) <= 3:
+            nxt = got.get(i + 2, {}).get("en") or [""]
+            keep = [s for j, s in enumerate(b["en"]) if j == 0 or s.strip() != nxt[0].strip()]  # repeat of next line
+            b["en"] = [" ".join(s.strip() for s in keep)]
+            d.setdefault("regrouped", []).append(f"B{i + 1} joined")
     d["blocks"] = [got[x] for x in sorted(got)]
     return d
 
@@ -235,6 +246,10 @@ def check(n, k, d):
             bad.append(f"B{i + 1}: {len(b.get('en', []))} English lines for {len(he['blocks'][i])} Hebrew")
         elif b.get("kind") not in KINDS:
             bad.append(f"B{i + 1}: kind {b.get('kind')!r}")
+    junk = [b.get("b") for b in d.get("blocks", []) for s in b.get("en", [])
+            if not isinstance(s, str) or "\n" in s or re.search(r'"(?:b|kind|en)"\s*:|\]\s*\}|^\s*en"\s*:', s)]
+    if junk:   # the quote repair swallowed JSON into a string (m13-1, 05-Dec-2026)
+        bad.append(f"JSON fragments inside English lines of blocks {junk[:5]}")
     marks = set(re.findall(r"⚠(\d+)", json.dumps([b.get("en") for b in d.get("blocks", [])], ensure_ascii=False)))
     if marks - set(d.get("notes", {})):
         bad.append(f"⚠ without a note: {sorted(marks - set(d.get('notes', {})), key=int)}")

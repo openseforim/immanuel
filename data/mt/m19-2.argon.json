@@ -1,0 +1,224 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 93.6,
+ "cost": 0.045868,
+ "usage": {
+  "prompt_tokens": 2737,
+  "completion_tokens": 1746,
+  "total_tokens": 4483,
+  "cost": 0.045868,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.045868,
+   "upstream_inference_prompt_cost": 0.010948,
+   "upstream_inference_completions_cost": 0.03492
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "repaired": "trailing-comma rebuild 05-Dec-2026",
+ "blocks": [
+  {
+   "b": 137,
+   "kind": "verse",
+   "en": [
+    "And remember the day when suddenly shall arise those that bite [Hab 2:7]",
+    "and shake your body and make you tremble,"
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "verse",
+   "en": [
+    "the day when the days harness the mules of part-",
+    "ing, the day when evil Time silences your boasts! [Job 11:3] ⚠1"
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "prose",
+   "en": [
+    "And I also composed at the command of the exalted Prince",
+    "four poems on the subject of prayer."
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "prose",
+   "en": [
+    "And these are they:"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "verse",
+   "en": [
+    "Though You slay me, O God—yet will I hope in You; [Job 13:15] ⚠2",
+    "I flee for help [Isa 20:6] from You—to You,"
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "verse",
+   "en": [
+    "I cover myself with the corners of Your lovingkindness in the day of distress, and from",
+    "Your wrath I flee into Your shadow,"
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "verse",
+   "en": [
+    "I trust, in the day of darkness and the gloom of Your indignation,",
+    "to be enlightened with the light of Your salvation [Job 33:30] and the lamp of Your shining; [Job 29:3]"
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "verse",
+   "en": [
+    "Behold, my heart with the hearts of Your people—",
+    "with You they are freewill offerings in the day of Your power! [Ps 110:3]"
+   ]
+  },
+  {
+   "b": 145,
+   "kind": "verse",
+   "en": [
+    "O You who sit upon the circle of the earth, [Isa 40:22]",
+    "mighty God [Job 36:5] who sat enthroned at the Flood! [Ps 29:10]"
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "verse",
+   "en": [
+    "All the nations are as nothing before You, [Isa 40:17]",
+    "accounted as naught, [Isa 40:17] stranger and sojourner alike. [Lev 25:35]"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "verse",
+   "en": [
+    "Look upon a people of affliction and poverty,",
+    "and a spoil, with none to say: Restore! [Isa 42:22]"
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "verse",
+   "en": [
+    "A lonely bird, [Ps 102:8] wandering from its nest, [Prov 27:8]",
+    "and accounted as the dust on the scales. [Isa 40:15]"
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "verse",
+   "en": [
+    "Restore Your people into Your temple-hall,",
+    "and among the nations let it not be reckoned! [Num 23:9]"
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "Let God arise [Ps 68:2] as of old, and let His sheep pasture",
+    "in Bashan and Carmel [Mic 7:14] as in former times;"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "the daughter of Uz and Edom [Lam 4:21]—like Admah and like Sodom [Deut 29:22]",
+    "let Him make, and let Jeshurun rejoice in his Maker; [Ps 149:2]"
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "Babylon the befouler—let Him destroy, and Esau—",
+    "the cup of the wine of his violence, let him gnaw its potsherds! [Ezek 23:34]"
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "verse",
+   "en": [
+    "O sharpened arrows [Isa 5:28] and waves of grief,",
+    "spread out against Esau, and let him forget his joys!"
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "verse",
+   "en": [
+    "If any man ask you: Where have you made a raid today? [1 Sam 27:10]",
+    "thus shall you say: Against my lord Esau! [Gen 32:19]"
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "verse",
+   "en": [
+    "Rider of the skies! [Deut 33:26] A sign of the covenant [Gen 17:11] You set in me—",
+    "my inclination then from its splendor You made to cease; [Ps 89:45]"
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "verse",
+   "en": [
+    "and men of no name [Job 30:8] have grown fat [Jer 5:28] and have taken",
+    "us up upon the lip of the tongue; [Ezek 36:3] and how much more so now!"
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "verse",
+   "en": [
+    "The reproach of Your servants [Ps 89:51] has become a testimony",
+    "day by day before us, the undersigned. ⚠3"
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "prose",
+   "en": [
+    "And the Prince rejoiced over all the good [Exod 18:9] that he saw in the four poems,",
+    "and he said: This is nothing other than the choicest of intellect and the finest product of knowledge!",
+    "Blessed be the God of strongholds [Dan 11:38]",
+    "who has allotted to you the choicest of rhetorical figures and rhymes,",
+    "and at such a time as this has let us hear such as this! [Judg 13:23]"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "בדיך",
+   "note": "Can mean 'your boasts / idle talk' (Job 11:3) or 'your limbs' (Job 18:13)."
+  },
+  "2": {
+   "he": "אל",
+   "note": "Vocalized here as אַל ('not', the Kethiv of Job 13:15: 'Though You slay me, I will not [cease]—I will hope in You'), or read as אֵל ('O God', following Ibn Gabirol's famous line in Keter Malkhut, which this couplet adapts)."
+  },
+  "3": {
+   "he": "חתומי מטה",
+   "note": "A pun on the standard legal formula 'the undersigned' (literally 'sealed below') and circumcision, the covenantal seal on the lower part of the body."
+  }
+ }
+}

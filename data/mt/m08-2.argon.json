@@ -1,0 +1,793 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 191.7,
+ "cost": 0.2290934,
+ "usage": {
+  "prompt_tokens": 22741,
+  "completion_tokens": 10837,
+  "total_tokens": 33578,
+  "cost": 0.2290934,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 20687,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.2290934,
+   "upstream_inference_prompt_cost": 0.0123534,
+   "upstream_inference_completions_cost": 0.21674
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "blocks": [
+  {
+   "b": 303,
+   "kind": "prose",
+   "en": [
+    "And as for the matter of the dust of evil speech [b. Bava Batra 165a]—",
+    "do you not know that it is of the ways of truth to say of the good that it is good and of the bad that it is bad?",
+    "And how does my lord not guard himself",
+    "from speaking error [Isa 32:6]—lest it be repeated,",
+    "or from beginning—lest it be finished?",
+    "And he who brings himself under suspicion—let him not blame",
+    "anyone but himself, if people suspect him!",
+    "As your soul lives, O Prince! When someone told me: So-and-so crouches between the sheepfolds [Gen 49:14]",
+    "and has not kept a muzzle on his mouth [Ps 39:2], nor a bar and double doors [Job 38:10]—",
+    "I said: Mere talk of the lips! [Prov 14:23]",
+    "And behold, I came and my eyes saw",
+    "double what my ears had heard!",
+    "You showed me your precious rhymes,",
+    "which you thought were songs of love [Ps 45:1],",
+    "though their faces and their wings are parted [Ezek 1:11],",
+    "and all who see them take up a parable against them, and satires and riddles [Hab 2:6].",
+    "And though in your eyes they are weighed against the fine gold [Lam 4:2] of grace,",
+    "and set with the beryl [Song 5:14] of beauty,",
+    "in our eyes they are worn out and patched [Josh 9:5];",
+    "and were it not for the script in which they are written, we would have consigned them to the latrines!",
+    "Further, I heard it said of you:",
+    "Joab is versed in every song and psalm,",
+    "treating the light among the sciences like the weighty;",
+    "and you said that there is none like you versed in the nature of existence",
+    "and in the regimen of health,",
+    "and that you know how to set right the crooked things of Time and to tear its bonds apart,",
+    "and to wreak vengeance upon enemies,",
+    "and to sow the seed of righteousness in the land,",
+    "and if the skies should fall, you would hold them up with an arm—",
+    "I have never seen such as these in all the land of Egypt for ugliness! [Gen 41:19]",
+    "Further, I heard various things about you:",
+    "you say that the secrets of the times have been revealed to you,",
+    "and you declare the impure pure and the pure impure, and put a plausible face on it [b. Eruvin 13b],",
+    "and you say: I have ascended the height of the sciences with the multitude of my chariots [2 Kings 19:23],",
+    "to be called \"Master\" by the mouth of babes and sucklings [Ps 8:3];",
+    "and with the sole of my feet I dry up [2 Kings 19:24]",
+    "all the legal deeds that I have seen in my days; ⚠1",
+    "and I am precious in the eyes of Time.",
+    "Behold, I have instructed many [Job 4:3];",
+    "what others forbade, I permitted,",
+    "and what they permitted, I forbade;",
+    "and I destroyed root and branch [Mal 3:19] of those who rose against me,",
+    "and none moved a wing [Isa 10:14]!",
+    "And now, you have indeed struck the youths of your own age, and your heart has lifted you up [2 Kings 14:10]—",
+    "how then against the princes of high rank do you wave the edge of your sword [Ps 89:44],",
+    "and draw the bow of pride in your innocence [1 Kings 22:34],",
+    "while behind you are the errors among your kinsmen?",
+    "Sometimes you wave the sickle of pride,",
+    "and sometimes you flatter shamelessly;",
+    "sometimes soft and sometimes hard [b. Megillah 14a],",
+    "the sound of the cry of might and the sound of the cry of weakness [Exod 32:18]—",
+    "and now, behold, I am sent to you with a hard tidings [1 Kings 14:6]!",
+    "Even if you have engaged in the debates of Abaye and Rava [b. Sukkah 28a],",
+    "and in the prohibition of meat with milk, and in \"Every hand that examines frequently\" [m. Niddah 2:1]—",
+    "who gave you leave to ascend to the Chariot,",
+    "and to set the pride of your waves thus far [Job 38:11],",
+    "and to speak of the Account of Creation [m. Hagigah 2:1]?",
+    "And as for your boasting that you have ten parts [2 Sam 19:44] in every science—",
+    "did you learn them in Tractate Middot? ⚠2",
+    "Do you know, from Moed Katan and Ta'anit, ⚠3",
+    "mathematics, natural science, and metaphysics?",
+    "And what spirit stirs you up",
+    "that you should also lord it over us [Num 16:13]?",
+    "Have the secret of the four rivers [Gen 2:10] been revealed to you,",
+    "and the light created on the first day, and the suspending of the luminaries?",
+    "Do you know the earth in its depth and the heavens in their height [Prov 25:3],",
+    "and the secret of the subtle serpent [Gen 3:1]?",
+    "I know that you have studied Tractate Yevamot and Beitzah—",
+    "do you know the secret of levirate marriage and halitzah?",
+    "Have you ever heard from my name",
+    "the secret of \"A son has been born to Naomi\" [Ruth 4:17]?",
+    "Have you seen engraved in the books of my sciences",
+    "the secret of Elimelech and Naomi and Orpah and Ruth?",
+    "Do you know to what the appearances of the rainbow [Ezek 1:28] allude,",
+    "and the mysteries that they hide within them?",
+    "Has the secret of the upper waters been revealed to you, and what they are,",
+    "and the Nephilim who were on the earth in those days [Gen 6:4]?",
+    "Do you know the cherubim and the flame of the whirling sword [Gen 3:24] and their secret,",
+    "and the sons of God who came in to the daughters of men [Gen 6:4]?",
+    "Do you know the secret of Noah's ark and its wisdom,",
+    "and why its height was thirty cubits [Gen 6:15],",
+    "and what is the secret that it hid within it",
+    "in having its breadth fifty cubits [Gen 6:15],",
+    "and what was the need",
+    "for it to be three hundred cubits in length [Gen 6:15]?",
+    "Do you know to this day",
+    "why the waters prevailed a hundred and fifty days [Gen 7:24]?",
+    "Do you know the secret of the incense,",
+    "and the wisdom of the cherubim and the mercy-seat?",
+    "And if from the scent of the waters [Job 14:9] of understanding you bud,",
+    "and drive away the deep things on every side,",
+    "and shine forth with the light of wisdom,",
+    "and from afar smell the battle [Job 39:25] of the Torah,",
+    "and shout, yes, roar [Isa 42:13]—",
+    "do you know the secret of the middle bar in the midst of the boards, which passes through from end to end [Exod 26:28]?",
+    "Do you know the secret of the ten curtains [Exod 26:1],",
+    "and of there being four rings on the ark [Exod 25:12]?",
+    "And if you are a secret spy [Josh 2:1] in the sciences,",
+    "tell: why were there two tenons to each board [Exod 26:17]?",
+    "And what is the secret of",
+    "the cherubim being according to the clear space of each, with wreaths [1 Kings 7:36]?",
+    "Do you know why Moses the humble—",
+    "why the skin of his face shone [Exod 34:30]?",
+    "Will you not tell us, will you not declare,",
+    "why he put a veil over his face [Exod 34:33]?"
+   ]
+  },
+  {
+   "b": 304,
+   "kind": "prose",
+   "en": [
+    "Nay, my son; it is no good report [1 Sam 2:24] that they tell in the streets and in the marketplaces:",
+    "that you have established in the mouth of babes and sucklings [Ps 8:3]",
+    "that you raise up the ruins of natural science,",
+    "and that in the clay ground [1 Kings 7:46] of your intellect are cast",
+    "the testimonies and the statutes,",
+    "and that there is no natural philosopher like you in all the earth,",
+    "and that in the Jordan of testimonies you have been washed clean [Ezek 16:4]!",
+    "As for me—my nature is not like your nature; ⚠4",
+    "and even though my fame has gone out through all the land,",
+    "I have not boasted of what is not in me,",
+    "nor have I waved my sword against a prince.",
+    "I do not know the chapters of the Guide by heart,",
+    "and when they question me about their secret, I stand faint [Ezek 31:15];",
+    "yet I know the matter at its root,",
+    "and I have sought from the chapter only its meaning,",
+    "and its hide and its dung I have burned outside the camp [Exod 29:14].",
+    "Say now, O Prince: what profit is there in what the lips utter",
+    "when the hearts lie between the sheepfolds [Ps 68:14]?",
+    "And what profit is there in what theレディース who look through the windows see [Eccl 12:3]",
+    "when the eyes of the hearts are darkened?",
+    "Not so, my brother! Exalt that which is high, and abase that which is low! [Ezek 21:31]",
+    "The heart is the principal thing, and the mouth is secondary!",
+    "And if Abraham is with us—what need is there of Amraphel?",
+    "And with sevenfold light [Isa 30:26]—what profit is there in thick darkness?",
+    "And now, can your heart endure, or can your hands be strong [Ezek 22:14],",
+    "if they say to you: Master, explain your secret?",
+    "What have you to do with boasting and glorifying yourself in assemblies?",
+    "Turn away from your words and go to Nega'im and Ohalot [b. Hagigah 14a]! ⚠5",
+    "And there, if you wish to propound a riddle, propound it [Judg 14:12];",
+    "and let your voice be heard among us no more on the matter of the Unity!",
+    "Leave the Guide to the teacher, and the Book of Knowledge",
+    "to those who know knowledge and understand science [Dan 1:4];",
+    "and intellect—to Calcol and Darda [1 Kings 5:11];",
+    "and the manna—",
+    "to Ethan and Heman [1 Kings 5:11];",
+    "and where Mordecai is—what need is there of Haman?",
+    "Leave the mysteries to those who understand them,",
+    "and the crowns to their owners,",
+    "and the secrets to the men of eminence [b. Sukkah 45b];",
+    "and the crowns shall be for Helem and Tobijah [Zech 6:14],",
+    "and the leaves and the husks—for those who have no brain in their skull,",
+    "who dwell in houses of clay, whose foundation is in the dust [Job 4:19],",
+    "whose glory flies away like a bird [Hos 9:11]—",
+    "let my soul not enter into their council! [Gen 49:6]"
+   ]
+  },
+  {
+   "b": 305,
+   "kind": "prose",
+   "en": [
+    "And now, why do you hide your face,",
+    "and surround [Hab 1:4] the righteous and blameless,",
+    "and multiply words without knowledge [Job 35:16],",
+    "and shoot your sharpened arrows,",
+    "half asleep and half awake [b. Pesahim 120b]?",
+    "And how are you not afraid, you sleeper, lying in a bath,",
+    "of the arrows of my proverbs and of the sword that is in the mouth of my pen,",
+    "with which I shoot at a hair's breadth and do not miss [Judg 20:16]?",
+    "And were you not afraid lest men who shoot with the bow should fall upon you [1 Sam 31:3],",
+    "at whose rising up the mighty are afraid [Job 41:17] and trembling seizes the inhabitants of Philistia [Exod 15:14],",
+    "and they become blood upon the dry land [Exod 4:9]?",
+    "And had you seen my precious things,",
+    "the palanquins of my intellect and my couches [Song 3:9-10],",
+    "and all my garments of myrrh and aloes and cassia [Ps 45:9],",
+    "and the oil of humility upon the head that runs down upon the collar of my robes [Ps 133:2]—",
+    "you would not believe it if it were told [Hab 1:5]!",
+    "Therefore, O king, let my counsel be acceptable to you [Dan 4:24],",
+    "and it will please you better than a bullock or a steer [Ps 69:32]:",
+    "cease boasting of what is not in you of matters of wisdom;",
+    "and in a place where there are men, strive to be a beast! [m. Avot 2:5] ⚠6",
+    "Only for those of little faith [b. Sotah 48b],",
+    "and for women who spin in the moonlight [m. Sotah 6:1]—",
+    "for them this is suited:",
+    "you will entice them and also prevail; go out and do so! [1 Kings 22:22]",
+    "And behold, I swear by the life of Poetry and by its majesty,",
+    "which has planted the tents of its palace [Dan 11:45] in my heart,",
+    "and placed its banner in my right hand and its shield in my left,",
+    "and anointed me above my fellows with the oil of its gladness [Ps 45:8]:",
+    "that if from this day forward you boast",
+    "of speaking in riddles and explaining secrets,",
+    "you shall not drink water from a well [Num 20:17]!",
+    "And if you ever glory",
+    "in asking about a \"prohibition that adds\" and a \"comprehensive prohibition\" [b. Yevamot 32b],",
+    "and if you do not leave the crowns to Helem and Tobijah [Zech 6:14],",
+    "and if the insolence of your heart [Obad 1:3] ever entices you to invalidate legal deeds,",
+    "and if you do not walk bowed down before men of high rank,",
+    "and if you ever again expound the secrets of the Chariot,",
+    "and if you ever again despise the poems that I love—",
+    "I will blot you out of the book [Exod 32:32] of fellowship that I have written!",
+    "And because you showed me your works,",
+    "and your composition against those who rise up and bring claims against you—",
+    "reap the fruit of your mockeries,",
+    "and see the pleasantness of my works",
+    "and the preciousness of my proverbs,",
+    "which I have composed for those who dispute and bring claims against me:"
+   ]
+  },
+  {
+   "b": 306,
+   "kind": "verse",
+   "en": [
+    "You, among the trees of the forest of Lebanon, are a thorn;"
+   ]
+  },
+  {
+   "b": 307,
+   "kind": "verse",
+   "en": [
+    "among the rulers of the earth and princes—acapricious child [Isa 3:4];"
+   ]
+  },
+  {
+   "b": 308,
+   "kind": "verse",
+   "en": [
+    "among the holy chambers—like a cattle-stall and a hen-coop;"
+   ]
+  },
+  {
+   "b": 309,
+   "kind": "verse",
+   "en": [
+    "among the prophets prophesying—Manoah. ⚠7"
+   ]
+  },
+  {
+   "b": 310,
+   "kind": "verse",
+   "en": [
+    "Among the kingdoms of Sihon and Og—Zanoah;"
+   ]
+  },
+  {
+   "b": 311,
+   "kind": "verse",
+   "en": [
+    "every man is a Cause, and you are like the Effect;"
+   ]
+  },
+  {
+   "b": 312,
+   "kind": "verse",
+   "en": [
+    "among the crawlers of the dust [Mic 7:17] and creeping things—a snail [Ps 58:9];"
+   ]
+  },
+  {
+   "b": 313,
+   "kind": "verse",
+   "en": [
+    "among the rushing rivers—the Shiloah [Isa 8:6]."
+   ]
+  },
+  {
+   "b": 314,
+   "kind": "verse",
+   "en": [
+    "O thief, who steals the precious things of Time:"
+   ]
+  },
+  {
+   "b": 315,
+   "kind": "verse",
+   "en": [
+    "from Saturn—sloth, and from Venus—harlotry,"
+   ]
+  },
+  {
+   "b": 316,
+   "kind": "verse",
+   "en": [
+    "from Mars—wrath, and Zeresh from Haman,"
+   ]
+  },
+  {
+   "b": 317,
+   "kind": "verse",
+   "en": [
+    "from the flies—song, and from the moth—poverty,"
+   ]
+  },
+  {
+   "b": 318,
+   "kind": "verse",
+   "en": [
+    "from Gehazi—falsehood and the leprosy of Naaman [2 Kings 5:27],"
+   ]
+  },
+  {
+   "b": 319,
+   "kind": "verse",
+   "en": [
+    "pride from the sinew, and from nakedness—shame!"
+   ]
+  },
+  {
+   "b": 320,
+   "kind": "prose",
+   "en": [
+    "See, my brother, how much honor I have shown you",
+    "when I had compassion on your love and answered you,",
+    "and how great was my desire for you",
+    "when I did not leave you to your pride!",
+    "It is better for you to hear my rebuke [Eccl 7:5]",
+    "and to take refuge in the shadow of my wing",
+    "than that fools should glorify you",
+    "and you be praised in the mouth of sucklings and babes [Ps 8:3].",
+    "And may He who measured the waters in the hollow of His hand,",
+    "and meted out the heavens with a span [Isa 40:12],",
+    "revive us and revive you after two days [Hos 6:2],",
+    "and grant us and you knowledge and understanding!"
+   ]
+  },
+  {
+   "b": 321,
+   "kind": "prose",
+   "en": [
+    "Go, my poem, to the prince and the officer,",
+    "perfumed with myrrh and frankincense, with all powders of the merchant [Song 3:6];",
+    "and it shall be, when a man meets you and asks you [Gen 32:18],",
+    "and wishes to know the name of your author,",
+    "you shall call his name Immanuel [Isa 7:14]."
+   ]
+  },
+  {
+   "b": 322,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the words of my letter, he embraced me and kissed me [Gen 29:13],",
+    "and fell on his face and laughed [Gen 17:17], and said: As I live,",
+    "you have rebuked him with a forceful rebuke,",
+    "and put to shame his blasphemous epistle,",
+    "and removed it from being queen, because it had made an abominable image for itself [1 Kings 15:13]!",
+    "And now, write it down for me as a memorial [Exod 17:14],",
+    "and I will place it to be kept for me beside the ark [Deut 31:26],",
+    "to look at it at appointed times,",
+    "to renew the blossoms of joy,",
+    "and to drive away grief on every side."
+   ]
+  },
+  {
+   "b": 323,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Know, my lord, praised by every mouth and throat,",
+    "that had you seen the epistle which I sent to Rabbi Aaron,",
+    "you would have seen in it a superiority over all other epistles,",
+    "and then your mouth would be filled with laughter and your tongue with singing [Ps 126:2]!",
+    "It surpassed them all [Prov 31:29], in truth,",
+    "to gladden an afflicted soul [Isa 58:10],",
+    "and to renew its joy,",
+    "and to make its grief pass away."
+   ]
+  },
+  {
+   "b": 324,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Tell me now the story of it."
+   ]
+  },
+  {
+   "b": 325,
+   "kind": "prose",
+   "en": [
+    "And I said: Know, O Prince, that I was in the city of Perugia",
+    "with a company of men possessed of wisdom, instruction, and understanding [Prov 1:2].",
+    "And it came to pass one day that there passed by us a certain notable man whose name was Rabbi Aaron,",
+    "a man of wisdom and skill,",
+    "and with him were precious books,",
+    "two mules' burden [2 Kings 5:17].",
+    "We saw him as though seeing the face of God [Gen 33:10],",
+    "for we were thirsty and longing [Ps 63:2] for the waters of his friendship;",
+    "and we asked him about his affairs.",
+    "And he said that he had spent seven of his years in Toledo,",
+    "and had brought from there books more desirable than gold, yes, than much fine gold [Ps 19:11],",
+    "some of them in the Hebrew tongue and some of them in the Arabic tongue.",
+    "When I heard this, I longed to know the names of those books;",
+    "and he showed us a certain parchment on which were the names of the books according to their kinds,",
+    "and they were about one hundred and eighty,",
+    "new as well as old [Song 7:14].",
+    "And he said to us: Behold, you have seen the names of the books that you longed to see;",
+    "and behold, they are shut up inside these casks, sealed with seal within seal [b. Shabbat 152b].",
+    "And I have a journey as far as Rome, to speak there with the sages,",
+    "and perhaps I shall stay there a month's time [Gen 29:14];",
+    "let my books be in your hands for safekeeping",
+    "until the day of my coming to you.",
+    "And another spirit was poured out upon him from on high [Isa 32:15]:",
+    "\"No hand shall touch them, for he shall surely be stoned or shot through;",
+    "for behold, I swear by Him who was and will be,",
+    "whether it be beast or man, he shall not live!\" [Exod 19:13]",
+    "And we said to him: According to your word, my lord, so will we do;",
+    "we will not ask, nor will we test [Isa 7:12].",
+    "And the man went on his way [Gen 32:2];",
+    "and I counted as nothing his mighty deeds and his comely frame [Job 41:4],",
+    "for there is no breath in him [Jer 10:14] and his molten image is falsehood [Jer 10:14].",
+    "He had gone out of the city, not far [Gen 44:4]—and the hand of the Lord was upon me [Ezek 37:1],",
+    "and I girded up my loins [1 Kings 18:46] and said: Whoever is on the Lord's side, come to me! [Exod 32:26]",
+    "And all the men of my company gathered themselves to me,",
+    "trembling at my word [Ezra 9:4] and obedient to my bidding [1 Sam 22:14].",
+    "And I said to them: Look at me and do likewise [Judg 7:17];",
+    "you shall not pity them nor conceal them [Deut 13:9]!",
+    "Break the casks of books, my sons, do not be negligent [2 Chr 29:11],",
+    "to say to the prisoners: \"Come out!\" and to those who are in darkness: \"Show yourselves!\" [Isa 49:9]",
+    "And they did so, and rose up to break the casks,",
+    "and beat down the bindings of the books [Job 38:31] with hatchet and hammers [Ps 74:6]."
+   ]
+  },
+  {
+   "b": 326,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when we had released them from their prison,",
+    "we chose from the books the beauty of their ornament [Ezek 7:20] and their splendor,",
+    "and we copied from them ten books,",
+    "which were a crown and a diadem to the books of the sciences."
+   ]
+  },
+  {
+   "b": 327,
+   "kind": "prose",
+   "en": [
+    "And it came to pass at the end of a month's time [Gen 29:14] that behold, the sage Rabbi Aaron came from his hunting [Gen 27:30],",
+    "and arrived at the appointed time that he had set.",
+    "And when he saw the casks of his books breached,",
+    "shattered like chalkstones [Isa 27:9],",
+    "and the holy stones poured out at the head of every street [Lam 4:1],",
+    "he took counsel in his soul [Ps 13:3]",
+    "and began to utter blasphemies,",
+    "and said: This house has wearied itself with toil [Ezek 24:12];",
+    "it is a time to cast away stones [Eccl 3:5]!",
+    "And he struck the capital so that the thresholds shook [Amos 9:1],",
+    "and he clapped his hands together [Num 24:10],",
+    "and fell upon his face,",
+    "and cried \"Woe and alas!\" with all his cohorts;",
+    "he raised a cry of destruction [Isa 15:5],",
+    "and was whirled away like chaff from the threshing-floor [Hos 13:3].",
+    "And he ran in wrath to tear up the notebooks;",
+    "then we set taskmasters over him [Exod 1:11]",
+    "lest he tear up the books in his anger,",
+    "for his grief was very great [Job 2:13].",
+    "And he came to me sullen and displeased [1 Kings 20:43],",
+    "and he was hungry and weary [2 Sam 17:29] and faint,",
+    "and he said: Why did you break the casks of my books,",
+    "and take out from there my nards with my hennae [Song 4:13]?",
+    "And he went on to ask many things;",
+    "and I kept answering him sometimes with words of falsehood",
+    "and sometimes with words of jesting [Ezek 33:32],",
+    "while his face was a face of flames [Isa 13:8].",
+    "He was hungry and enraged and cursed his day [Isa 8:21] on account of it,",
+    "while I answered him with mockeries according to his own measures.",
+    "He cried: Terror and the pit and the snare! [Isa 24:17]",
+    "And I was a wise man contending with a foolish man: whether he raged or laughed, there was no rest [Prov 29:9].",
+    "And the man took his books in shame,",
+    "and turned and went away in rage [2 Kings 5:12].",
+    "And when he had parted from us with a tumultuous soul,",
+    "I sent him a pleasant epistle,",
+    "in which I recounted all the words that had passed between us,",
+    "and his questions to us and our answers."
+   ]
+  },
+  {
+   "b": 328,
+   "kind": "prose",
+   "en": [
+    "And these are the words of my letter",
+    "which was sent to him from me:"
+   ]
+  },
+  {
+   "b": 329,
+   "kind": "prose",
+   "en": [
+    "Is that you, Aaron, holy one of the Lord [Ps 106:16], groaning,",
+    "choosing strangling [Job 7:15] for the soul of your enemies, ⚠8",
+    "saying: Why did the knees receive me, or why the breasts that I should suck [Job 3:12]?",
+    "Yet we considered you a necklace upon our necks [Prov 1:9]!",
+    "Has gray hair cast a spirit of jealousy [Num 5:14] into you?",
+    "For we saw the portent on your forehead, and the sign came to pass;",
+    "and we had heard awesome things about you,",
+    "and now we have seen in you what is not seemly.",
+    "We said: He shall surely come with joyful shouting,",
+    "bearing the sheaves [Ps 126:6] of the books of understanding;",
+    "this one shall comfort us concerning our work [Gen 5:29],",
+    "this one shall quiet the tumult of our heart.",
+    "We tasted with the tip of the staff of our intellect",
+    "a little of their honeycomb, and our eyes were brightened [1 Sam 14:27];",
+    "yet you came upon us like a man of strife [Jer 15:10],",
+    "saying: How have you put forth your hand against the deposit [Exod 22:7]?",
+    "We have seen in you what we have never seen in any man besides you;",
+    "can we indeed not honor you [Num 22:37]?",
+    "Has there not been told to you, my brother, the custom of our fathers,",
+    "and our custom to this day in the marriage of our daughters:",
+    "that on the wedding night we entrust the delight of our heart to the bridegroom",
+    "in the court of the garden of the palace [Esth 1:5],",
+    "and he takes upon himself the deposit of the maiden,",
+    "to till it and to keep it [Gen 2:15],",
+    "and that there be kept in the chambers of his imagery [Ezek 8:12]",
+    "the deposit which was deposited with him [Lev 5:23]—",
+    "and for all that, he puts forth his hand to his companion's goods [Exod 22:7]!",
+    "And she cries out from beginning to end:",
+    "\"As I live, you shall not uncover my secret!\"",
+    "Yet he longs for the work of her hands [Job 14:15],",
+    "and gathers her spirit and her breath to himself [Job 34:14];",
+    "and even though she is in distress at first, she is glad in the end [b. Niddah 31b]!",
+    "And he annuls her vow and her bonds [Num 30:14],",
+    "and uncovers her secret places [Jer 49:10]—",
+    "her base and her shaft, her cups and herנגידים [Exod 25:31]—",
+    "and he goes up into her strong city [Prov 21:22] and awakens her,",
+    "and lifts her up and lays her down,",
+    "now this way and now that [2 Kings 4:35],",
+    "making her with lower, second, and third stories [Gen 6:16]—",
+    "and for all that, the maiden's father and her brother and her mother",
+    "keep utterly silent, and it is counted to them as wisdom [Job 13:5]!",
+    "And how much more so when your deposit cries aloud [Isa 58:1]:",
+    "\"I am a rose of Sharon [Song 2:1]!\"",
+    "Hear me, and entreat for me to Ephron [Gen 23:8]—",
+    "imploring those who see it to restore it to the stronghold [Zech 9:12],",
+    "for it was let loose, because Aaron had let it loose [Exod 32:25]! ⚠9",
+    "And the Book of the Soul says: I am fearfully and wonderfully made [Ps 139:14];",
+    "take me out of the camp, for I am wounded [1 Kings 22:34]!",
+    "And who would hide a tree desirable to make one wise [Gen 3:6],",
+    "whose scent goes about as a talebearer [Lev 19:16],",
+    "and eat of it himself and not feed others?",
+    "And you have already taught us, our Master: \"During the entire time that one is permitted to eat, one may feed [m. Pesahim 2:1]",
+    "even to a beast\"—",
+    "and how much more so to men of wisdom!",
+    "By your life, my lord! You did not acquire them except through our merit,",
+    "and from heaven they sent you on our errand,",
+    "to restore comfort to us [Isa 57:18] and to make the days of our weeping [Deut 34:8] pass away.",
+    "Yet you were furious with your anointed [Ps 89:39],",
+    "and vented all your spirit [Prov 29:11],",
+    "and said that above all other provocations,",
+    "a fire of wrath kindled in your nostrils like the kindling of a fire of brushwood [Isa 64:1],",
+    "and you almost tore up all the notebooks!",
+    "By your life! Had you torn them up, you would have met with a man of violence [Prov 3:31];",
+    "and instead of our giving you a coat of many colors [Gen 37:3]",
+    "and the finery of the anklets [Isa 3:18],",
+    "tramplers would have trampled you,",
+    "and we would have covered you with troubles as the waters cover the sea [Isa 11:9]!",
+    "Blessed is He who is a shield to all who take refuge in Him [Ps 18:31],",
+    "who wrought miracles for us!",
+    "Further, you said in my ears—",
+    "you who are now blessed of the Lord [Gen 26:29]—",
+    "that it was in your mind to complain against us",
+    "for the copies that we rescued from you,",
+    "and to say that we stripped you of your ornaments [Exod 33:6].",
+    "My brother! Do you suppose that we were idle?",
+    "Did you not see the blessing that we reserved for you [Gen 27:36],",
+    "and the rods that we peeled [Gen 30:37],",
+    "standing in an inner chamber [1 Kings 20:30]",
+    "to arrange the pieces, the head and the fat [Lev 1:8],",
+    "and to tear the head, woof and warp,",
+    "from an erring man and a simpleton?",
+    "Has there not been told to you, my brother, the oath that we swore in assemblies:",
+    "to honor and exalt the soul of those who honor us,",
+    "and the soul of those who despise us and who devise baseless charges—",
+    "to warm it with the rods [Gen 30:41]?",
+    "Say now, O Prince, what did you see",
+    "that you despised the ways of generosity?",
+    "We broke the casks of your books and you were furious—",
+    "yet Moses our Master broke the tablets, and was answered: \"May your strength be firm in that you broke them!\" [b. Shabbat 87a]",
+    "And you have already taught us: \"A man may break on the precious and dear Sabbaths",
+    "a cask full of dried figs\" [m. Shabbat 22:3]—",
+    "and how much more so ought you to forgive",
+    "if we broke casks full of books like the sand!",
+    "And it has already been written by the hand of a mighty one:",
+    "\"And a blessing shall be upon the head of him who sells grain\" [Prov 11:26]! ⚠10",
+    "And as for your saying that our holy fathers would not have done so,",
+    "and therefore our way is not right [Ezek 18:25]—",
+    "by the life of Him who forms the spirit of man within him [Zech 12:1],",
+    "our fathers left us room to distinguish ourselves in! [b. Hullin 7a]",
+    "Further, you said in my ears:",
+    "What have you to do with looking at my wares [Ezek 27:12]?",
+    "Perhaps there is a secret matter in my hidden places?",
+    "My father! Did you not show us on the memorandum-parchment",
+    "the names of those who sleep in Hebron—",
+    "namely, the names of the books, from the first to the last?",
+    "And we held you in the presumption of a man faithful in spirit [Prov 11:13] and pure [Ps 18:27],",
+    "that you had not hidden anything from us;",
+    "and therefore the snare was broken [Ps 124:7]!",
+    "For when you showed the names of the books to us all,",
+    "we said: \"He is showing us the place!\" [b. Sanhedrin 21b]",
+    "And recognizing their worth and their goodness,",
+    "and the testimonies hidden within them,",
+    "we longed to release them from their prison,",
+    "and to show the peoples their beauty [Esth 1:11] and their splendor.",
+    "And if you say: Perhaps there was a hidden matter in them?—",
+    "we knew that there was no concealment in them, ⚠11",
+    "for we waited from the time of your departure long enough for a soul to depart! [b. Menahot 99b] ⚠12",
+    "And as for your saying: Is it not written in your Book, my faithful ones,",
+    "\"And you shall love your neighbor as yourself; I am the Lord\" [Lev 19:18]?—",
+    "the answer to your question drips with liquid myrrh [Song 5:5]:",
+    "our Rabbis have already explained it: \"Choose for him an easy death!\" [b. Sanhedrin 45a]",
+    "And now, my brother, you have despised our theft, and your soul mocks at us—",
+    "have you forgotten: \"Men do not despise a thief",
+    "if he steals to satisfy his soul when he is hungry\" [Prov 6:30]?",
+    "And now, our dry soul [Num 11:6]",
+    "longed for the voice of the new understanding,",
+    "and our thoughts said: Who will bring us grain for our famine [Gen 42:19]",
+    "from the books of the translations of Rabbi Moses ibn Tibbon?",
+    "He will guide us eternally [Ps 48:15];",
+    "there is all pleasantness,",
+    "the choicest of knowledge and the best fruit [Gen 43:11] of perfection—",
+    "go down and buy grain for us from there, that we may live and not die! [Gen 42:2]",
+    "And as for your asking us to tell you the truth—",
+    "by the life of Him who puts to death the living and makes alive the dead [1 Sam 2:6],",
+    "we did not hide our eyes from copying your books,",
+    "and we have no regret—except for what we did not finish!",
+    "And we do not ask forgiveness—except if there was any sloth there;",
+    "and we do not bring an offering of atonement—except for negligence!",
+    "And did the youths break the casks without Immanuel?",
+    "By the life of the tower of David built for an armory [Song 4:4],",
+    "and by the life of the light of the faces of the fawns and the splendor of the faces of the gazelles!",
+    "For long ago I said to the youths:",
+    "\"Let us deal shrewdly!\" [Exod 1:10]",
+    "And indeed they earn wages,",
+    "and shine like the brightness of the firmament [Dan 12:3],",
+    "through the breaking that they break! ⚠13",
+    "And I said to them both today and yesterday:",
+    "Do not turn to the right hand or to the left [Deut 5:29];",
+    "break them like the breaking of a potter's vessel, smashing it without pity! [Isa 30:14]",
+    "And if I copied the Book of Physics—",
+    "that is my nature;",
+    "and my fame has already gone out through all the land,",
+    "and therefore I say to every foolish soul: \"Sink!\" ⚠14",
+    "And behold, I swear by Him who winnowed my path and my lying down [Ps 139:3],",
+    "and washed me clean [Ezek 16:4] in the Jordan of testimonies,",
+    "that you have not known a fourth of me!",
+    "How many testimonies have I plundered,",
+    "and dived into the depths of understanding,",
+    "and made known the place of the dawns of testimony [Job 38:12],",
+    "and cut through the bars [Isa 45:2] of understanding,",
+    "and made known their strength among the peoples [Ps 77:15],",
+    "and directed the youths [1 Sam 21:3]",
+    "to such and such a place, the encampment [2 Kings 6:8]",
+    "of the delicate understandings,",
+    "and the treasure of kings and the provinces [Eccl 2:8]!",
+    "For with my staff I crossed over [Gen 32:11] the Jordan of understandings,",
+    "and now I have become two camps [Gen 32:11]!",
+    "And as for what you said,",
+    "that you were furious",
+    "in order to remove from our soul its filth [Ezek 24:11],",
+    "and to awaken it from its simplicity,",
+    "and to admonish it for its error—",
+    "are you indeed the physician who heals its sickness,",
+    "or the priest who purifies it?",
+    "Further, you wished to make us swear that we would not do such a thing again—",
+    "as I live, as for saying to you: \"I have done iniquity,",
+    "I will do so no more\" [Job 34:32]—",
+    "\"he who does not increase, ceases\" [m. Avot 1:13]! ⚠15",
+    "And who would not purify his soul from its trespass,",
+    "and not add with all his might degree upon degree?",
+    "Cease, our brother, from being enraged and cursing,",
+    "and do not profane your gray hair so lightly;",
+    "for oppression makes wise men mad [Eccl 7:7],",
+    "and the voice of strife makes the hinds calve [Ps 29:9]!",
+    "It is better for you to keep silent and to speak pleasant words,",
+    "and to say that you lent us the books by way of generosity.",
+    "And may He whose hand is not too short to save [Isa 59:1]",
+    "enlarge for you in distress [Ps 4:2],",
+    "and turn your traits to good,",
+    "so that you shall be like a watered garden [Isa 58:11]—",
+    "according to the desire of the soul of him who longs for your company,",
+    "and seeks and asks after your love,",
+    "extending to you peace [Isa 66:12] that fills the breadth of your land, O Immanuel [Isa 8:8]!"
+   ]
+  },
+  {
+   "b": 330,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince heard the epistle, fastened like well-driven nails [Eccl 12:11] of beauty,",
+    "then his mouth was filled with laughter [Ps 126:2] and his lips with shouting [Job 8:21];",
+    "and he said: As I live, the everlasting hills bowed down [Hab 3:6] before it,",
+    "and its words flashed with flames of the fire of intellect!",
+    "And he bowed his head to the earth and prostrated himself [Gen 43:28];",
+    "and my speech was sweet to him [Ps 104:34],",
+    "and he said: I have plenty, my brother [Gen 33:9];",
+    "this is my offering, my food for my offerings made by fire, my pleasing odor [Num 28:2]!",
+    "And I sat with the Prince, delighting in his love,",
+    "gathering his spices and his nards [Song 5:1],",
+    "and eating his precious fruits [Song 4:16]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "כל השטרות",
+   "note": "In 2 Kings 19:24 the verse has כל יארי מצור (all the streams of Egypt); Immanuel substitutes שטרות (legal documents), mocking his rival's boast of invalidating deeds."
+  },
+  "2": {
+   "he": "במסכת מדות",
+   "note": "Pun on מדות: Tractate Middot (Measurements of the Temple) and \"measures/proportions.\""
+  },
+  "3": {
+   "he": "ממשקין ותעניות",
+   "note": "משקין (Mashkin, \"On watering\") is the older name for Tractate Moed Katan, from its opening word."
+  },
+  "4": {
+   "he": "טבעי",
+   "note": "Fourfold pun in 304.6–9 on טבעי: (1) \"natural philosopher\" (physicist), (2) \"your nature,\" (3) \"my nature,\" (4) \"my coin/fame\" (טִבְעִי, b. Bava Kamma 97b)."
+  },
+  "5": {
+   "he": "כלך מדברותיך אצל נגעים ואהלות",
+   "note": "In b. Hagigah 14a, said to R. Akiva when he offered an aggadic/esoteric explanation: stick to halakhic tractates like Nega'im and Ohalot."
+  },
+  "6": {
+   "he": "להיות בהמה",
+   "note": "Parody of Hillel's saying in m. Avot 2:5: \"In a place where there are no men, strive to be a man.\""
+  },
+  "7": {
+   "he": "מנוח",
+   "note": "Manoah, father of Samson, whom the rabbis called an ignoramus (עם הארץ, b. Berakhot 61a)."
+  },
+  "8": {
+   "he": "לנפש אויביך",
+   "note": "Euphemism for \"for your own soul.\""
+  },
+  "9": {
+   "he": "כי פרעה אהרן",
+   "note": "Exod 32:25 says of the people at the Golden Calf that Aaron had let them loose (left them uncovered/exposed); here applied to Rabbi Aaron leaving his books behind."
+  },
+  "10": {
+   "he": "משביר",
+   "note": "Pun on משביר: in Prov 11:26 \"he who sells grain,\" here read as \"he who breaks (the casks).\""
+  },
+  "11": {
+   "he": "עלמה",
+   "note": "Pun on עלמה: \"a young woman\" (hidden inside the casks) and \"a hidden thing\" (from עלם, to conceal)."
+  },
+  "12": {
+   "he": "כדי יציאת נשמה",
+   "note": "Talmudic measure of time (long enough for a living creature's soul to depart), proving no living person was hidden in the sealed casks; also hyperbole for \"a very brief moment\" after Aaron left."
+  },
+  "13": {
+   "he": "בשבר אשר הם שוברים",
+   "note": "Pun on שבר: \"grain\" (buying grain, Gen 42) and \"breaking\" (smashing the casks)."
+  },
+  "14": {
+   "he": "טבעי",
+   "note": "Another fourfold pun on טבעי in 329.150–153: (1) השמע הטבעי, Aristotle's Physics; (2) \"my nature\"; (3) \"my fame/coin\"; (4) imperative fem. sing. of טבע, \"sink/drown!\""
+  },
+  "15": {
+   "he": "לא אוסיף ודלא מוסיף יסיף",
+   "note": "Play on לא אוסיף (\"I will not do so again,\" Job 34:32) and Hillel's Aramaic maxim דלא מוסיף יסיף (\"he who does not increase [his knowledge] will perish,\" m. Avot 1:13)."
+  }
+ }
+}

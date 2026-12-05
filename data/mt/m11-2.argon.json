@@ -1,0 +1,512 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 97.3,
+ "cost": 0.144176,
+ "usage": {
+  "prompt_tokens": 10969,
+  "completion_tokens": 5015,
+  "total_tokens": 15984,
+  "cost": 0.144176,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.144176,
+   "upstream_inference_prompt_cost": 0.043876,
+   "upstream_inference_completions_cost": 0.1003
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "blocks": [
+  {
+   "b": 146,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let my lord, the crown of the sages, not say so [Gen 44:7],",
+    "for the lines have fallen to you in pleasant places [Ps 16:6]:",
+    "in you is the virtue of generosity,",
+    "which among all virtues has preeminence,",
+    "besides a cheerful countenance [m. Avot 1:15], fair and pleasant,",
+    "to the far and to the near [Isa 57:19],",
+    "and other virtues, honorable, like the stars of the heavens for multitude [Deut 1:10].",
+    "And if I forget your virtues and your generosities, O crown of my time,",
+    "let my right hand forget [Ps 137:5]!",
+    "For my lord knows",
+    "that when I went out to the land of Nod [Gen 4:16] in my iniquity,",
+    "I trod mountains and hills,",
+    "and like a shadow when it lengthens, I was gone [Ps 109:23];",
+    "and in all the lands where I walked,",
+    "with the nobles whom I found I waged war;",
+    "for when I cast my life before me [Judg 9:17],",
+    "and profaned the splendor of my face,",
+    "and poured out the blood of my heart,",
+    "I leaned upon the staff of a bruised reed [2 Kings 18:21],",
+    "and flesh and wine did not come into my mouth, nor did I anoint myself at all [Dan 10:3].",
+    "They hid their eyes from me [Isa 1:15]",
+    "and stopped their ears from hearing [Isa 33:15]—",
+    "and therefore I will set their camp on fire!",
+    "And when I grasped the right hand of your righteousness [Isa 41:10],",
+    "I thought that I had been made king over the realm of the Chaldeans [Dan 9:1].",
+    "And with an everlasting love I have loved you; therefore I have drawn you with kindness [Jer 31:3],",
+    "and I have proclaimed your righteousness in a great congregation [Ps 40:10],",
+    "and I have not hastened from following after you as a shepherd [Jer 17:16], nor turned aside,",
+    "for with you I have lacked nothing [Deut 2:7].",
+    "I have found with you a mother and a father;",
+    "you had compassion on me at the time my flesh upon me was in pain [Job 14:22],",
+    "and you sated my thirst at the time I languished,",
+    "and you said: I will draw water for your camels also [Gen 24:19]!"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "verse",
+   "en": [
+    "If I forget all your benefits [Ps 103:2]",
+    "toward me, O friend, a stronghold in times of trouble [Ps 9:10]—"
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "verse",
+   "en": [
+    "may there not be found among my fragments",
+    "a shard to take fire from the hearth [Isa 30:14]!"
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "For when I was with the nobles",
+    "of the earth—I embraced ash-heaps [Lam 4:5];"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "yet with you I have not lacked",
+    "wines and oils and fine flours;"
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "even when my soul was parched [Isa 29:8]—",
+    "you gave me to drink among the winepresses,"
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "verse",
+   "en": [
+    "and you said: For your camels also",
+    "I will draw, until they have finished drinking [Gen 24:19]!"
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: One should not wonder if a man gives generously from his wealth;",
+    "rather, one should wonder if he does not divide up his substance that he has gathered [Gen 12:5] and his acquired property,",
+    "for in you a man sees what he would not see in any man besides you.",
+    "And now, who is there in our time who would not honor you,",
+    "after he has come to know your excellence and uncovered your secret?",
+    "You have shown me today from the craft of your eloquence awesome things;",
+    "they were in my eyes like words of prophecy.",
+    "And now I have come to ask of you a wondrous thing,",
+    "and if you can do it—in my eyes too it will be wondrous [Zech 8:6].",
+    "You already know that my son's name is Joseph,",
+    "and to send him a letter of greetings I desire and long,",
+    "and to inform him that Moses my brother, who was taken captive and went into exile,",
+    "has gone out to freedom;",
+    "and Abraham my second brother is a worthless man [1 Sam 25:25],",
+    "and has set his heart to commit treachery [2 Chr 36:14];",
+    "and he plays at dice [m. Sanhedrin 3:3],",
+    "and with his mouth he speaks peace with his neighbor [Jer 9:7], while in his spirit is deceit [Ps 32:2],",
+    "and what his fathers stored up he has scattered, and it is as though it had never been [Obad 1:16].",
+    "However, Aaron my brother is like his fathers:",
+    "he was blameless in his generations [Gen 6:9].",
+    "And Issachar my father is in prison and in torments;",
+    "he would choose death rather than life [Jer 8:3],",
+    "asking help from his kinsmen and his friends.",
+    "And Judah his brother has vowed to give him a crown,",
+    "its weight a talent of gold, with precious stone [2 Sam 12:30];",
+    "and Bathsheba his sister—her eyes fail with tears [Lam 2:11],",
+    "and she has vowed to him seven curtains;",
+    "and I, Benjamin, have done several deeds in the matter,",
+    "and God, awesome in praises [Exod 15:11], has helped me in them;",
+    "and whoever does further kindness with him and redeems him,",
+    "and raises him up from the dust [1 Sam 2:8]—",
+    "may the kindness of the Lord come to meet him [Ps 59:11]!",
+    "And I wish that this letter should be",
+    "both silent and speaking,",
+    "comprising and gathering in all this matter,",
+    "and that every single word of its words be the name of a person only.",
+    "And if you do this thing—my love shall never depart from you,",
+    "and a king shall be enthralled to your eloquence."
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince, you have asked a hard thing [2 Kings 2:10]!",
+    "Indeed, I know that there is none besides me to redeem [Ruth 4:4].",
+    "I will compose the aforementioned epistle,",
+    "with the help of Him who measured the waters in the hollow of His hand and meted out the heavens with a span [Isa 40:12].",
+    "And I arose and composed this epistle,",
+    "and I gave it to the Prince, the father of counsel."
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "prose",
+   "en": [
+    "May peace and blessing be added to my son Joseph! God has helped Moses my brother: he has gone on the road of a free man. Abraham is perverse, deep, a briar, wayward, dung, filth, a thorn, begetting wrath; he has gathered deceit, has laid hold of rebellion, has answered with ruin; he laughs and supplants, making one forget the reward of the gift of the Lord that my father gathered. However, Aaron knows rest and praises God. However, Issachar my father, he is a prisoner; he is astounded, he chooses the court of death, he desires help, calling out: O that my exalted kinsmen, my elders, my watchmen, my uncles, might hasten and turn, O God, the remnant of my illness! May God restore the reward of a comforting man, may He light up the darkness, may He withhold the terror of my dwellings, may He prepare aremittance, may He raise up my remembrance! My father's brother Judah is a man of valor, a man of majesty; he has generously offered as help a precious crown. A forsaken woman, Bathsheba—seven curtains, taking refuge in the work of the Lord. As for my deeds, I, Benjamin, say: May she withhold trembling and contempt; I have magnified and exalted help. I asked of God: He answered me, was gracious to me, magnified my salvation, strengthened my might; He knows my frame, He keeps the number of my senses! Whoever returns and redeems—may he be repaid with kindness. ⚠1"
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "prose",
+   "en": [
+    "And when the Prince saw the letter, he marveled at its pleasant words,",
+    "and he bowed down to the ground seven times [Gen 33:3],",
+    "and he said to me: By your life! You have given me what I asked of you.",
+    "Today I have seen what I never expected to see [Gen 48:11]!",
+    "I will not ask again, nor will I test [Isa 7:12];",
+    "I know that you can do all things [Job 42:2], and whatever you wish, you do.",
+    "And now my petition and my request [Esth 5:7] of you, O prince of poets,",
+    "is to compose for me two poems;",
+    "I will place them in the place where I pray and study:",
+    "the first shall end with 'Know before Whom you stand' [b. Berakhot 28b],",
+    "and the second shall end with 'Know before Whom you are destined to give an account and a reckoning' [m. Avot 3:1];",
+    "and this shall comfort me from my work and from the toil [Gen 5:29].",
+    "And I arose at the command of the Prince and composed these two poems,",
+    "taken from the diamonds of speech,",
+    "and the Prince took them and bore them upon his pinion [Deut 32:11],",
+    "and placed them in his house of prayer."
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "verse",
+   "en": [
+    "How long, O blighted one, pursued like chaff [Isa 17:13],",
+    "will you covet fleeting vanity [Prov 21:6]?"
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "verse",
+   "en": [
+    "You forget the King of glory [Ps 24:8],",
+    "to learn and to teach His Torah [m. Avot 4:5]—"
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "verse",
+   "en": [
+    "God, who drove out from before you",
+    "the enemy, and said: Destroy [Deut 33:27]!"
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "verse",
+   "en": [
+    "What have you to do with a heart that goes waywardly [Isa 57:17],",
+    "that you should cleave to an old and foolish king [Eccl 4:13]? ⚠2"
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "verse",
+   "en": [
+    "O torch of contempt [Job 12:5], prepare to meet God [Amos 4:12]:",
+    "know before Whom you stand [b. Berakhot 28b]!"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "verse",
+   "en": [
+    "How can you be proud, Obroken-hearted man [Ps 109:16],",
+    "accounted as what [Isa 2:22]—rotten wood [Job 41:19]!"
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "verse",
+   "en": [
+    "You rob wealth from a man who acquired it",
+    "with anxiety and with much toil;"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "verse",
+   "en": [
+    "you forget that even a small coin",
+    "stolen is subject to restitution [b. Bava Kamma 105b];"
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "verse",
+   "en": [
+    "instead of the statutes of God, you choose",
+    "white wool with wine of Helbon [Ezek 27:18];"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "verse",
+   "en": [
+    "how do you not remember before Whom",
+    "you are destined to give a reckoning [m. Avot 3:1]!"
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "prose",
+   "en": [
+    "And when the Prince saw my chariot and my horsemen [2 Kings 2:12]—",
+    "the glorious poems—his soul was bound up with my soul [Gen 44:30],",
+    "and he said to me: By your life, O crown of my head [Lam 5:16]!",
+    "You have acquired me as a servant forever [Deut 15:17]; I will not go out free [Exod 21:5]!",
+    "And if my wife, who is pregnant, bears a male, by the will of God,",
+    "his name shall be called Immanuel [Isa 7:14]."
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Tell me now, O Prince, generous spirit [Ps 51:14]:",
+    "do you not know whether your wife will bear a male or a female?"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Such knowledge is too wonderful for me [Ps 139:6],",
+    "and this cannot be known except by way of prophecy;",
+    "for who can know how the bones grow in the pregnant womb [Eccl 11:5]?"
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! Discerning physicians know this,",
+    "and they have given ten signs in the matter,",
+    "and I have already composed a poem in which I included them all,",
+    "from the least of them even to the greatest of them [Jer 31:34].",
+    "And here for you is the poem which poets have wearied themselves to make;",
+    "take it, O Prince, for there is none like it [1 Sam 21:10]."
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "verse",
+   "en": [
+    "The signs of the male fetus",
+    "are beauty in the appearance of the face,"
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "verse",
+   "en": [
+    "the right breast is large,",
+    "the pulses of the right side are strong,"
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "verse",
+   "en": [
+    "the veins under the tongue",
+    "on the right side are fresh,"
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "verse",
+   "en": [
+    "the veins of the right side are",
+    "ten times [Gen 31:7] more than the other,"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "blackness of the nipple of the right breast,",
+    "a light-footed young camel [Jer 2:23], abundant in vigor [Isa 40:26], ⚠3"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "verse",
+   "en": [
+    "and the flowing of blood from the nostril",
+    "of the right side is a sign of sons,"
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "verse",
+   "en": [
+    "and the dwelling of the fetus on the right side—",
+    "that is the best of the signs."
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: The words appear to be true,",
+    "and there is no doubt that the one who said them was among the discerning,",
+    "and not among the men who lodge outside the wall of intellect.",
+    "And now tell me, O faithful friend:",
+    "since it has reached within their wisdom to know what is hidden and concealed,",
+    "has their wisdom reached to knowing the time of birth?"
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Know, O crown of the congregation,",
+    "that the true sages have investigated in their wisdom,",
+    "and have tested endless times in their experiments,",
+    "that whoever knows the time of conception can know",
+    "the time when the woman will crouch to give birth;",
+    "and whoever knows the time of birth with clear knowledge",
+    "can know from it the time when she conceived."
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Can I myself understand this matter?"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Yes, my lord!",
+    "Know that it is an agreed matter among the astrologers,",
+    "those who know knowledge and understand mysteries [Dan 1:4],",
+    "that the constellation in which the moon stands at the time of union and conception",
+    "will rise in the east at the hour of birth;",
+    "and the constellation that rises in the east at the time of union and conception—",
+    "there the moon will be at the hour of birth.",
+    "And so, when one of them becomes known to the man of understanding, he can know from it the other,",
+    "current with the merchant [Gen 23:16]. ⚠4"
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Is it true what some people say,",
+    "that there is a woman who gives birth at eleven months?"
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Know for a certainty [Gen 15:13], my pure lord,",
+    "that the matter is true [Deut 13:15]:",
+    "for sometimes women give birth",
+    "at ten months,",
+    "and the newborns do not live,",
+    "because the ruler over the tenth month is the planet Mars,",
+    "which is eager to shed blood;",
+    "and when they give birth at eleven months, the newborns live,",
+    "because the ruler over this month is the Sun, from the abundance of whose house the living drink their fill [Ps 36:9],",
+    "and from the stream of whose delights they drink, and in the shadow of whose wings they take refuge [Ps 36:8-9]."
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: I see that no weapon fashioned against you shall succeed [Isa 54:17],",
+    "and the liver of the poets you cleave with the arrows of your eloquence [Prov 7:23],",
+    "and the head and the hair of the feet you shave with a hired razor [Isa 7:20],",
+    "and you have made every dry tree flourish and dried up the green tree [Ezek 17:24]!",
+    "Happy is the man who humbles his pride before you,",
+    "and brings down his splendor and his pomp [Isa 5:14],",
+    "and if he has a sweet word in his mouth, hides it under his tongue [Job 20:12]!",
+    "For I have seen you to be for every oppressed one a tower of strength [Ps 61:4] and a stronghold,",
+    "and you bring down the proud crown of the drunkards [Isa 28:1] of Time, and plow upon every back [Ps 129:3],",
+    "for you are the father of all who handle the harp and pipe [Gen 4:21].",
+    "And now let me see your blossoms,",
+    "and sate my thirst from the stream of your delights [Ps 36:9],",
+    "for I thirst for the waters of your friendship,",
+    "and lest your parting befall me, I tremble and fear [Job 32:6].",
+    "And now swear to me, O crown of your time,",
+    "lest you stir up your wrath [Ps 78:38] against me,",
+    "and set your face to go out to the land of Nod [Gen 4:16]."
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Behold, I swear by Him who set the lights in your face,",
+    "and made hearts drawn after the fragrance of your oils [Song 1:3],",
+    "that only death shall part me and you [Ruth 1:17]!",
+    "And I dwelt with the precious Prince,",
+    "and the measure of our joy could not be fathomed,",
+    "slaughtering sheep and killing cattle [Isa 22:13];",
+    "and we had light and gladness, and joy and honor [Esth 8:16]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "שלומות ברכה יוספיה...",
+   "note": "As requested by the Prince in 154.36, every word in this letter is a biblical personal name (mostly from Chronicles, Ezra, and Nehemiah), read simultaneously according to its etymological meaning in Hebrew to convey the message outlined in B154."
+  },
+  "2": {
+   "he": "זקן וכסיל",
+   "note": "The 'old and foolish king' of Eccl 4:13, standardly interpreted in rabbinic literature (Midrash Qohelet Rabbah 4:13) as the evil inclination (yetser ha-ra)."
+  },
+  "3": {
+   "he": "בכרה קלה רבת אונים",
+   "note": "Literally 'a light-footed young camel, abundant in vigor', meaning that the pregnant woman herself moves lightly and vigorously."
+  },
+  "4": {
+   "he": "עובר לסוחר",
+   "note": "Idiomatically 'readily, as standard currency' (Gen 23:16). This rule of astrology is the 'Trutina Hermetis' (Scales of Hermes), attributed to Ptolemy (Centiloquium, prop. 51)."
+  }
+ }
+}
