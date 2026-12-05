@@ -20,9 +20,15 @@ MAHBEROT = {
 
 
 def main():
-    items = [{"href": f"mahberet-{n:02d}.html", "n": n, "title": t} for n, t in sorted(MAHBEROT.items())]
+    import json
+    for p in sorted((ROOT / "data" / "mt").glob("m[0-9][0-9].titles.json")):   # machine-translated maḥberot
+        n = int(p.name[1:3])
+        if n not in MAHBEROT and (ROOT / "docs" / f"mahberet-{n:02d}.html").exists():
+            MAHBEROT[n] = json.loads(p.read_text(encoding="utf-8")).get("short_en") or f"Maḥberet {n}"
+    items =[{"href": f"mahberet-{n:02d}.html", "n": n, "title": t} for n, t in sorted(MAHBEROT.items())]
     block = toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
-                       note=f"Maḥberot {max(MAHBEROT) + 1}–28 are not yet translated.")
+                       note=(f"Not yet translated: maḥberot {', '.join(str(n) for n in range(1, 29) if n not in MAHBEROT)}."
+                             if len(MAHBEROT) < 28 else ""))
     idx = ROOT / "docs" / "index.html"
     t = idx.read_text(encoding="utf-8")
     t, n = re.subn(r"<!--toc-->.*?<!--/toc-->", lambda m: f"<!--toc-->\n{block}\n<!--/toc-->", t, flags=re.S)

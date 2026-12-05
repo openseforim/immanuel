@@ -44,7 +44,7 @@ def main() -> None:
                 pat = "".join(re.escape(c) + "[֑-ׇ]*" if c.isalpha() else re.escape(c) for c in sp)
                 para = re.sub(r"(?<=\S) (" + pat + ")", r"\n\1", para)
         for turn in para.split("\n"):
-            segs = [s.strip() for s in turn.split("/") if s.strip()]
+            segs = [s.strip() for s in re.split(r"/|•", turn) if s.strip()]   # "•" in maḥberot 3, 14, 22
             if segs:
                 blocks.append(segs)
 

@@ -99,6 +99,11 @@ def main() -> None:
     prev = f'<a href="mahberet-{num - 1:02d}.html" rel="prev">← Maḥberet {num - 1}</a>' if num > 1 and done(num - 1) else ""
     nxt = f'<a href="mahberet-{num + 1:02d}.html" rel="next">Maḥberet {num + 1} →</a>' if num < 28 and done(num + 1) else ""
     pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
+    mt_note = ""
+    if (ROOT / "data" / "mt" / f"m{num:02d}.titles.json").exists():
+        mt_note = ("\n<p class=\"meta\"><b>English:</b> machine translation by Gemini 4 Argon (Google, via OpenRouter), "
+                   "December 2026, close and literal, directed and checked by Ezra Brand; the Bible references were "
+                   "compared automatically with the Hebrew text of the verse. Not yet reviewed line by line.</p>")
     page = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -122,7 +127,7 @@ def main() -> None:
 References in <span class="ref">[gray brackets]</span> are the translator's identifications.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering.
 Each line number is a link to that line.
-Hebrew text: <a href="https://benyehuda.org/read/36886">Project Ben-Yehuda</a>, from the edition of Dov Yarden (1957).</p>
+Hebrew text: <a href="https://benyehuda.org/read/36886">Project Ben-Yehuda</a>, from the edition of Dov Yarden (1957).</p>{mt_note}
 </details>
 </header>
 <main>
