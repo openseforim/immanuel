@@ -17,6 +17,7 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -256,10 +257,31 @@ def check(n, k, d):
     return bad
 
 
+STOP = threading.Event()     # set when the key refuses a call (HTTP 401/402/403): no new calls are started
+
+
+class Tee:
+    """Print to the terminal and to a log file (logs/mt_<date>.log), line by line."""
+    def __init__(self, path):
+        self.out, self.f = sys.stdout, open(path, "a", encoding="utf-8")
+
+    def write(self, s):
+        self.out.write(s)
+        self.f.write(s)
+        self.f.flush()
+
+    def flush(self):
+        self.out.flush()
+
+
 def spent():
     """All money spent on pieces in data/mt: finished, rejected attempts and failed pieces (old-m03 not counted)."""
-    files = list(MT.glob("m*.argon.json")) + list(MT.glob("m*.rejected-*.json"))
-    return sum(json.loads(p.read_text(encoding="utf-8")).get("cost") or 0 for p in files)
+    total = 0.0
+    for p in MT.glob("m*.argon.json"):     # the accepted attempt only: "cost" of a piece also holds its rejected
+        d = json.loads(p.read_text(encoding="utf-8"))          # attempts, and those are counted below
+        total += 0 if d.get("salvaged_from") else ((d.get("usage") or {}).get("cost") or 0)
+    return total + sum(json.loads(p.read_text(encoding="utf-8")).get("cost") or 0
+                       for p in MT.glob("m*.rejected-*.json"))
 
 
 def salvage(n, k):
@@ -282,25 +304,38 @@ def run_one(n, k, key):
     out = MT / f"{name(n, k)}.argon.json"
     if out.exists() or salvage(n, k):
         return
+    if STOP.is_set():
+        print(f"{name(n, k)}: not started (the key refused a call)", flush=True)
+        return
     if spent() >= BUDGET:
         print(f"{name(n, k)}: budget ${BUDGET:.2f} reached (spent ${spent():.2f}); not started", flush=True)
         return
     p = prompt(n, k)
     body = {"model": MODEL, "max_tokens": 60000, "messages": [{"role": "user", "content": p}],
             "reasoning": {"effort": EFFORT}, "usage": {"include": True}}
-    cost, t = 0.0, time.time()
+    cost, t, err = 0.0, time.time(), ""
     for attempt in range(3):
+        if STOP.is_set():
+            return
         print(f"{name(n, k)}: calling {MODEL} (attempt {attempt + 1}) ...", flush=True)
         try:
             r = requests.post("https://openrouter.ai/api/v1/chat/completions",
                               headers={"Authorization": "Bearer " + key}, json=body, timeout=1800)
             d = r.json()
         except Exception as e:
-            print(f"{name(n, k)}: error {repr(e)[:200]}", flush=True)
+            err = repr(e)[:300]
+            print(f"{name(n, k)}: error {err}", flush=True)
             time.sleep(20 * (attempt + 1))
             continue
         if not r.ok or "error" in d:
-            print(f"{name(n, k)}: HTTP {r.status_code}: {str(d.get('error', d))[:300]}", flush=True)
+            err = f"HTTP {r.status_code}: {str(d.get('error', d))[:300]}"
+            print(f"{name(n, k)}: {err}", flush=True)
+            if r.status_code in (401, 402, 403):     # no credit, or the key's limit: more calls will fail too
+                STOP.set()
+                print(f"NOTICE FOR THE OWNER: OpenRouter refused the call ({r.status_code}). Top up the key or "
+                      f"raise its limit, then start the same command again (finished pieces are skipped; a refused "
+                      f"call costs nothing). With a low balance use --workers=1.", flush=True)
+                return
             time.sleep(20 * (attempt + 1))
             continue
         u = d.get("usage") or {}
@@ -324,7 +359,7 @@ def run_one(n, k, key):
             json.dumps({"cost": u.get("cost"), "finish_reason": finish, "usage": u, "problems": bad,
                         "raw_answer": raw}, ensure_ascii=False, indent=1), encoding="utf-8")
     # a failed piece still cost money: record it so the budget counts it
-    (MT / f"{name(n, k)}.failed.json").write_text(json.dumps({"cost": cost}), encoding="utf-8")
+    (MT / f"{name(n, k)}.failed.json").write_text(json.dumps({"cost": cost, "last_error": err}), encoding="utf-8")
     print(f"{name(n, k)}: FAILED after 3 attempts (${cost:.3f})", flush=True)
 
 
@@ -395,6 +430,8 @@ if __name__ == "__main__":
                 print(f"{name(n, k)}: {len(p)} chars, {letters(p)} Hebrew letters")
     elif cmd == "run":
         key = KEY_FILE.read_text(encoding="utf-8").strip()
+        (ROOT / "logs").mkdir(exist_ok=True)
+        sys.stdout = Tee(ROOT / "logs" / f"mt_{time.strftime('%Y-%m-%d_%H%M')}.log")
         jobs = [(n, k) for n in nums for k in range(len(pieces(n)))]
         print(f"{len(jobs)} pieces; spent so far ${spent():.2f}, budget ${BUDGET:.2f}", flush=True)
         with ThreadPoolExecutor(min(WORKERS, len(jobs))) as ex:
@@ -404,7 +441,8 @@ if __name__ == "__main__":
         for n in nums:
             assemble(n)
     elif cmd == "cost":
-        failed = sum(json.loads(p.read_text())["cost"] for p in MT.glob("m*.failed.json"))
-        print(f"spent ${spent():.2f} on finished pieces, ${failed:.2f} on failed pieces")
+        rej = sum(json.loads(p.read_text(encoding="utf-8")).get("cost") or 0 for p in MT.glob("m*.rejected-*.json"))
+        print(f"spent ${spent():.2f} in all: ${spent() - rej:.2f} on accepted answers, ${rej:.2f} on rejected "
+              f"attempts. Not in this sum: calls that were stopped before they returned.")
     else:
         sys.exit(__doc__)

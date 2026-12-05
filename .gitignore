@@ -8,3 +8,5 @@ data/mt/backup-swallowed/
 data/mt/old-m03/
 data/refcheck/suggest-*.tsv
 HANDOFF-*.md
+logs/
+REVIEW-PLAN-*.md
