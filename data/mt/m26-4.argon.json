@@ -1,0 +1,238 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 66.7,
+ "cost": 0.1343934,
+ "usage": {
+  "prompt_tokens": 5521,
+  "completion_tokens": 2565,
+  "total_tokens": 8086,
+  "cost": 0.0602094,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3467,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0602094,
+   "upstream_inference_prompt_cost": 0.0089094,
+   "upstream_inference_completions_cost": 0.0513
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  162,
+  177
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 162,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By myself I have sworn [Gen 22:16], that you shall not see it except in the hand of the dead man,",
+    "and then you will know whether my word is truth. When the Prince heard, he thought that I had written the poem on the wall of the room,",
+    "and that about the matter of the figure of the dead man I had lied to him.",
+    "And he said in his heart: I will go with him into the innermost rooms,",
+    "and there I will see the splendid poems,",
+    "for I know that he would not paint in his room deep darkness and no order [Job 10:22]. And he said to me: Hurry, make haste, do not stand still [1 Sam 20:38],",
+    "for I desire to see the poem.",
+    "So I went with the Prince to my house,",
+    "and brought him into my chamber of imagery [Ezek 8:12].",
+    "And on the walls of the room were written",
+    "poems hewn from the flames of the intellect,",
+    "speaking of words of instruction and humility,",
+    "setting the precious things of Time before kings for a spectacle [Ezek 28:17],",
+    "desirable to make one wise and a delight to the eyes [Gen 3:6]."
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "prose",
+   "en": [
+    "And the Prince said when he saw them: This is God's camp [Gen 32:3]!",
+    "Happy is the man who beholds such as this day by day,",
+    "once and twice!",
+    "This is none other than the house of God, and this is the gate of heaven [Gen 28:17]!"
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince turned to his right,",
+    "he saw the poem that was placed in the hand of the dead man,",
+    "and a cloud settled upon him [Job 3:5],",
+    "until, out of the greatness of his terror,",
+    "he fell to the ground at his full length [1 Sam 28:20],",
+    "until I thought that his soul had departed.",
+    "And when I saw the distress of his soul [Gen 42:21], like a woman bearing her first child [Jer 4:31] upon the birthstool [Exod 1:16],",
+    "falling down, yet with eyes uncovered [Num 24:4],",
+    "I covered the figure of the dead man with a garment,",
+    "and carried the Prince far off, about a bowshot away, opposite it [Gen 21:16].",
+    "And with great trouble I roused him,",
+    "when I carried him upon my shoulder from the room to the upper chamber.",
+    "And when those who saw me asked me: What is the burden [Jer 23:33]?",
+    "I said: I have made, and I will bear [Isa 46:4]!",
+    "And when he returned to his senses,",
+    "he fled at once,",
+    "as though an evil spirit were terrifying him [1 Sam 16:14].",
+    "And I ran after him, lest he be disgraced in the eyes of those who saw him;",
+    "I called him to bring him back—but there was no voice and no one answering [1 Kings 18:26].",
+    "And all who saw us thought that there was a noise of war in the camp [Exod 32:17],",
+    "and they said to us: Stand! Stand!—and no one turned back [Nah 2:9]. And it came to pass, when I reached his house with the Prince,",
+    "he turned to me in his wrath",
+    "and said to me: How greatly you have wearied me [Isa 43:24]!",
+    "And you have sated me with bitterness [Job 9:18],",
+    "when you brought me into your house",
+    "and showed me the figure of the dead man!",
+    "I thought that the matter of the dead man",
+    "would be a lie and not truth.",
+    "And now, I have sworn by myself, a word has gone out from my mouth in righteousness [Isa 45:23],",
+    "that if you do not show me the rebuke sweeter than honey [Judg 14:18],",
+    "and you turn me back ashamed from my request,",
+    "you shall not see me again forever [Exod 14:13]!"
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "prose",
+   "en": [
+    "When I heard, my mouth was filled with laughter [Ps 126:2],",
+    "and the voice was heard far away [Ezra 3:13].",
+    "And I said to him: Since you did not see it in the hand of the dead man—you shall hear it from the mouth of the living;",
+    "and it is the choicest of my poems and my meditations,",
+    "from the choice fruits of my sun and from the choice yield of my moons [Deut 33:14],",
+    "which everyone who is bitten shall look upon and live [Num 21:8]."
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 24:15]:"
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "verse",
+   "en": [
+    "Ah, you who lie upon beds of ivory [Amos 6:4],",
+    "awake, if you are asleep!"
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "verse",
+   "en": [
+    "And see the worm that swallows my blood,",
+    "and even sends its tooth into my flesh [Joel 1:6]."
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "verse",
+   "en": [
+    "Uncircumcised one, be circumcised! And remember: yesterday",
+    "I was fat and sleek like you;"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "verse",
+   "en": [
+    "and tomorrow you too shall pass on",
+    "to the lowest pit [Ps 88:7] from ivory palaces [Ps 45:9]."
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "verse",
+   "en": [
+    "Arrogant one! What will you say on the bitter day [Zeph 1:14],",
+    "when you see Topheth smoking?"
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "verse",
+   "en": [
+    "There you shall be refined, there shall be burned",
+    "your soul at the pouring out of the ashes [Lev 4:12]."
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "verse",
+   "en": [
+    "To whom will you turn? Your mouth will testify",
+    "against you [Job 15:6], and your tongue will slander you!"
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "verse",
+   "en": [
+    "Return now to the Most High [Hos 7:16] and loathe Time,",
+    "for he has put you to sleep upon his knees [Judg 16:19]."
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "verse",
+   "en": [
+    "In me you shall see a sign of the things to come,",
+    "for he has turned to ashes that which was fat. ⚠1"
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "How can you not awake, you who are joined to Peor [Num 25:3]!",
+    "Awake, if you are asleep!"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the precious poem,",
+    "he marveled greatly at its beauty and its splendor,",
+    "and said: This is a crown of glory and a diadem of beauty [Isa 28:5];",
+    "I would bind it unto me as a crown [Job 31:36],",
+    "for it is right in my eyes [Judg 14:3]",
+    "above all the poems that my ears have heard.",
+    "Blessed are you to the Lord [1 Sam 15:13]!",
+    "This shall please me better than an ox or a bullock [Ps 69:32];",
+    "and that which you did perversely to me in the matter of the dead man—it shall no longer be told,",
+    "and your iniquity is taken away, and your sin is atoned for [Isa 6:7].",
+    "Then I commended the Prince to God,",
+    "while his thoughts were astonished at the beauty of the poem;",
+    "and he commanded to clothe me in festal garments [Zech 3:4],",
+    "which are the glory of all lands [Ezek 20:6].",
+    "And I blessed him for all the good that he had bestowed upon me [1 Sam 24:18],",
+    "and hunger hurried me to return to my house,",
+    "for my mouth urged me on [Prov 16:26];",
+    "and the mountains before me broke forth into singing, and all the trees of the field clapped their hands [Isa 55:12].",
+    "And I bowed down and blessed the Lord [Gen 24:48], who had counseled me [Ps 16:7],",
+    "and led me beside still waters, and made me lie down in green pastures [Ps 23:2]—",
+    "who feeds the whole world in His goodness [b. Berakhot 48b],",
+    "and none who take refuge in Him shall be condemned [Ps 34:23]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "כי הוא דשן את שדשן",
+   "note": "Play on the two senses of the root דשן: דִּשֵּׁן 'reduced to ashes' (or 'cleared away as ashes') and דָּשֵׁן 'grew fat, was prosperous'."
+  }
+ }
+}

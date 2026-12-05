@@ -1,0 +1,633 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 73.3,
+ "cost": 0.16114,
+ "usage": {
+  "prompt_tokens": 11315,
+  "completion_tokens": 5794,
+  "total_tokens": 17109,
+  "cost": 0.16114,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.16114,
+   "upstream_inference_prompt_cost": 0.04526,
+   "upstream_inference_completions_cost": 0.11588
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  34,
+  91
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 34,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How very great is the rank of the husband of a beautiful woman, even if he has horns, ⚠1",
+    "seeing that an ox that has horns and hooves [Ps 69:32] has been placed as a constellation in the heavens [2 Kings 23:5]."
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: How great is the desire of lovers who are twinned,",
+    "seeing that the constellation of Gemini has been placed in the heavens."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the nobles of the peoples [Ps 47:10] walk gloomily [Mal 3:14],",
+    "since Cancer is in the heavens and turns backward."
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: How great is the rank of the man who reaches the utmost of might,",
+    "seeing that Leo has been placed as a constellation in the firmament."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How great is the rank of the virgin,",
+    "seeing that among the constellations of the heavens she camps by the ensigns of her standard [Num 2:2]."
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: How do the wicked not see and not fear—though they have eyes—",
+    "that a balance and scales of justice belong to the Lord [Prov 16:11] in the heavens? ⚠2"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the excellency of the wicked mounts up to the heavens [Job 20:6],",
+    "since Scorpio is above the seven firmaments."
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder at the decrees that fall upon the dry land,",
+    "since the archers are in the heavens [1 Sam 31:3]. ⚠3"
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder at the flesh of the kid if its rank is great,",
+    "since its camp is above the stars of God [Isa 14:13]. ⚠4"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I did not know how the clouds are filled with rain [Eccl 11:3] and empty out water,",
+    "until I saw the constellation of Aquarius in the heavens. ⚠5"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: My soul did not know [Song 6:12] how the fishes went up into the heavens, ⚠6",
+    "until I saw stars in Aquarius going out to draw water [Gen 24:11]."
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: How shall a man not hover over his young [Deut 32:11] and have mercy,",
+    "when he sees in the heavens the Bear comforting her children [Job 38:32]? ⚠7"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I saw a bucket in the sky, though there is no pit and no water;",
+    "and perhaps it is for drawing up and raising the soul of the righteous into the heavens."
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I wondered when I saw that there is no figure of a bird among the constellations, and I did not know the explanation of the matter [Eccl 8:1],",
+    "until I discerned that this is from fear of the star of the Eagle. ⚠8"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Libra was not created in the firmament",
+    "except that it might bring faintness into the heart [Lev 26:36] of the wicked."
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I wonder, since Saturn is for creatures a place for the spreading of nets [Ezek 26:5],",
+    "how the choicest of days came up in his lot. ⚠9"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I did not wonder how my fathers were warned against doing work on the Sabbath,",
+    "after I discerned with my mind the sluggishness of Saturn."
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder if the days have spread a net by the path [Ps 140:6],",
+    "since Saturn and Mars are in the sphere."
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: So-and-so joins once a month with the delicate woman,",
+    "like the conjunction of the Sun once a month with the Moon."
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: So-and-so is modest like the Sun, which lodges every year for a month in Virgo,",
+    "and does not set his heart to do a disgraceful thing with her [Gen 34:7]."
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Concerning the eclipse of the Sun they speak words of dreams and vanities [Eccl 5:6],",
+    "and they do not know that the faces of the gazelles rob its light."
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It has not entered my heart to despise and abhor a man short of stature and his affliction [Ps 22:25],",
+    "from the day that I knew the measure of the body of Mercury and its rank."
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I saw once and twice [Neh 13:20] that the light of the Moon was stolen,",
+    "and I did not know the cause: that she looks forth from the lattice [Song 2:9]. ⚠10"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The stars of the eighth sphere have a modest soul,",
+    "for a virgin has stood among them five thousand and eighty-eight years, and no man has known her [Gen 24:16]."
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I think that the stars of the heavens are old men or eunuchs,",
+    "if a virgin has dwelt with them and they have not made her a coat of many colors [Gen 37:3]. ⚠11"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder if there are fools of their kinds on the earth,",
+    "since we see the stars of the heavens and their Orions [Isa 13:10]. ⚠12"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if those of great rank are few and the unruly are many,",
+    "seeing that in the firmament there is one Sun, and two Orions, and two Dogs."
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I think that the Dog is in the heavens",
+    "to guard Aries and Capricorn from the mouth of Leo. ⚠13"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I think that Leo was not created in the skies",
+    "except to guard Virgo from the lovers."
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Leo was not beside Virgo",
+    "except out of anxiety over the matter, lest she do a disgraceful thing [Deut 22:21]."
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: If a man could be trusted over women,",
+    "Gemini would be beside Virgo, and not Leo."
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: How great is the rank of fish above all foods,",
+    "seeing that Pisces has been placed among the constellations as the rear guard for all the camps [Num 10:25]."
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I wonder how the nations do not keep my Sabbaths [Exod 31:13],",
+    "when they see that the highest of the planets is the planet Saturn."
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I wonder how the way of the wicked is like a hedge of thorns [Prov 15:19],",
+    "when I see in the highest heavens the planet Jupiter. ⚠14"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the righteous cast out the wicked,",
+    "seeing that in the heavens Jupiter has been placed above Mars. ⚠15"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let the king not be too proud to favor mortals [Ps 79:11] at times,",
+    "for behold the Sun: the sparks of its electrum embrace ash heaps [Lam 4:5]."
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How shall desire not have redemption [Lev 25:48] and ransom after it has been sold,",
+    "when the light of Venus goes on shining more and more unto the full day [Prov 4:18]?"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let the lowly in spirit [Prov 29:23] not be ashamed to join with one of high rank,",
+    "for behold, Mercury, the smallest of the planets, never parts from the Sun."
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the pale gazelle is in faith [Neh 10:1] with the lovers, ⚠16",
+    "for behold, the Sun does not join once a month except with the Moon."
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder if the scorpion is quick to shed blood,",
+    "since Scorpio is the house of Mars."
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Treacherous men [Zeph 3:4], whose foot has not stood in an even place [Ps 26:12], were called horned ones, ⚠17",
+    "because the house of Venus—who sells nations through her harlotries [Nah 3:4]—is Taurus."
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder at Mars if his hands are trained for battle [Ps 144:1],",
+    "since Scorpio is in his house."
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if she who is fair as the moon [Song 6:10] turns backward in old age and grows small,",
+    "since the house of the Moon is Cancer."
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Those who ask why lovers lavish gold from the bag [Isa 46:6] and do not spare,",
+    "have forgotten that the house of Venus is Libra, where they weigh silver in the balance [Isa 46:6]."
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the fish vomited out Jonah onto the dry land [Jonah 2:11],",
+    "for since Pisces is the house of Jupiter, righteousness was a heritage [Deut 33:4] to them."
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder at the Moon if it sometimes turns aside in its course,",
+    "seeing that its house is Cancer, and it turns backward."
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the Sun is like a king over the world,",
+    "since its house is Leo."
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: It is no wonder at the lion if he is king over the beasts of the earth,",
+    "since Leo is the house of the Sun."
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: It is no wonder if the virgin adorns herself like a bride [Isa 61:10],",
+    "since the house of Mercury is Virgo."
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The Sun is like a bridegroomdecking himself with a garland [Isa 61:10] in its spheres,",
+    "and the Moon is like a bride adorning herself with her jewels [Isa 61:10]."
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I see the five wandering stars",
+    "as groomsmen standing at the blessing."
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: I see the twelve figures that are in the girdle of the sphere of the constellations",
+    "in the likeness of singers and dancers [Ps 87:7] whirling in dances [Judg 21:21]."
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I see the host of the heavens on their right and on their left like the sand,",
+    "in the likeness of the people who gather to watch the dance."
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the people heard our delightful figures of speech",
+    "and the lofty and honored wisdoms,",
+    "they stood trembling [Dan 10:11] and astonished,",
+    "as though God had been revealed to them there [Gen 35:7].",
+    "And one of their heads stood up at the command of their brothers to bless us",
+    "and to give thanks to our rank,",
+    "and he said: Peace be to you, peace [1 Chr 12:19], mountains of God [Ps 36:7],",
+    "heads of the thousands of Israel [Num 1:16]!",
+    "Blessed is He who has imparted to you of His glory [b. Berakhot 58a]",
+    "and has bestowed upon you of His majesty [Num 11:25, Num 27:20].",
+    "We did not know until today [Gen 21:26] that those who dwell in houses of clay, whose foundation is in the dust [Job 4:19],",
+    "could know the courses of the hosts of the heavens and their secret.",
+    "We thought that the heavens are the heavens of the Lord, and the earth He has given to the children of men [Ps 115:16];",
+    "yet this day we have seen wonders,",
+    "and we have heard awesome things of the stars of the sky.",
+    "We shall not ask for a wonder or a sign [Deut 13:2] concerning your rank.",
+    "It is no wonder if we were in your eyes a reproach and a derision [Ps 44:14, Jer 20:8]:",
+    "you have weighed the everlasting hills [Gen 49:26, Hab 3:6] in scales and the ancient mountains [Deut 33:15, Hab 3:6] in a balance [Isa 40:12].",
+    "By the hearing of the ear we had heard the report of you, and now our eye has seen [Job 42:5].",
+    "Who would not fear your rank? For to you it pertains [Jer 10:7].",
+    "You have spoken noble things [Prov 8:6] today;",
+    "behold, we are servants to our lords [Gen 44:16].",
+    "Command us and the work of our hands [Isa 45:11],",
+    "for the hearts wait for you,",
+    "and with the fatness of your wisdom they are satisfied [Ps 36:9].",
+    "Afterward the people rose and bowed down [Exod 33:10],",
+    "and we commended them to God,",
+    "and they remained astonished at our rank. And it came to pass, when we came to the lodging place [Gen 43:21], that the Prince said: Did you see how I uncovered my secret today,",
+    "and how my hand prevailed in the science of the constellations?",
+    "Would that my hand might prevail in the praised poems",
+    "as it has prevailed in the science of the constellations!",
+    "Yet if any man among them should wish to speak on the subject of poetry,",
+    "I shall have to go into an inner chamber to hide [1 Kings 22:25]."
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! If any man among them comes and asks about the subject of poetry,",
+    "I will make his speech worth nothing [Job 24:25],",
+    "and as for your redemption, I myself will redeem it [Ruth 4:4]."
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "prose",
+   "en": [
+    "While we were yet speaking these words,",
+    "behold, twenty men, united as one man [Judg 20:11],",
+    "came unto us",
+    "to uncover our secret,",
+    "and they said to us: Our lords,",
+    "today we have seen awesome things from you,",
+    "such as a man cannot utter and the eye is not satisfied with seeing [Eccl 1:8].",
+    "And now, let it please you to inform us of a certainty [1 Sam 23:23]",
+    "whether your hands are skilled [Exod 17:12] in the craft of poetry. And the Prince said: Indeed there is!",
+    "Behold, my companion will not be put to shame;",
+    "I have already taught him enough of poems",
+    "that he knows how to answer one who asks him a word [Prov 27:11].",
+    "And now let each one of you uncover his secret,",
+    "and then you will see that his strength is great and that his hand has found much [Job 31:25]."
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "prose",
+   "en": [
+    "And the first drew near and said: My lord! I am from a certain city whose name is Beitar,",
+    "and in my neighborhood is a young woman whose name is Esther;",
+    "she is sufficient for all the work, to do it, and too much [Exod 36:7].",
+    "She has found favor in my eyes above all the virgins [Esth 2:17];",
+    "her stature is like a palm tree, and her breasts like clusters [Song 7:8].",
+    "She is a graceful doe and a lovely hind [Prov 5:19];",
+    "the work of a skillful workman made her with cherubim [Exod 26:1],",
+    "and her breasts—like Dathan and Abiram they came out standing [Num 16:27].",
+    "They tore off their ornaments from themselves [Exod 33:6];",
+    "I did not know whether they are mourners for a mother, to stir up their weeping,",
+    "or to show the peoples and the princes their beauty [Esth 1:11].",
+    "For by her beauty she has broken forth a breach [Gen 38:29] in the world;",
+    "there is none like her in all the earth [Job 1:8].",
+    "And if she were to say: Sun, stand still in Gibeon, and Moon, in the valley of Aijalon [Josh 10:12]!",
+    "she would not find a wound and dishonor [Prov 6:33],",
+    "and each of them would fulfill the command of Esther [Esth 9:32].",
+    "And the like of her has not been seen from sea to sea [Amos 8:12].",
+    "And now, be pleased to compose a wondrous poem about her,",
+    "which cannot be valued with the gold of Ophir [Job 28:16].",
+    "And I rose and composed this poem about her;",
+    "and he swore that solid gold cannot be given for her, nor silver be weighed for her price [Job 28:15]."
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "prose",
+   "en": [
+    "And I took up my discourse and said [Num 23:7]:"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "בעל היפה ואף אם לו קרנים",
+   "note": "Having horns is the romance idiom for a cuckold, playing on Taurus (שור, ox) in the next line."
+  },
+  "2": {
+   "he": "מאזני משפט",
+   "note": "Literally 'scales of justice', playing on מאזנים (Libra)."
+  },
+  "3": {
+   "he": "המורים בקשת",
+   "note": "Literally 'those who shoot with the bow', playing on קשת (Sagittarius)."
+  },
+  "4": {
+   "he": "הגדי",
+   "note": "Literally 'the kid', playing on גדי (Capricorn)."
+  },
+  "5": {
+   "he": "מזל דלי",
+   "note": "דלי is both 'a bucket' and the constellation Aquarius."
+  },
+  "6": {
+   "he": "הדגים",
+   "note": "Literally 'the fishes', playing on דגים (Pisces)."
+  },
+  "7": {
+   "he": "עיש על בניה תנחם",
+   "note": "Job 38:32 has תנחם ('you can guide them'); Immanuel reads it as Piel of נחם, 'she comforts (or leads) them'."
+  },
+  "8": {
+   "he": "כוכב הנשר",
+   "note": "The constellation Aquila (or the star Altair / Vega)."
+  },
+  "9": {
+   "he": "שבתאי ... מבחר הימים",
+   "note": "שבתאי (Saturn) rules Saturday, the Sabbath (שבת)."
+  },
+  "10": {
+   "he": "תשקיף מן האשנב",
+   "note": "That is, when a beautiful woman looks out of the window, her brightness eclipses the Moon."
+  },
+  "11": {
+   "he": "ולא עשו לה כתנת פסים",
+   "note": "Literally 'and did not make her a tunic of pieces/stripes'; here a double entendre for deflowering her (staining her tunic with blood)."
+  },
+  "12": {
+   "he": "כסילים ... וכסיליהם",
+   "note": "Pun on כסיל, 'fool' and the constellation Orion."
+  },
+  "13": {
+   "he": "טלה וגדי מפי אריה",
+   "note": "Literally 'a lamb and a kid from the mouth of a lion', playing on the constellations Aries, Capricorn, Leo, and Canis (הכלב)."
+  },
+  "14": {
+   "he": "כוכב צדק",
+   "note": "צדק is both 'righteousness/justice' and the planet Jupiter."
+  },
+  "15": {
+   "he": "צדק על מאדים",
+   "note": "Pun on the planets Jupiter (צדק, 'righteousness') and Mars (מאדים, associated with bloodshed and Edom) and their order in the planetary spheres."
+  },
+  "16": {
+   "he": "היעלה הלבנה",
+   "note": "הלבנה means both 'the white/pale one' and 'the Moon'."
+  },
+  "17": {
+   "he": "בעלי קרנים",
+   "note": "Cuckolds ('horned ones'); Taurus (שור, the bull) is the astrological house of Venus (נגה)."
+  }
+ }
+}

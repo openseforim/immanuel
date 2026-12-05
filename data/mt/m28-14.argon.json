@@ -1,0 +1,274 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 66.6,
+ "cost": 0.120488,
+ "usage": {
+  "prompt_tokens": 8727,
+  "completion_tokens": 4279,
+  "total_tokens": 13006,
+  "cost": 0.120488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.120488,
+   "upstream_inference_prompt_cost": 0.034908,
+   "upstream_inference_completions_cost": 0.08558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  80,
+  87
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 80,
+   "kind": "prose",
+   "en": [
+    "And the third canopy is for the Prince, Rabbi So-and-so, a man after your own heart [1 Sam 13:14],",
+    "who has loved you and blessed you and multiplied you [Deut 7:13]—",
+    "because he took his life in his hand [1 Sam 19:5],",
+    "and roared like a young lion and seized his prey [Isa 5:29],",
+    "and the earth trembled at his wrath [Jer 10:10],",
+    "and he turned back the adversaries of Judah and Benjamin [Ezra 4:1] on this side and on that,",
+    "until the sea of troubles ceased from its raging [Jonah 1:15].",
+    "He wrought for Israel deliverances without number,",
+    "which shall please the Lord better than a bullock [Ps 69:32];",
+    "you would not believe it if it were told [Hab 1:5].",
+    "He removed the idols from the land,",
+    "and all that is unclean among the swarming things.",
+    "And because he seeks the good of his people [Esth 10:3],",
+    "may his God be with him [2 Chr 36:23],",
+    "and make him prosper in all his ways and his deeds,",
+    "and make him fruitful and multiply him above his fathers."
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "prose",
+   "en": [
+    "And the appearance of the fourth is like a son of the gods [Dan 3:25],",
+    "and he dares to ascend to the height of degrees;",
+    "and his is the awesome fourth canopy,",
+    "prepared for him from the time of creation.",
+    "He is the enlightened one, So-and-so son of So-and-so, who ascends the rungs of the ladder,",
+    "until he puts forth his hand, and takes also of the tree of life, and eats, and lives forever [Gen 3:22].",
+    "Glorious things are spoken of him [Ps 87:3],",
+    "a man of biblical learning, and of mishnah, and of talmudic reasoning [b. Kiddushin 49a].",
+    "Concerning him, Generosity calls out in her own tongue at the head of the noisy streets [Prov 1:21],",
+    "saying: This one came out first [Gen 38:28],",
+    "and the hand of all the nobles of the peoples is last.",
+    "And he is called the repairer of the breach [Isa 58:12] of the congregation,",
+    "and the strengthener of the repair of his house, to make it a name and a praise [Zeph 3:20];",
+    "his house is for Torah and for testimony [Isa 8:20], for a tent of meeting,",
+    "and everyone who sought the Lord [Exod 33:7] would assemble there,",
+    "and I am the one who knows, and am witness [Jer 29:23]—",
+    "and therefore he shall be with those who turn the many to righteousness, like the stars forever and ever [Dan 12:3].",
+    "He copied some of your commentaries, in his love for them,",
+    "and set them as a seal upon his heart [Song 8:6];",
+    "and he will not rest and will not be quiet until he copies the remainder of them,",
+    "and he will understand and discern their end [Deut 32:29],",
+    "and see and make them after their pattern [Exod 25:40]."
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "prose",
+   "en": [
+    "And the fifth canopy is for the enlightened one, Rabbi So-and-so from the city of Such-and-such, who surpassed the poets of the age with his poems which he showed us,",
+    "and which came into our hands and gave us pleasure.",
+    "His excellency mounts up to the heavens [Job 20:6],",
+    "and above the poets of the age he has set his throne.",
+    "The poets of the world wearied themselves to make a poem like him,",
+    "and they could not do it;",
+    "and they are accounted by him as less than nothing and vanity [Isa 40:17].",
+    "He prevailed by the goodness of his discourses and his replies,",
+    "and by the purity of his language and his meditations,",
+    "over all who were before him [Eccl 1:16].",
+    "He whom he blesses is blessed, and he whom he curses is cursed [Num 22:6],",
+    "and he whom he does not glorify with his tongue is not glorified.",
+    "And there is none like him who compounds in poetry,",
+    "for his song flashes back and forth like fire [Exod 9:24];",
+    "and his is the forceful [Job 6:25] and sweet song [Song 2:14]",
+    "in the Hebrew tongue, and in the Christian tongue, and in the Arabic tongue,",
+    "and no stranger may draw near [Num 18:4].",
+    "His is the hand trained for battle [Ps 144:1]:",
+    "he surely lays waste [2 Kings 3:23],",
+    "he does awesome things with the sword,",
+    "and wonders of wonders with the spear,",
+    "which the eye is not satisfied with seeing [Eccl 1:8].",
+    "He makes all the kings of the nations tremble, all of them [Isa 14:16, 18],",
+    "and all the rulers of the earth who were of old,",
+    "with the spear, with which he does wonders before their eyes,",
+    "and when he brandishes his sword before their faces [Ezek 32:10].",
+    "He went in circuit to Bethel and Gilgal [1 Sam 7:16], Edom and Assyria,",
+    "and like a leopard by the way he watches [Hos 13:7];",
+    "he went around the heritage of Egypt and passed through Geshur,",
+    "and to gaze upon his majesty the daughters stepped upon the wall [Gen 49:22]. ⚠1",
+    "The graceful daughters laughed before him,",
+    "yet he still holds fast his integrity [Job 2:3].",
+    "The princes and the kings desired him,",
+    "and the nobles glorified him;",
+    "and he stands before kings, he does not stand before obscure men [Prov 22:29].",
+    "The mighty ones of the earth feared from dread of the arrows of his tongue,",
+    "and from the rebuke of the words of his writings, and from the majesty of his pride [Isa 2:10].",
+    "He strove with kings and with governors and prevailed [Gen 32:29],",
+    "and their gates were opened before him and the palace melted away [Nah 2:7].",
+    "And when he saw that all the mighty ones of the earth blessed themselves by his name,",
+    "he was zealous for his land and had pity on his people [Joel 2:18],",
+    "and he stood in the breach [Ps 106:23] against the treacherous dealers who deal treacherously [Isa 21:2],",
+    "and cast his life before him [Judg 9:17].",
+    "He went in Provence to the chief of Magdiel [Gen 36:43] ⚠2",
+    "and spoke good for Israel [Esth 7:9].",
+    "He takes up his parable [Num 23:7] against the mighty ones of the earth,",
+    "and against its honorable ones he thunders with his voice [Job 37:4],",
+    "and he scoffs at kings, and rulers are a derision to him [Hab 1:10].",
+    "He was, when he sought their favor,",
+    "like a merchant:",
+    "he gave noble words [Prov 8:6],",
+    "and took silver and gold and garments.",
+    "A name went forth for him among the nations [Ezek 16:14],",
+    "and he came into the ornament of ornaments [Ezek 16:7].",
+    "He fought the battle of the Lord [1 Sam 25:28] and His Torah in the gates",
+    "with the prophets of Baal and the idolatrous priests,",
+    "and with his intellect he acts with prudence [Prov 15:5]:",
+    "they claimed wheat from him—and he conceded to them barley [b. Shevuot 38b]. ⚠3",
+    "He showed through his lovely rhetorical compositions",
+    "that Israel has ten parts [2 Sam 19:44] in every wisdom,",
+    "and therefore they gave him access [Zech 3:7]",
+    "in the world of the angels."
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "prose",
+   "en": [
+    "And it came to pass after this that Daniel, the man greatly beloved [Dan 10:11], said to me:",
+    "Do you desire to see honorable canopies",
+    "which are appointed for the excellencies of the world?",
+    "And I answered and said: By your life! I desire to see them;",
+    "and now show me their splendor.",
+    "And he showed me canopies, their form of sapphire [Lam 4:7],",
+    "and every precious stone was their covering [Ezek 28:13];",
+    "tongues would be weary to describe their brightness,",
+    "and the precious things that are round about their hill [Ezek 34:26].",
+    "And I said to him: My lord! For whom are these precious things which I see?",
+    "And he said to me: Consider the word, and understand the vision [Dan 9:23]!",
+    "These canopies are for the pious ones, the excellencies of the world, So-and-so and So-and-so from Orvieto,",
+    "who saw the work of the Lord, and regarded the operation of His hands [Isa 5:12],",
+    "and gathered all the precious virtues,",
+    "and glorious things are spoken of them [Ps 87:3].",
+    "And the virtue by which they merited this praised degree",
+    "is that they had compassion on the poor:",
+    "they heard the cry of the poor [Job 34:28] and did not keep silent,",
+    "and they had mercy on the exiles and did not put their faces to shame,",
+    "and clothed all their nakedness [2 Chr 28:15].",
+    "They did wonders of wonders in the matter of charity,",
+    "and in generosity of hand they did awesome things.",
+    "Theirs is the house open wide [m. Avot 1:5],",
+    "and the hand open to give generously,",
+    "and the face to receive the needy with joy.",
+    "How many orphan girls they married off!",
+    "How many widows they brought to see good!",
+    "And how many prisoners they brought out into prosperity [Ps 68:7]!",
+    "And in days of famine they did many acts of charity,",
+    "and satisfied the longing souls [Ps 107:9],",
+    "and the blessing of him who was ready to perish came upon them [Job 29:13];",
+    "and therefore it is no wonder if they have an entrance into the palace of the Lord."
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, while we were in that honorable station,",
+    "that Daniel, the man greatly beloved [Dan 10:11], said to me: By your life! God has endowed you with a good dowry [Gen 30:20],",
+    "in that He has shown you awesome things from the past and from the future;",
+    "and you have seen the station of the holy ones and the prophets,",
+    "who assemble in Eden, the garden of God [Ezek 28:13],",
+    "and the station of the wicked, who have come down wonderfully [Lam 1:9],",
+    "and their soul is among lions [Ps 57:5],",
+    "they moan, utterly stricken [Isa 16:7].",
+    "And they did not show you all this from heaven",
+    "except so that the children of the world might know the events that come upon them.",
+    "Therefore keep for yourself all the things which you have seen, and write them in a book for a memorial [Exod 17:14],",
+    "and put them by the side of the ark [Deut 31:26],",
+    "so that the generation to come may know them [Ps 78:6].",
+    "And now, while your life is yet in you, cry aloud [Isa 58:1],",
+    "and make known to the men of your generation what your eyes have seen [Deut 4:9]",
+    "and what your ears have heard.",
+    "And I, Daniel, who came forth to give you skillful understanding at the beginning of your supplications [Dan 9:22-23],",
+    "commit your spirit into the hand of your Creator [Ps 31:6],",
+    "and may He, for the sake of His mercies, cause to be forgotten for you some of your iniquity [Job 11:6].",
+    "And as for you, turn to the left or to the right [Gen 24:49],",
+    "and go your way till the end, and you shall rest, and shall stand in your lot at the end of the days [Dan 12:13]."
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when he had finished speaking his words, that he vanished from my eyes and I saw him no more [2 Kings 2:12];",
+    "I sought him, but I did not find him [Song 3:1].",
+    "And while I was in the depth of the tempest, roaming after him, perhaps I might find him, I awoke from my sleep [Zech 4:1];",
+    "and when I remembered the things which I had seen in the vision, I was terrified [Dan 8:17] and afraid,",
+    "and I trembled for my soul, and awoke from the sleep of my vanity;",
+    "and I made my hand run to write down what I had heard and seen—",
+    "I did not diminish and I did not add, with all my strength."
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "prose",
+   "en": [
+    "And may God, who is my exceeding joy [Ps 43:4], the rock of my strength, my refuge [Ps 62:8] and my trust,",
+    "who made me trust upon my mother's breasts, and drew me out of the womb [Ps 22:10]—",
+    "may my meditation be sweet to Him [Ps 104:34],",
+    "and into the hearts of the nobles of His people may my doctrine drop as the rain [Deut 32:2],",
+    "and may my words be inscribed upon the tablet of their hearts [Prov 3:3],",
+    "so that I may not be like one who plays music to the dead or like one who cries out to images.",
+    "And behold, my hands are spread out to the heavens [1 Kings 8:22],",
+    "that as long as my breath is in me [Job 27:3] I may merit to learn and to teach, to observe and to do,",
+    "and in my latter end may the lovingkindness of God uphold my right hand [Ps 18:36] and sustain me,",
+    "and make my resting place glorious [Isa 11:10], where I shall assemble",
+    "with those who turn the many to righteousness, like the stars forever and ever [Dan 12:3]."
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "prose",
+   "en": [
+    "The text(s) above were produced by volunteers of Project Ben-Yehuda on the Internet. Everything is always available at the following address: https:",
+    "benyehuda.org",
+    "read",
+    "36886"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "בנות צעדה עלי שור",
+   "note": "In Gen 49:22 'branches run over the wall'; here reapplied as 'daughters (women) stepped upon the wall' to look at him."
+  },
+  "2": {
+   "he": "אלוף מגדיאל",
+   "note": "An Edomite chief in Gen 36:43; in medieval Jewish usage, an epithet for Rome or a high Christian prelate/ruler."
+  },
+  "3": {
+   "he": "טענוהו חטים והודה להם שעורים",
+   "note": "A talmudic legal phrase (if one claims wheat and the other admits to barley, he is exempt), used here figuratively for evading their arguments shrewdly."
+  }
+ }
+}

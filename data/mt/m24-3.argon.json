@@ -1,0 +1,355 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 95.2,
+ "cost": 0.1533,
+ "usage": {
+  "prompt_tokens": 9810,
+  "completion_tokens": 5703,
+  "total_tokens": 15513,
+  "cost": 0.1533,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.1533,
+   "upstream_inference_prompt_cost": 0.03924,
+   "upstream_inference_completions_cost": 0.11406
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  18,
+  24
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 18,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince, you will not be able to understand the words of the poem",
+    "unless I first inform you of the incident that happened to me then.",
+    "And the story that happened was thus [m. Yoma 6:3]: I went out in the days of my youth [Job 29:4] from the land of my birth [Gen 11:28]",
+    "with a company of lovers from the men of my community,",
+    "to walk through the land, through its length and through its breadth [Gen 13:17],",
+    "from the rising of the sun and from the west [Isa 45:6];",
+    "sometimes we would lodge in the wilderness, and sometimes in the plain,",
+    "sometimes in the cities,",
+    "and sometimes in the forests.",
+    "And the man whom I desired, with the wife of his bosom [Deut 13:7], were in Fabriano,",
+    "and desire bore us on its eagles' wings [Exod 19:4] toward there.",
+    "And when we came within a two days' journey of there,",
+    "the heavens grew black [1 Kings 18:45],",
+    "the clouds also dripped water [Judg 5:4];",
+    "they were the waters of Meribah [Num 20:13] ⚠1",
+    "which struck us and pursued us unto Hobah [Gen 14:15]. ⚠2",
+    "And we had distress upon distress,",
+    "snow and vapor, and stormy wind [Ps 148:8],",
+    "and cold from the scattering winds [Job 37:9].",
+    "And we called the name of the place Marah [Exod 15:23], ⚠3",
+    "for our soul was bitter [2 Kings 4:27] and pained,",
+    "as Time made cakes to grieve her [Jer 44:19]; ⚠4",
+    "yet desire drew us with bands of love [Hos 11:4]",
+    "until it made us lie down in sorrow [Isa 50:11].",
+    "We went as Fortune decreed,",
+    "for Time turned cruel toward us [Job 30:21],",
+    "and the helper stumbled, and the helped one fell [Isa 31:3];",
+    "and on our eyelids was the shadow of death [Job 16:16],",
+    "and there was excitement of but a step between us and death [1 Sam 20:3].",
+    "And when we were upon the mountains of the Apennines,",
+    "we mourned and lamented [Isa 3:26],",
+    "and fell sick and wailed;",
+    "and like a pregnant woman who draws near to give birth, who writhes and cries out in her pangs, so were we [Isa 26:17].",
+    "At long last, when we arrived in Fabriano,",
+    "we were sated with shame instead of glory [Hab 2:16],",
+    "and we sank in deep mire [Ps 69:3],",
+    "for we were wasted with hunger and consumed with burning heat [Deut 32:24],",
+    "and hunger struck us from the morning until the evening [1 Sam 30:17].",
+    "And Time made the knife",
+    "burrow between windpipe and gullet [b. Chullin 20b], ⚠5",
+    "for the faithful beloved was not there,",
+    "and we did not see his wife, the jar of manna [Exod 16:33],",
+    "a lily flower [1 Kings 7:26], the work of the hands of a master [Song 7:2];",
+    "and we found instead of Esther—Zeresh, and instead of Mordecai—Haman.",
+    "We stood there hungry and also thirsty [Ps 107:5],",
+    "all the day and all the night [Isa 62:6] moaning, utterly stricken [Isa 16:7],",
+    "and our soul was among lions [Ps 57:5].",
+    "As soon as the morning was light [Gen 44:3], the day of our calamity drew near [Deut 32:35],",
+    "for the day grew dark over us [Mic 3:6],",
+    "and we were hastened [Esth 6:12] to go out from there mourning and with our heads covered [Esth 6:12],",
+    "like the going out of Haman from before King Ahasuerus.",
+    "Our hope was disappointed [Job 41:1]",
+    "which had been in Fabriano;",
+    "our hope was lost, we were clean cut off [Ezek 37:11].",
+    "And after some days, when the storm had borne us to our desired haven [Ps 107:30],",
+    "and we obtained favor [Prov 12:2] from Time and it was pleased with us,",
+    "I composed an epistle from the pearls of sayings",
+    "and from the diamonds of words,",
+    "as it was in my heart [Josh 14:7],",
+    "and I sent it to the Western Lamp [b. Menachot 86b]. And this is the precious epistle,",
+    "for which solid gold cannot be given in exchange, nor silver be weighed for its price [Job 28:15]:"
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "prose",
+   "en": [
+    "O mountains of the Apennines, full of tumults [Amos 3:9]!",
+    "Let there be no dew and no rain upon you, nor fields of offerings [2 Sam 1:21]!",
+    "Behold, I call you by names:",
+    "Abel-shittim and Beth-jeshimoth [Num 33:49]! ⚠6",
+    "For there we forgot all pleasantness",
+    "and the desire of young stags and maidens.",
+    "And it was for us a day of wrath [Zeph 1:15],",
+    "and also rain and showers of mighty rains [Job 37:6],",
+    "and Time broke forth upon us with a breach [2 Sam 6:8],",
+    "for to the snow it said: Fall to the earth [Job 37:6]!",
+    "And it led us by the way of the land of the Philistines [Exod 13:17];",
+    "we were afraid of that which is high, and terrors were in the way [Eccl 12:5],",
+    "while Time cast forth its ice like morsels [Ps 147:17],",
+    "acting cruelly in all its dealings,",
+    "and the shield-bearer went before it [1 Sam 17:7], ⚠7",
+    "coveting to take our life—",
+    "and before its cold who can stand [Ps 147:17]?",
+    "And a sea wind cut the heart into pieces,",
+    "insolent as a bastard,",
+    "giving snow like wool, scattering frost like ashes [Ps 147:16];",
+    "and the helped one stumbled, and the helper fell [Isa 31:3].",
+    "And the winds were upon us with their voice,",
+    "and the waters were a wall to them on their right hand and on their left [Exod 14:22];",
+    "the cold snatches, and the heart is snatched away,",
+    "and scoured and rinsed in water [Lev 6:21].",
+    "We forgot the women and the little ones [Deut 2:34],",
+    "and our soul fainted within us [Ps 107:5];",
+    "we loathed all our desires,",
+    "and we chose death rather than our life [Jer 8:3].",
+    "And our soul drew near to the pit,",
+    "and our life to the destroyers [Job 33:22],",
+    "for we said: We are all dead men [Exod 12:33]!",
+    "We saw the gates of the shadow of death [Job 38:17],",
+    "and there was but a step between us and death [1 Sam 20:3].",
+    "Then I appointed two great companies [Neh 12:31], ⚠8",
+    "and brought up into my heart the desire of the two praised loves",
+    "to be a shade for my soul",
+    "from the hardships that had gone over my head [Ps 38:5].",
+    "The first company was the desire of your love, O awesome Prince,",
+    "which is a torch on a day of ransom,",
+    "a fire burning all the day [Isa 65:5];",
+    "and the second company was the desire of the wife of your bosom [Deut 13:7], happy is she,",
+    "the one that went to the left, and I after her [Neh 12:38],",
+    "the fire of whose desire awakens loves",
+    "and causes the light of hearts to shine forth.",
+    "And the two companies walked along,",
+    "holding the spindle [Prov 31:19] of desire, ⚠9",
+    "and drawing us with bands of love [Hos 11:4].",
+    "And when we were in Fabriano,",
+    "Time brought forward its arguments [Isa 41:21] and showed us [Deut 5:21];",
+    "how many times had it brought us into the bond [Ezek 20:37] of its hardships,",
+    "yet then it desolated us and wearied us,",
+    "for there we sought you earnestly [Hos 5:15]",
+    "and looked for you—but did not find you [Song 3:1].",
+    "Then the waters of anxiety swept over us [Ps 124:4],",
+    "and the hardships thrust us down,",
+    "and our eye was weeping [Lam 1:16],",
+    "and the soul was mourning and lamentation [Isa 29:2],",
+    "and her tears were on her cheeks [Lam 1:2].",
+    "And had it not been for the second company,",
+    "whose flashes are flashes of fire, a mighty flame [Song 8:6],",
+    "and her desire which was a shade over my head [Jonah 4:6],",
+    "my soul would soon have dwelt in silence [Ps 94:17].",
+    "For when she saw us, and our soul was in distress like a woman bearing her first child [Jer 4:31] upon the birthstool [Exod 1:16],",
+    "her desire stood still like the sun in the midst of the heavens [Josh 10:13],",
+    "and shone with a sevenfold light [Isa 30:26];",
+    "and we called the name of that place Mahanaim [Gen 32:3]. ⚠10",
+    "And now, what shall we say and how shall we clear ourselves [Gen 44:16], O crown of burnished gold,",
+    "seeing we did not behold the wife of your bosom, for the sake of whose love we went around the mountains of Ararat [Gen 8:4],",
+    "and to see her splendor our way was precipitous before us [Num 22:32],",
+    "for we desired all of you in general, and her in particular!",
+    "Say now, O crown of my head [Lam 5:16],",
+    "my chariot and my horsemen [2 Kings 2:12],",
+    "the diadem of Israel and my holy one,",
+    "tall as the cedars of God [Ps 80:11] and the choicest of my cypresses [Isa 37:24],",
+    "my nectar and my honeycomb and my honey [Song 5:1],",
+    "the comforter who restores my soul [Lam 1:16]:",
+    "When will Fortune restore",
+    "the robbery that it robbed [Lev 5:23]?",
+    "Can this iniquity be expiated for it [Isa 22:14] with yarn from Uzal [Ezek 27:19], ⚠11",
+    "and with a three-year-old ram, and a turtledove, and a young pigeon [Gen 15:9]?",
+    "I went around so many mountains,",
+    "and the ruins of Abarim [Num 33:44],",
+    "and the dens of lions and the mountains of leopards [Song 4:8],",
+    "a land of thick darkness, without any order [Job 10:22],",
+    "to see your glorious face,",
+    "and to graze in the gardens of your friendship,",
+    "and to gather the lilies [Song 6:2] of your love.",
+    "I longed for you, I coveted you,",
+    "I sought you—but I did not find you [Song 3:1]!",
+    "We said: Surely you will come out [2 Kings 5:11] to meet us,",
+    "and there we shall renew the kingdom [1 Sam 11:14] of our desire,",
+    "and you will draw up the drops [Job 36:27] of our hardships,",
+    "and wave your hand over the place and cure the one who has met with evil [2 Kings 5:11], ⚠12",
+    "and we shall cause to pass into the covenant [Deut 29:11] of desire and into your oath",
+    "young stags and gazelles who have recognized your excellence.",
+    "How greatly has Time sinned that it showed us such a thing!",
+    "When will it cause us to pass a second time through Fabriano?",
+    "When shall I see the splendor of the wife of your bosom?",
+    "When will your lightnings give light to me [Ps 97:4]?",
+    "When shall I hear the voice of your thunder",
+    "in the whirlwind [Ps 77:19] of eloquence? ⚠13",
+    "When shall I see your beloved, who is the glory of all lands [Ezek 20:6]?",
+    "When will the electrum-gleams of her radiance shine upon my face?",
+    "When will the pleasantness of your proverbs put my sorrows to flight?",
+    "When shall I bind the pearls of your words around my neck [Prov 6:21]?",
+    "If not now—when [m. Avot 1:14]?",
+    "Had we seen your glorious form",
+    "and not seen the splendor of the lady,",
+    "it would have been enough for us!",
+    "Indeed, glory was taken from the house of our life,",
+    "and we stripped ourselves of our ornaments [Exod 33:6]",
+    "when both of you were hidden from our eyes.",
+    "Where is the confidence in which we trusted [2 Kings 18:19]?",
+    "We thought to found your love as a sure foundation [Isa 28:16]—and we daubed it with whitewash [Ezek 13:10]!",
+    "All this has come upon us—yet we have not forgotten [Ps 44:18] your love,",
+    "and even though we are journeying on [Num 10:29]",
+    "and have been driven away like a hunted gazelle [Isa 13:14],",
+    "and with the blood of our tears we drench the lands,",
+    "we still hope to gaze upon your pleasantness [Ps 27:4]."
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "prose",
+   "en": [
+    "And from God, who is near to all who call upon Him [Ps 145:18], who is a help to all His creatures,",
+    "we ask that He give you a diadem of joys,",
+    "and that you merit the goodness which He has laid up for those who fear Him [Ps 31:20],",
+    "and the lovingkindness which He has extended [Ps 36:11] to His prophets,",
+    "and the eternity which He has allotted to His angels and His hosts;",
+    "according to the soul of him who inclines toward you, O diadem of days,",
+    "peace like a river [Isa 66:12]",
+    "and blessings like the sand of the seas [Gen 32:13]:",
+    "Immanuel, son of the honored Rabbi Solomon, the memory of the righteous is for a blessing [Prov 10:7],",
+    "who is not slothful to greet you in peace,",
+    "who seeks your welfare [Esth 10:3] and prays for your good;",
+    "and you shall rejoice in the Lord and glory in the Holy One of Israel [Isa 41:16]. And the Prince said to me: By your life! You desired them with a mighty desire,",
+    "and in truth they were a seal upon your heart [Song 8:6].",
+    "And now, let me know how you are now in their love? And I answered and said: Behold, I am in desire for the man as at the first,",
+    "and his old love",
+    "shall not be quenched night or day; its smoke shall go up forever [Isa 34:10],",
+    "and the bands of his desire come into my heart at the coming in of the year [2 Kings 13:20].",
+    "Indeed, for the wife of his bosom my heart melted and became as water [Josh 7:5],",
+    "for the angels of heaven took her from us,",
+    "and her pure soul",
+    "is in the bosom of Abraham and Sarah. And the Prince said: Did you compose elegies upon the passing of the lady?"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! My hands were steady [Exod 17:12] to speak of her,",
+    "for her parting shot its arrows into my heart;",
+    "however, I did not know of her passing for about a time, times, and a half [Dan 7:25], ⚠14",
+    "and it was hard for me to stir up the old, long-standing mourning [Lev 26:10],",
+    "for had it not been for this, I would have made its smoke go up like the smoke of a kiln [Exod 19:18];",
+    "so I commended her into the hand of her Creator and said: A bountiful soul shall be enriched [Prov 11:25]."
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: I thought that you had never eulogized a woman at all."
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! I eulogized a holy woman",
+    "whose husband and sons were far from her,",
+    "and I composed elegies in the name of her husband and in the name of her sons, and the words are ancient [1 Chr 4:22]. ⚠15"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: By your life! Write them down for me as a memorial [Exod 17:14],",
+    "so that a later generation may know them [Ps 78:6]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "מי מריבה",
+   "note": "Literally 'waters of strife' or 'waters of contention'."
+  },
+  "2": {
+   "he": "עד חובה",
+   "note": "In Gen 14:15 a place name, Hobah; here also 'unto guilt' or 'unto ruin/debt'."
+  },
+  "3": {
+   "he": "מרה",
+   "note": "Meaning 'bitterness'."
+  },
+  "4": {
+   "he": "כוונים להעציבה",
+   "note": "In Jer 44:19 כונים להצבה means 'cakes to portray her'; Immanuel repoints and plays on כוונים ('intentions') and להעציבה ('to grieve her')."
+  },
+  "5": {
+   "he": "והחליד הזמן הסכין בין סימן לסימן",
+   "note": "A talmudic term for a flawed ritual slaughter in which the knife burrows beneath the windpipe or gullet instead of cutting across them."
+  },
+  "6": {
+   "he": "אבל השטים ובית הישימות",
+   "note": "Place names in Num 33:49, understood literally here as 'mourning of madness/folly' and 'house of desolations'."
+  },
+  "7": {
+   "he": "ונושא הצנה",
+   "note": "In 1 Sam 17:7 'the shield-bearer'; צנה also means 'biting cold' (Prov 25:13), so 'the bearer of cold'."
+  },
+  "8": {
+   "he": "תודות",
+   "note": "In Neh 12:31 'thanksgiving choirs' or 'processions'; here also 'thanksgivings'."
+  },
+  "9": {
+   "he": "ופלך החשק",
+   "note": "פלך can mean 'spindle' (Prov 31:19) or 'district/province' (Neh 3:9)."
+  },
+  "10": {
+   "he": "מחנים",
+   "note": "Meaning 'two camps'."
+  },
+  "11": {
+   "he": "במאזל",
+   "note": "In Ezek 27:19 a place name (or 'spun yarn'); here perhaps taken as 'that which is gone/spent' (from אזל)."
+  },
+  "12": {
+   "he": "המצא רע",
+   "note": "A wordplay on המצורע ('the leper') in 2 Kings 5:11, read as המצא רע ('the one who has found evil')."
+  },
+  "13": {
+   "he": "בגלגל המליצות",
+   "note": "In Ps 77:19 גלגל means 'whirlwind' or 'wheel'; in medieval Hebrew also 'the celestial sphere'."
+  },
+  "14": {
+   "he": "מועד מועדים וחצי",
+   "note": "The Danielic phrase is used here to mean three and a half years (or seasons)."
+  },
+  "15": {
+   "he": "והדברים עתיקים",
+   "note": "In 1 Chr 4:22 'the records are ancient'; in medieval usage also 'the words are lofty/choice' or 'transcribed'."
+  }
+ }
+}

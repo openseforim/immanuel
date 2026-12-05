@@ -1,0 +1,418 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 94.3,
+ "cost": 0.150164,
+ "usage": {
+  "prompt_tokens": 11336,
+  "completion_tokens": 5241,
+  "total_tokens": 16577,
+  "cost": 0.150164,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.150164,
+   "upstream_inference_prompt_cost": 0.045344,
+   "upstream_inference_completions_cost": 0.10482
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  113,
+  144
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 113,
+   "kind": "prose",
+   "en": [
+    "And the thirty-first approached and said: Wine says: Had Samson drunk wine,",
+    "his might would not have let him sleep,",
+    "and he would have slain every nation and tongue [Isa 66:18]. And the thirty-second approached and said: Wine says: Nothing has ever pained me all my life long [Gen 48:15]",
+    "like my being inside a wineskin, because it does not befit my honor,",
+    "and therefore I tear it apart as one tears a kid [Judg 14:6]."
+   ]
+  },
+  {
+   "b": 114,
+   "kind": "prose",
+   "en": [
+    "And the thirty-third approached and said: Wine says: The teeth of young lions [Job 4:10] do not terrify me",
+    "as wineskins, cracked and bound up [Josh 9:4], terrify me,",
+    "when the waters that bring the curse enter into me for bitterness [Num 5:24]."
+   ]
+  },
+  {
+   "b": 115,
+   "kind": "prose",
+   "en": [
+    "And the thirty-fourth approached and said: Wine says: All my salvation and all my desire [2 Sam 23:5]",
+    "is when, confined in a pure glass cup, the dwelling of my resting place,",
+    "for then I shoot at a hairbreadth and my arrow does not miss [Judg 20:16]. And the thirty-fifth approached and said: Wine says: Rightly do men call out before me, 'Bow the knee!' [Gen 41:43]",
+    "And who is it that would compare [Isa 40:18] water to my rank,",
+    "when it causes the belly to swell and the thigh to fall away [Num 5:22]? And the thirty-sixth approached and said: Wine says: They say of me that I lead the upright astray into an evil way [Prov 28:10],",
+    "and through me they grow proud and mount up with wings like eagles [Isa 40:31],",
+    "yet they have forgotten that water brings down bridges."
+   ]
+  },
+  {
+   "b": 116,
+   "kind": "prose",
+   "en": [
+    "And the thirty-seventh approached and said: Wine says: When I am in a glass cup—happy am I!",
+    "For in it my front and my back are seen,",
+    "and I do not fear lest they see in me some unseemly thing and turn back from following me [Deut 23:15]."
+   ]
+  },
+  {
+   "b": 117,
+   "kind": "prose",
+   "en": [
+    "And the thirty-eighth approached and said: Wine says: Water makes me leap like a locust [Job 39:20],",
+    "for a little of it extinguishes my light,",
+    "and one sinner destroys much good [Eccl 9:18]. And the thirty-ninth approached and said: Wine says: My mother is a fruitful and branchy vine [Ezek 19:10],",
+    "and her breasts are clusters of henna [Song 1:14, 7:8], and her cup runs over [Ps 23:5],",
+    "and she also flows with milk and honey, and this is her fruit [Num 13:27]."
+   ]
+  },
+  {
+   "b": 118,
+   "kind": "prose",
+   "en": [
+    "And the fortieth approached and said: Wine says: When a discerning man drinks me, I keep silent;",
+    "and when the fool drinks me, he shall have his fill of poverty [Prov 28:19];",
+    "like a serpent it bites, and like a viper it stings [Prov 23:32]."
+   ]
+  },
+  {
+   "b": 119,
+   "kind": "prose",
+   "en": [
+    "And the forty-first approached and said: Wine says: When the fool gets drunk, he says, 'The serpent beguiled me' [Gen 3:13];",
+    "and when he says that in my wickedness he vomited me out,",
+    "I say, 'Your own mouth condemns you, and not I' [Job 15:6]. And the forty-second approached and said: Wine says: Had the wild beasts and the cattle drunk me,",
+    "they would have left none of me upon the face of the earth,",
+    "and the fair virgins and the young men would faint for thirst [Amos 8:13]."
+   ]
+  },
+  {
+   "b": 120,
+   "kind": "prose",
+   "en": [
+    "And the forty-third approached and said: Wine says: When the gazelles taste delicious wine,",
+    "the barrels are filled and we smash the jugs [Judg 7:19], ⚠1",
+    "and the flocks bear streaked, speckled, and spotted young [Gen 30:39]."
+   ]
+  },
+  {
+   "b": 121,
+   "kind": "prose",
+   "en": [
+    "And the forty-fourth approached and said: Wine says: Whoever has not seen the gazelle drunk,",
+    "and sought out by the hand of the lovers, ⚠2",
+    "has never seen fire in tow. And the forty-fifth approached and said: Wine says: The lovers come to see the lips of the gazelle grow red like crimson [Isa 1:18]",
+    "when she swallows me,",
+    "and they do not come to see the holy things for even a moment [Num 4:20]."
+   ]
+  },
+  {
+   "b": 122,
+   "kind": "prose",
+   "en": [
+    "And the forty-sixth approached and said: Wine says: Had the gazelles not filled their sacks [Gen 42:25] with me,",
+    "they would not have drawn out the breast [Lam 4:3] or nursed their beloveds,",
+    "for so are the days of their beautification fulfilled [Esth 2:12]."
+   ]
+  },
+  {
+   "b": 123,
+   "kind": "prose",
+   "en": [
+    "And the forty-seventh approached and said: Wine says: Before me dismay dances [Job 41:14],",
+    "and without me the female would not give to her lovers",
+    "the shoulder, the two cheeks, and the maw [Deut 18:3]. ⚠3 And the forty-eighth approached and said: Wine says: I am radiant and ruddy, preeminent above ten thousand [Song 5:10],",
+    "and those that make the land a desolation and a waste",
+    "are the waters of Meribah [Num 20:13]. ⚠4"
+   ]
+  },
+  {
+   "b": 124,
+   "kind": "prose",
+   "en": [
+    "And the forty-ninth approached and said: Wine says: I have nothing in my world like going out from the prison [Isa 42:7] of the barrels,",
+    "and being kissed by the mouth of the gazelles,",
+    "and going down smoothly [Song 7:10] in the throat of the doves of the valleys [Ezek 7:16]."
+   ]
+  },
+  {
+   "b": 125,
+   "kind": "prose",
+   "en": [
+    "And the fiftieth approached and said: Wine says: I have nothing in my world like my being in a lordly bowl [Judg 5:25] in the hand of a loving woman,",
+    "with her lovers around her while she leans upon them [Song 8:5];",
+    "they bring vessels to her, and she pours out [2 Kings 4:5]."
+   ]
+  },
+  {
+   "b": 126,
+   "kind": "prose",
+   "en": [
+    "And the fifty-first approached and said: Wine says: The plowers plowed upon my back; they made their furrows long [Ps 129:3];",
+    "yet without the flame of a sword or the flash of a spear [Nah 3:3],",
+    "I have turned their heart backward [1 Kings 18:37]."
+   ]
+  },
+  {
+   "b": 127,
+   "kind": "prose",
+   "en": [
+    "And the fifty-second approached and said: Wine says: When there is trickling water [Ezek 47:2] in the house of the graceful doe [Prov 5:19],",
+    "the eyes of her lover are weeping;",
+    "but with me—she looks forth from the windows, she peers through the lattices [Song 2:9]."
+   ]
+  },
+  {
+   "b": 128,
+   "kind": "prose",
+   "en": [
+    "And the fifty-third approached and said: Wine says: When we were inside the wineskins, we wore sackcloth,",
+    "and we called to God out of the depths [Ps 130:1],",
+    "for in them we pine away [Ezek 33:10]."
+   ]
+  },
+  {
+   "b": 129,
+   "kind": "prose",
+   "en": [
+    "And the fifty-fourth approached and said: Wine says: Who would not fear a tempest of mighty waters [Isa 28:2]?",
+    "Behold, all the horses of Pharaoh [Exod 15:19] and his mighty horsemen",
+    "sank like lead in the mighty waters [Exod 15:10]."
+   ]
+  },
+  {
+   "b": 130,
+   "kind": "prose",
+   "en": [
+    "And the fifty-fifth approached and said: Wine says: If I set my eyes upon [Prov 23:5] the gazelle,",
+    "and do not drip my heavens [Deut 33:28] upon her,",
+    "she does not uncover the veil from upon her face. And the fifty-sixth approached and said: Wine says: I see the gazelles at the time the lover makes them drunk:",
+    "he is silent while they cackle [b. Berakhot 56a], ⚠5",
+    "'There is no judgment, and there is no judge, and there is no other world!'"
+   ]
+  },
+  {
+   "b": 131,
+   "kind": "prose",
+   "en": [
+    "And the fifty-seventh approached and said: Wine says: Forgotten are Zibeon,",
+    "and Samson, and Gideon,",
+    "and Sebam, and Nebo, and Beon [Num 32:3], and the inhabitants of Gibeon [Josh 9:3],",
+    "while my counselors and my lords seek me out [Dan 4:33]. And the fifty-eighth approached and said: Wine says: Wine is good to those who wait for it [Lam 3:25];",
+    "I provide the lover with all his desires [Ps 140:9];",
+    "he who separates from me is like one who separates from his life. And the fifty-ninth approached and said: Wine says: One should not wonder if the lovers honor me,",
+    "and acknowledge me as head and prince over them;",
+    "as I live, had they known me, they would have worshiped me! And the sixtieth approached and said: Wine says: The daughters of men would not have pitched their camp",
+    "in the houses of the lovers and in their chambers,",
+    "were it not that I am the intermediary between them [Gen 42:23]. And the sixty-first approached and said: Wine says: Were my mouth not like a hundred witnesses,",
+    "the gazelle would not have said, 'Behold, my mandrakes [Song 7:14] are ready:",
+    "eat, friends; drink and be drunk, beloveds!' [Song 5:1] And the sixty-second approached and said: Wine says: The sages of the Torah who smelled me—",
+    "their light and their truth, they lead me [Ps 43:3],",
+    "in their saying: 'Wine and fragrant spices have made me wise' [b. Yoma 76b]. And the sixty-third approached and said: Wine says: Good wine—the man who smells it",
+    "will forget the balsam that comes from Jericho,",
+    "and by its light he will forget the light of his sun and his moon. And the sixty-fourth approached and said: Wine says: Men mix me with water, though their company is not pleasing to me,",
+    "for thus I have received from the mouth of a master:",
+    "'And do not mingle with those who change' [Prov 24:21]. ⚠6"
+   ]
+  },
+  {
+   "b": 132,
+   "kind": "prose",
+   "en": [
+    "And the sixty-fifth approached and said: Wine says: Behold, I rule with God and am faithful with the holy ones [Hos 12:1],",
+    "and the fire of my amber flashes continually amidst the hail [Ezek 1:4, Exod 9:24];",
+    "and if they mix me with water, they will find me separated from it."
+   ]
+  },
+  {
+   "b": 133,
+   "kind": "prose",
+   "en": [
+    "And the sixty-sixth approached and said: Wine says: To the disgrace of water, they make their canopy in earthen vessels,",
+    "for when vessels of glass are their quiver,",
+    "their nakedness is uncovered, yea, their shame is seen [Isa 47:3]."
+   ]
+  },
+  {
+   "b": 134,
+   "kind": "prose",
+   "en": [
+    "And the sixty-seventh approached and said: Wine says: Because of the disgrace of water, they go upon their belly [Gen 3:14],",
+    "and are drawn from above to below;",
+    "whereas with me—they were buried and came back, and they walk from the holy place [Eccl 8:10]. ⚠7 And the sixty-eighth approached and said: Wine says: When I mention to water the matter of the frogs,",
+    "the offspring of evildoers [Isa 1:4] say to me:",
+    "'Have you forgotten, And you shall tread down the wicked [Mal 3:21]?' ⚠8 And the sixty-ninth approached and said: Wine says: How should I not avenge myself on the vile drunkards,",
+    "when every winepress is full of the holy fruit for praise [Lev 19:24],",
+    "yet the foot tramples it, the feet of the poor, the steps of the needy [Isa 26:6]?"
+   ]
+  },
+  {
+   "b": 135,
+   "kind": "prose",
+   "en": [
+    "And the seventieth approached and said: Wine says: There is nothing so good as seeing the drunkards thrust with side and with shoulder [Ezek 34:21],",
+    "and sweep through like whirlwinds in the south [Isa 21:1],",
+    "and pursue my words like the whirlwind [Ps 83:16]. And the seventy-first approached and said: Wine says: Whenever I remember the treading of men upon me,",
+    "I mourn as for a firstborn [Zech 12:10];",
+    "and were it not for this, I would never have made a man drunk."
+   ]
+  },
+  {
+   "b": 136,
+   "kind": "prose",
+   "en": [
+    "And the seventy-second approached and said: Wine says: Rejoice on Purim, and cease from any matter of sorrow,",
+    "and set me above your chief joy [Ps 137:6]:",
+    "drink, and be drunk, and vomit, and fall [Jer 25:27]! And the seventy-third approached and said: Wine says: I am no prophet, nor am I a prophet's son [Amos 7:14] prophesying,",
+    "yet thus have I received a tradition from my grandfather's house [b. Pesahim 66a]:",
+    "that a man who does not drink wine has no share in the World to Come [m. Sanhedrin 10:1]."
+   ]
+  },
+  {
+   "b": 137,
+   "kind": "prose",
+   "en": [
+    "And the seventy-fourth approached and said: Wine says: For the iniquity of those who tread the winepresses with their feet,",
+    "and pour the blood of grapes [Gen 49:11] into their insides to drink,",
+    "those who were brought up in scarlet have embraced ash heaps [Lam 4:5]."
+   ]
+  },
+  {
+   "b": 138,
+   "kind": "prose",
+   "en": [
+    "And the seventy-fifth approached and said: Wine says: For the iniquity of the wayward men",
+    "who hang the grapes upon the tree, although there is no violence in their hands [Isa 53:9],",
+    "day by day I bring about the hanging of the thieves."
+   ]
+  },
+  {
+   "b": 139,
+   "kind": "prose",
+   "en": [
+    "And the seventy-sixth approached and said: Wine says: I have wondered and I shall wonder all my days:",
+    "why do men hang my ancestors upon the tree?",
+    "Let them tell me what they stole from them, and when! And the seventy-seventh approached and said: Wine says: Why have I seen the blood of the grapes drained out on the wall [Lev 1:15] of the winepress,",
+    "and as for the one of them that was hung—was he found among the thieves?",
+    "Who is there that spoke and it came to pass, when the Lord had not commanded it [Lam 3:37]?"
+   ]
+  },
+  {
+   "b": 140,
+   "kind": "prose",
+   "en": [
+    "And the seventy-eighth approached and said: Wine says: If men hang the clusters,",
+    "I have made their mothers bereaved,",
+    "and as for their little ones, like the vine, I turn back my hand like a grape-gatherer upon the shoots [Jer 6:9]. ⚠9"
+   ]
+  },
+  {
+   "b": 141,
+   "kind": "prose",
+   "en": [
+    "And the seventy-ninth approached and said: Wine says: In my presence is fullness of joys [Ps 16:11],",
+    "and from before me sorrow and sighing flee [Isa 35:10],",
+    "and when the birds drink me, they learn to speak eloquently [Isa 32:4]. And the eightieth approached and said: Wine says: If I should stand by for a day or two [Exod 21:21],",
+    "and not set right what water has made crooked [Eccl 7:13],",
+    "all flesh that is under the heavens would perish [Job 34:15]. And it came to pass, when I had finished the aforementioned proverbs,",
+    "I said to the prefects and the nobles [Neh 4:8]:",
+    "Behold, you have heard the words of the eighty elders,",
+    "according to what our ancient fathers recounted to us.",
+    "And when their pleasant words reached my ears,",
+    "their faces being faces of flames [Isa 13:8],",
+    "I set them down, written upon the tablet of my heart [Prov 3:3],",
+    "and forever hewn in the rock [Job 19:24] of my mind,",
+    "so that they might endure for many days [Jer 32:14].",
+    "And I included their themes in a delightful poem,",
+    "at which everyone who comes to it stands still [2 Sam 20:12];",
+    "I gathered it from the pearls of the sayings,",
+    "and laid its foundations with sapphires [Isa 54:11].",
+    "And behold the poem which I composed upon the epigrams of the elders,",
+    "and which Imarked out with the compass [Isa 44:13] of my mind,",
+    "when I passed over their fair neck [Hos 10:11]:"
+   ]
+  },
+  {
+   "b": 142,
+   "kind": "verse",
+   "en": [
+    "Wine says: I have girded on strength [Ps 93:1];",
+    "to corpses I have restored the soul."
+   ]
+  },
+  {
+   "b": 143,
+   "kind": "verse",
+   "en": [
+    "One should not wonder if to me bows",
+    "every knee [Isa 45:23] of this people I have formed [Isa 43:21],"
+   ]
+  },
+  {
+   "b": 144,
+   "kind": "verse",
+   "en": [
+    "For many I redeem from death [Hos 13:14],",
+    "and the days of many I have likewise shortened [Ps 89:46]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "תמלאנה החביות ונפוץ הכדים",
+   "note": "Also an erotic double entendre on bellies swelling with pregnancy and breaking the hymen."
+  },
+  "2": {
+   "he": "בקרת",
+   "note": "Literally 'an inquiry' or 'visitation' (from Lev 19:20), here used in the sense of being sought out or fondled by lovers."
+  },
+  "3": {
+   "he": "הזרוע והלחיים והקבה",
+   "note": "The priestly portions of a sacrifice in Deut 18:3, used here for the woman's embrace, cheeks, and belly/womb."
+  },
+  "4": {
+   "he": "מי מריבה",
+   "note": "Punning on the literal sense, 'waters of strife'."
+  },
+  "5": {
+   "he": "מקררן",
+   "note": "In b. Berakhot 56a, cackling or crowing; also suggests dancing or making a ruckus."
+  },
+  "6": {
+   "he": "עם שונים אל תתערב",
+   "note": "Punning on תתערב ('mingle' and 'be mixed') and שונים ('those who change' and 'those who are different in nature')."
+  },
+  "7": {
+   "he": "קבורים ובאו וממקום קדוש יהלכו",
+   "note": "Grapes are buried in the vat or cellar and emerge as wine used for sanctification (Kiddush) in the synagogue."
+  },
+  "8": {
+   "he": "ועסותם רשעים",
+   "note": "Water retorts that wine is trodden underfoot like the wicked in Mal 3:21 (from עסיס, sweet wine/must)."
+  },
+  "9": {
+   "he": "ועולליהם כגפן",
+   "note": "Play on עוללים ('little ones, children') and עוללות ('gleanings of grapes')."
+  }
+ }
+}

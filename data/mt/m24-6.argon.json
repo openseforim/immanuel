@@ -1,0 +1,216 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 59.8,
+ "cost": 0.115908,
+ "usage": {
+  "prompt_tokens": 7837,
+  "completion_tokens": 4228,
+  "total_tokens": 12065,
+  "cost": 0.115908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.115908,
+   "upstream_inference_prompt_cost": 0.031348,
+   "upstream_inference_completions_cost": 0.08456
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  28,
+  31
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 28,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Take for yourself, O Prince, the choice treasure of joyous letters",
+    "and the blossom of rhetorical compositions, and it is this:",
+    "I composed it when the members of the community of Rome took a vote and decided [b. Shabbat 13b]",
+    "and bound a bond [Num 30:3] and decreed a thing [Job 22:28]",
+    "upon all their brethren who are scattered from their flocks,",
+    "to pay the tax into the hand of some of their brethren who sojourn with them",
+    "by a fixed time handed over to them,",
+    "and if not—they should be separated from their brethren [Ezra 10:8].",
+    "And they did not distinguish between those lacking everything [Deut 28:48] and those whose houses are full of all good things [Deut 6:11],",
+    "and between Ahira and Ahitub. ⚠1 And this is the forceful letter",
+    "which is gathered from the pearls of sayings:"
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "While Time was fighting against us a war ofshaking [Isa 30:32],",
+    "and his breath was like an overflowing stream that reaches up to the neck, to sift the nations with a sieve of destruction [Isa 30:28],",
+    "and he laid the vine of wealth to waste and its fig tree to splinters [Joel 1:7],",
+    "and it was chased like chaff of the mountains before the wind and like tumbleweed before a storm [Isa 17:13]—",
+    "we looked, and behold, a flying scroll [Zech 5:1],",
+    "pure as the sun and looking forth like the dawn [Song 6:10];",
+    "its fruit is for food and its leaf for healing [Ezek 47:12],",
+    "and to know about it our soul longed [Ps 84:3].",
+    "And she hastened and removed her veil from upon her face,",
+    "and behold, there was an outstretched hand and a drawn sword [Josh 5:13],",
+    "and a flame of fire [Exod 3:2], and a scant ephah that is abominable [Mic 6:10].",
+    "And when we asked: Where are they taking the ephah [Zech 5:10]?",
+    "And who gave our enemies to the ban and Israel to reviling [Isa 43:28]?",
+    "They said: 'This is the curse that goes forth [Zech 5:3] and pursues",
+    "the sons of Hakkoz [Ezra 2:61], the sons of Asnah [Ezra 2:50], the sons of Hatipha [Ezra 2:54], ⚠2",
+    "the godless congregation [Job 15:34],",
+    "because she committed adultery [Jer 3:8],",
+    "and transgressed laws and violated a statute [Isa 24:5],",
+    "and separated herself from the congregation of the Lord, which jeopardized its life to the death [Judg 5:18].",
+    "The congregation of the Lord was fruitful and full of branches [Ezek 19:10],",
+    "and now the secession of the rebels has stripped it bare [Joel 1:7].",
+    "This one stands in the breach [Ps 106:23] for our people and for the cities of our God [2 Sam 10:12]—and that one in the desire of her soul gasps for wind [Jer 2:24];",
+    "this one is sick over a breach [Amos 6:6] that cannot be healed—and that one pursues the stubbornness of her heart [Jer 23:17];",
+    "this one pours gold from the bag and weighs silver in the scale [Isa 46:6]—and that one day by day has a surplus;",
+    "this one flaps her wings on high [Job 39:18]—and that one, in the distress of the community, her soul faints [Ps 107:5].",
+    "And therefore the voice of the rebuke of the community will wind them up in a winding [Isa 22:18]",
+    "and hunt them to overthrow [Ps 140:12],",
+    "and because of this the decree is urgent [Dan 2:15].' And we, the members of the community of Ancona, whose soul stands at the threshold [Ps 84:11] of the house of your love,",
+    "were astonished with great astonishment [Isa 29:14], knowing that a destruction is determined, overflowing with righteousness [Isa 10:22];",
+    "and we said: How have the teachers of the pure word of the Lord [Ps 12:7] not distinguished",
+    "between the stork and the heron [Lev 11:19]? ⚠3",
+    "And between holy flesh [Hag 2:12] and torn flesh [Exod 22:30]?",
+    "And between those who tremble at the word of the Lord [Isa 66:5]—and Ishbi-benob, who is of the descendants of the giant [2 Sam 21:16]?",
+    "And between the nobles of the children of Israel [Exod 24:11]—and the young camels of Midian and Ephah [Isa 60:6]?",
+    "And between those liable to lashes—and those liable to burning?",
+    "And between the guilt-offering of a Nazirite, the guilt-offering of a leper, and a suspended guilt-offering—and the guilt-offering of a designated bondmaid [Lev 19:20, m. Zevahim 5:5]?",
+    "And between her who kneads and shapes and glazes and bakes",
+    "and her who plucks saltwort upon the bushes [Job 30:4]?",
+    "And between a sponge and a funnel—and a strainer and a sieve [m. Avot 5:15]?",
+    "And between the peg that is driven into a sure place [Isa 22:23]—and that which the torrent Kishon swept away [Judg 5:21]?",
+    "And between those who put far away the evil day [Amos 6:3]—and those whom burning heat seizes [Ps 119:53] from the shaking of the hand [Isa 19:16] of the community?",
+    "And between the sons of Parosh [Ezra 2:3] and the sons of Jorah [Ezra 2:18]—and the men of Netophah [Ezra 2:22]? ⚠4",
+    "And between her upon whom the heavens have been overturned—and her whose flock brings forth thousands [Ps 144:13]",
+    "and who trusts in the beauty [Ezek 16:15] of her body?",
+    "And between her who goes upon the belly [Lev 11:42]—and her who walks with an upright stature [Lev 26:13]?",
+    "And between her who goes out with timbrels and with dances [Exod 15:20]—and her who beats upon her heart [Nah 2:8]?",
+    "And between a wild myrtle [b. Sukkah 32b]—and the myrtles that are in the glen [Zech 1:8], and between a willow—and a poplar [b. Sukkah 34a]?",
+    "And between Aher, who cut the shoots [b. Hagigah 14b]—and Avdimi bar Tahlifa?",
+    "And between her who hews out a dwelling for herself in the rock [Isa 22:16]—and her who did not stand, because the Lord thrust her down [Jer 46:15]?",
+    "And between her whose feet carry her afar to sojourn [Isa 23:7]—and those to whom treading happened for vintage?",
+    "And between those whose spoil was gathered as the gathering of the caterpillar [Isa 33:4]—and those whose loads are heavy, a burden to the weary beast [Isa 46:1]?",
+    "And between him to whom they give an omer per head [Exod 16:16]—and him who has a split in the head, and it is bound up in its great thickness and in its great circumference, ⚠5",
+    "and a skull floating upon the face of the water [m. Avot 2:6]?",
+    "And between a belly that is a heap of wheat [Song 7:3]—and a belly that was torn open so that three palm-branches could stand in it with room to spare in the mat?",
+    "And between those who spring up among the grass [Isa 44:4]—and those whose grains have rotted under their clods [Joel 1:17]?",
+    "And between her who has grown fat and sleek [Jer 5:28]—and her whose temple the tent-peg of poverty has pierced [Judg 5:26]?",
+    "If you do not know, O fair one [Song 1:8],",
+    "that the earth is polluted under its inhabitants [Isa 24:5],",
+    "and the hand of the nations is harsh upon us,",
+    "and the nation of Esau is angry with us",
+    "and has filled its belly with my delicacies [Jer 51:34], we do not know what will be in its end!",
+    "We have become like the grass on the housetops and blasted corn [2 Kings 19:26],",
+    "and there is no stove that is not capped with ashes and swept out [m. Shabbat 3:1].",
+    "And you have already taught us, our masters, that the commandment of redemption precedes the commandment of breaking the neck [b. Bekhorot 13a],",
+    "and all the more so for one whose field has been swept away [m. Ketubot 1:6],",
+    "and adownpour of mighty waters has overflowed it [Isa 28:2]!",
+    "And our Rabbis, of blessed memory, distinguished between tooth and foot, and goring and pushing [b. Bava Kamma 2b],",
+    "and between hanging in the open air—and burning at the bolt [b. Yoma 44b],",
+    "and between her house—and her courtyard and her enclosure [b. Gittin 77b],",
+    "and between whether the eye of the needle is inward or the eye is outward [b. Shabbat 97a]; ⚠6",
+    "and the Torah obligated sheep and cattle to ritual slaughter—while for fish, mere gathering suffices for them [b. Hullin 27b]!",
+    "And we said one to another: Come, let us make bricks and burn them thoroughly [Gen 11:3],",
+    "and let us build the city of love, a delight to the eyes [Gen 3:6],",
+    "and a tower—and its top [Gen 11:4] in the highest heavens of brotherhood,",
+    "and let us make a name for ourselves, lest we be scattered [Gen 11:4] and become a spectacle [Nah 3:6];",
+    "perhaps there is hope [Lam 3:29]!",
+    "And let us deal wisely with the division, lest it multiply [Exod 1:10],",
+    "and the fire of jealousy burn with none to quench it [Jer 4:4].",
+    "And wherewith shall there be light and gladness and joy for the Jews [Esth 8:16],",
+    "if not when the whole earth is of one language and of common words [Gen 11:1]?",
+    "And therefore, our honored teachers and masters,",
+    "the cornerstones of the community of Rome, who stand over the appointed charges,",
+    "who bear the yoke of its burden [Isa 9:3]:",
+    "Take each man the censer [Num 16:17] of his intellect,",
+    "and put in them the fire of love and humility,",
+    "and place upon them the incense [Num 16:17] of brotherhood,",
+    "and carry it quickly to the congregation [Num 17:11],",
+    "lest the wrath of the rebellious congregation go forth",
+    "and the plague of separation begin [Num 17:11]!",
+    "And by this the iniquity of the rebels shall be atoned for, and this is all the fruit of removing their sin [Isa 27:9], when you say:",
+    "Return, to those who have deepened their revolt [Isa 31:6], and when you give a hand to those who have gone far from you;",
+    "and thus they will bring their neck into the service [Jer 27:11] of the community, and this shall be peace [Mic 5:4], etc."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "And may God, the Cause of Causes,",
+    "who is majestic in holiness and awesome in praises [Exod 15:11],",
+    "and by whom actions are weighed [1 Sam 2:3],",
+    "the Primordial One, who has never ceased to be,",
+    "who tests hearts and minds [Ps 7:10]—",
+    "hear our voice from the lowest pit [Ps 88:7],",
+    "and grant us merit to reach the waters of the upper springs [Josh 15:19],",
+    "an abundance of sound wisdom,",
+    "as in the days of old and as in former years [Mal 3:4],",
+    "and restore the crown of our community to its former state [b. Yoma 69b],",
+    "and may the troops of joys come into the land this year [2 Kings 13:20],",
+    "and the ransomed of the Lord shall return, and come to Zion with singing [Isa 35:10]!",
+    "In your lives and in your days may it be confirmed,",
+    "and in the life of all the house of Israel, speedily and in a near time, and say, Amen!"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the splendid composition, whose beauty cannot be fathomed,",
+    "he had light and gladness and joy and honor [Esth 8:16].",
+    "And he said: This composition is the flower of all the compositions that you have let me hear!",
+    "Let me find favor in your eyes, for you have comforted me [Ruth 2:13];",
+    "in you a man finds all his desires,",
+    "and he who parts from you is as one who parts from his life.",
+    "I stayed with the Prince for days and years, while he delighted in my love [Prov 7:18],",
+    "and they seemed in his eyes but a few days because of his love for me [Gen 29:20].",
+    "Afterward God decreed a parting,",
+    "and I took the journey for myself as provision,",
+    "and I entrusted the Prince into the hand of the everlasting God [Gen 21:33],",
+    "and I went from him in peace [Gen 26:31]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "אחירע ובין אחיטוב",
+   "note": "Biblical names (Num 1:15; 1 Sam 14:3) used literally as 'brother of evil' (misfortune) and 'brother of good' (fortune)."
+  },
+  "2": {
+   "he": "בני הקוץ בני אסנה בני חצופה",
+   "note": "Returned exiles in Ezra 2, chosen for the literal senses of their names: 'sons of the thorn, sons of the bramble, sons of insolence' (reading חצופה for biblical חטיפא)."
+  },
+  "3": {
+   "he": "החסידה והאנפה",
+   "note": "Literally 'the pious woman and the angry woman' (from אנף 'to be angry')."
+  },
+  "4": {
+   "he": "בני פרעש ובני יורה לאנשי נטופה",
+   "note": "Names from Ezra 2 used for their literal senses: 'sons of a flea' and 'sons of a cauldron' versus 'men of dripping' (wealth/myrrh)."
+  },
+  "5": {
+   "he": "בקע בגלגלת",
+   "note": "Pun on Exod 38:26 ('a beka, a half-shekel, per head'): here 'a split/wound in the skull', contrasted both with the rich man ('an omer per head') and with a bandaged head or a rich turban."
+  },
+  "6": {
+   "he": "קופא",
+   "note": "From b. Shabbat 97a (throwing a needle where the eye faces inward or outward); also plays on קופה, 'money-box/chest', whether its contents go in or go out."
+  }
+ }
+}

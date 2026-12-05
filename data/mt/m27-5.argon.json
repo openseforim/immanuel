@@ -1,0 +1,297 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 49.1,
+ "cost": 0.091884,
+ "usage": {
+  "prompt_tokens": 6476,
+  "completion_tokens": 3299,
+  "total_tokens": 9775,
+  "cost": 0.091884,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.091884,
+   "upstream_inference_prompt_cost": 0.025904,
+   "upstream_inference_completions_cost": 0.06598
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  187,
+  208
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 187,
+   "kind": "prose",
+   "en": [
+    "And the seventeenth approached and said: My lord! There are in my city two beautiful sisters,",
+    "they lead the hearts of those who see them like captives [Isa 20:4].",
+    "The Pleiades and Orion before them are like women veiled [Song 1:7],",
+    "and the Bear and its train [Job 38:32] are like kites or vultures;",
+    "and the seven planets according to their kinds",
+    "are the seven maidens who were fit to be given to them [Esth 2:9],",
+    "and the daughters of grace, in comparison to them, are Cushite women.",
+    "Their neck is like the tower of David built in courses [Song 4:4],",
+    "and their tongue is a two-edged sword [Ps 149:6];",
+    "they surpass the imaginations of the heart [Ps 73:7],",
+    "and with a lip of scarlet [Song 4:3] and the hail of their teeth,",
+    "they rend hearts in two,",
+    "walking with outstretched neck and wanton eyes [Isa 3:16].",
+    "And every man who beholds their splendor",
+    "says: This is God's camp! [Gen 32:3]",
+    "And he calls the name of that place Mahanaim [Gen 32:3]. ⚠1",
+    "And since our soul is in distress like a woman bearing her first child [Jer 4:31] upon the birthstool [Exod 1:16],",
+    "one should not wonder if their husbands have Ashteroth-karnaim [Gen 14:5]. ⚠2",
+    "Now, scholar son of a scholar [b. Menahot 53a],",
+    "deck yourself with majesty and dignity [Job 40:10] and put on righteousness like a breastplate [Isa 59:17],",
+    "and compose about them a poem according to their beauty.",
+    "And I answered and said: By your life! The poem shall be perfect in its splendor,",
+    "and lovers shall walk by its light [Isa 60:3]. And I took up my discourse and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "verse",
+   "en": [
+    "O you who walk with wanton eyes [Isa 3:16],",
+    "who rend the heart of lovers in two,"
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "verse",
+   "en": [
+    "who make the soul of gazelles to be",
+    "in distress like a woman bearing her first child [Jer 4:31] upon the birthstool [Exod 1:16]!"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "verse",
+   "en": [
+    "I do not know with what you hunt the heart",
+    "of a lover: whether it is by the hail of teeth,"
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "verse",
+   "en": [
+    "or by delightful breasts [Isa 32:12], which drip myrrh [Song 5:5]",
+    "today, or whether it is by the earring of the ears?"
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "verse",
+   "en": [
+    "Who is it that would wonder, when we behold this,",
+    "if the Rephaim have Ashteroth-karnaim [Gen 14:5]? ⚠3"
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "verse",
+   "en": [
+    "May you be favorable to me, and every place where",
+    "I see your faces—I shall call: Mahanaim! [Gen 32:3]"
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "prose",
+   "en": [
+    "And the eighteenth approached and said: My lord! I have seen men of wickedness [Job 34:8]",
+    "drunk with the wine of error,",
+    "and scoffers who delight in scoffing [Prov 1:22];",
+    "and instead of their being acceptable before God [Exod 28:38],",
+    "behold, joy and gladness, slaying oxen and slaughtering sheep [Isa 22:13]!",
+    "And I wondered and was astounded [Hab 1:5] how they exchange an eternal and enduring good",
+    "for a perishing and lost good,",
+    "and everlasting joy [Isa 35:10] for a burning fire [Isa 65:5]!",
+    "And how good it is for a man that his righteousness endures forever [Ps 111:3]—",
+    "in the evening he divides the spoil and in the morning he devours the prey [Gen 49:27]—",
+    "rather than that his foot should slip and falter [Deut 32:35, Ps 26:1],",
+    "and in wrath he should march to the uttermost parts of the Pit [Isa 14:15]!",
+    "And now, what is there between a man's being in the sphere of Aravot",
+    "or his being destined for the edge of the swords?",
+    "I entreat before you, my lord,",
+    "to compose a poem upon this as seems good in your eyes. And I took up my discourse and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "verse",
+   "en": [
+    "How long will men of wickedness [Job 34:8] with the wine of error",
+    "be drunk, and scoffers delight in scoffing [Prov 1:22],"
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "verse",
+   "en": [
+    "having forgotten everlasting joy [Isa 35:10] and eternal gladness,",
+    "saying: Slay oxen and slaughter sheep [Isa 22:13]?"
+   ]
+  },
+  {
+   "b": 197,
+   "kind": "verse",
+   "en": [
+    "If they were wise [Deut 32:29]—then it would be well, and they would obtain",
+    "favor from [Prov 8:35] God their Redeemer [Ps 78:35]."
+   ]
+  },
+  {
+   "b": 198,
+   "kind": "verse",
+   "en": [
+    "How good and pleasant [Ps 133:1] to take refuge under the wing [Ruth 2:12]",
+    "of Him who rides upon Aravot [Ps 68:5], rather than to be an outsider!"
+   ]
+  },
+  {
+   "b": 199,
+   "kind": "prose",
+   "en": [
+    "And the nineteenth approached and said: My lord! I found written by one of the sages",
+    "among his pleasant morals,",
+    "that whoever gives of his wealth to another will be his master,",
+    "and if he has need of him, he will be lightly esteemed in his eyes,",
+    "and if he despairs in his heart of him [Eccl 2:20],",
+    "he will consider him like himself in his rank,",
+    "and if he honors him, he will be honored by him.",
+    "And I desired that you compose these words in a poem,",
+    "and crown them with glory and majesty [Ps 8:6].",
+    "And I answered and said: Here is the poem, take it,",
+    "and according to the subject there is nothing above it. And I took up my discourse and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 200,
+   "kind": "verse",
+   "en": [
+    "Give of your wealth to a man—and you will be",
+    "in his eyes his ruler or his master;"
+   ]
+  },
+  {
+   "b": 201,
+   "kind": "verse",
+   "en": [
+    "and make your heart despair [Eccl 2:20] of a man of your time—",
+    "and like him you will be considered before him;"
+   ]
+  },
+  {
+   "b": 202,
+   "kind": "verse",
+   "en": [
+    "and honor a man—and by him you will be honored,",
+    "and have need of a man, you will be lightly esteemed in his eyes."
+   ]
+  },
+  {
+   "b": 203,
+   "kind": "prose",
+   "en": [
+    "And the twentieth approached and said: My lord! I have a companion who is proud and lofty [Isa 2:12],",
+    "and his sins no man can count,",
+    "and I hated him because of them.",
+    "The fool is not ashamed, nor does he blush [Jer 6:15],",
+    "and it does not come into his heart [Jer 44:21] that he cannot hide himself [Deut 22:3],",
+    "and the Lord is a God of recompense [Jer 51:56]; according to the deeds, so He will repay [Isa 59:18].",
+    "And how does he not subdue the bridle of his desire,",
+    "and not remember, O driven vapor and dryubble [Job 13:25],",
+    "that the Lord reigns, He is robed in majesty [Ps 93:1]?",
+    "I desired to rebuke him with a forceful poem,",
+    "perhaps I may bring back his outcast;",
+    "and to you, O Prince, my hands are spread out [Exod 9:29]:",
+    "Arise, for the matter rests upon you to do! [Ezra 10:4]",
+    "And I arose and composed a poem according to the subject which he would choose,",
+    "and I said: Behold the poem that will put him to shame",
+    "and make him stand upon his error;",
+    "all his silver and his gold cannot equal it;",
+    "put out your hand and seize it by its tail! [Exod 4:4] And I took up my discourse and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 204,
+   "kind": "verse",
+   "en": [
+    "Shall a crushed and disgraced [Ps 74:21] mortal grow proud [Job 10:16] and be at peace [Job 9:4]—",
+    "when for good and for evil, recompense will be paid to him [Prov 12:14]—"
+   ]
+  },
+  {
+   "b": 205,
+   "kind": "verse",
+   "en": [
+    "and multiply his trespasses and the sins of his youth [Ps 25:7]",
+    "like the sand of the sea, and a book, in truth, could not contain them—"
+   ]
+  },
+  {
+   "b": 206,
+   "kind": "verse",
+   "en": [
+    "and forget Him who upholds the humble and makes the way",
+    "of the wicked crooked [Ps 146:9, Ps 147:6] and reigns forever [Ps 146:10]!"
+   ]
+  },
+  {
+   "b": 207,
+   "kind": "prose",
+   "en": [
+    "And the man rejoiced and ceased from his raging [Jonah 1:15],",
+    "and he put out his hand and took hold of it, and it became a staff in his palm [Exod 4:4]."
+   ]
+  },
+  {
+   "b": 208,
+   "kind": "prose",
+   "en": [
+    "And it came to pass when all the men had finished asking [Josh 4:1], each man his request,",
+    "and every one of them had found balm for his sickness,",
+    "they gave thanks and blessed the One God who has no second [Eccl 4:8],",
+    "and they said to me: You have saved our lives; let us find favor in the eyes of my lord, [Gen 47:25]",
+    "and the kindness that you have done with us—no man has estimated or known it,",
+    "and we and our lands will be servants to Pharaoh [Gen 47:25, Gen 47:19].",
+    "Happy is the Prince who chose you for his inheritance [Ps 33:12] and his portion [Deut 32:9],",
+    "and happy is the people for whom it is so! [Ps 144:15]",
+    "And they went joyful and glad of heart, each man to his tent [1 Kings 8:66]. And the Prince said: Truly you have satisfied the soul of the men in parched places [Isa 58:11],",
+    "inasmuch as in the matter of the poems you have spoken clearly [Isa 32:4],",
+    "and with length of days [Ps 91:16] and fullness of joys [Ps 16:11]",
+    "may the Lord, the God of the spirits [Num 27:16], remember you."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "מחנים",
+   "note": "Literally 'two camps', referring here to the two sisters."
+  },
+  "2": {
+   "he": "עשתרות קרנים",
+   "note": "In Gen 14:5 the name of a city; here a pun on קרנים ('horns'), the cuckold's horns."
+  },
+  "3": {
+   "he": "לרפאים עשתרות קרנים",
+   "note": "In Gen 14:5 Chedorlaomer smote the Rephaim in Ashteroth-karnaim; here 'Rephaim' ('shades, weaklings') refers to the husbands, and 'Ashteroth-karnaim' to the cuckold's horns."
+  }
+ }
+}

@@ -1,0 +1,398 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 107.3,
+ "cost": 0.157224,
+ "usage": {
+  "prompt_tokens": 11141,
+  "completion_tokens": 5633,
+  "total_tokens": 16774,
+  "cost": 0.157224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.157224,
+   "upstream_inference_prompt_cost": 0.044564,
+   "upstream_inference_completions_cost": 0.11266
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  68,
+  85
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 68,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! I have seen him,",
+    "and I brought him into my mother's house, and into the chamber of her who conceived me [Song 3:4].",
+    "He alone is the crown of Time;",
+    "he rules with God, and is faithful with the Holy Ones [Hos 12:1].",
+    "His hand is first in all the mathematical sciences,",
+    "and the hand of all the sages of the generation is last.",
+    "His is the virgin eloquence whose way no mortal knew [Job 28:13],",
+    "and the matter of mighty deeds and the grace of its arrangement [Job 41:4].",
+    "Before him the eloquent ones who were of old were ashamed,",
+    "and they all covered their upper lip [Mic 3:7].",
+    "They trembled before him and stood amazed,",
+    "for there is no answer of God [Mic 3:7].",
+    "Before I saw his eloquence,",
+    "I said in my heart: I will send one of my poems and take his spoil [2 Sam 2:21].",
+    "And when I tarried, from the kneading of the dough until it was leavened [Hos 7:4],",
+    "my heart took shame [Hos 10:6] and was ashamed of its counsel [Hos 10:6].",
+    "For my eye saw of his excellence",
+    "double what my ear had heard.",
+    "For his are the choicest of the sciences and the finest of knowledge,",
+    "and the paths of heaven are as clear to him as the paths of Nehardea [b. Berakhot 58b].",
+    "He knows by heart the books of Ptolemy,",
+    "and the books of the Chaldeans and those who dwell in Lev-kamai [Jer 51:1].",
+    "Time trained his hands for battle [Ps 144:1],",
+    "to translate into the Hebrew tongue the books of the Arabic tongue,",
+    "until he says to anyone who approaches:",
+    "I have enough [Gen 33:9]!",
+    "Who is this whose heart would dare to approach [Jer 30:21]?",
+    "His hand is on the neck [Gen 49:8] of every would-be sage and philosopher,",
+    "and as one gathers abandoned eggs, he gathers all the sages of the earth [Isa 10:14].",
+    "He terrifies with his eloquence every eloquent speaker,",
+    "and satisfies the souls in drought, and strengthens the bones [Isa 58:11].",
+    "Indeed, he did not show me any metered poetry of his own work,",
+    "as he showed me all his treasure house [2 Kings 20:13] of his rhymed prose.",
+    "And when I saw that he is the crown of our glory,",
+    "our moon and our sun,",
+    "and a Jordan for our leprosy [2 Kings 5:10],",
+    "that in his days the enemy shall not exact upon us,",
+    "nor the son of wickedness afflict us [Ps 89:23]—",
+    "I composed about him this pleasant poem,",
+    "and when he saw it, he said: I have enough [Gen 33:9]!"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "O gazelle! To the generation you shall be a luminary; to its day",
+    "you shall be its sun, and to its night, its moon;"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "verse",
+   "en": [
+    "and you are the balm of Gilead [Jer 8:22] for its plague,",
+    "for its leprosy you shall be the Jordan of Jericho."
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "prose",
+   "en": [
+    "And when he harnessed the chariots of parting,",
+    "I sent to him this honorable poem,",
+    "so that it might be a witness for him [Gen 21:30]",
+    "that I have loved him with an everlasting love,",
+    "and therefore I have drawn him with lovingkindness [Jer 31:3]."
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "I did not know the abundance of the mercies of",
+    "God, which day by day He loads upon us [Ps 68:20],"
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "verse",
+   "en": [
+    "until the angel of His presence [Isa 63:9] showed me",
+    "the splendor of the prince Kalonymus."
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "verse",
+   "en": [
+    "Had you seen him translating",
+    "books of understanding, with a reed-pen in his hand—"
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "verse",
+   "en": [
+    "then you would have seen Kohelet and I-",
+    "saiah, then you would have seen Amos."
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "He upon the lion of the translators",
+    "treads, and their young lions he tramples [Ps 91:13];"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "he lays bare the secret of every philosopher,",
+    "until he strips his booth like a garden [Lam 2:6];"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "verse",
+   "en": [
+    "he makes the waters of understanding well up,",
+    "and in his heart he stores up [Deut 32:34] intellect."
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "verse",
+   "en": [
+    "The words of his mouth are a teaching of kindness [Prov 31:26],",
+    "while the words of any other than him are mere convention."
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "verse",
+   "en": [
+    "My poem falls short of telling his majesty,",
+    "for I found no more of the sound '-mos'! ⚠1"
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: By your life! You have told in your poems of his honor",
+    "what no man has ever told of him;",
+    "happy is he, for his wealth is great, and his hand has found much [Job 31:25]."
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Let my lord know that I composed yet another clear piece of rhymed prose about him,",
+    "and I made it a gift sent [Gen 32:19]",
+    "to the honorable, the Nasi, the sage Rabbi Samuel,",
+    "the crown of the glory of Israel,",
+    "in reply to his precious letter which he sent to the members of the community of Magdiel [Gen 36:43], ⚠2",
+    "concerning the aforementioned sage Rabbi Kalonymus,",
+    "who by his parting from their land troubled them."
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: By your life! Be prompt and rewarded;",
+    "do not look behind you, and do not stand in all the plain [Gen 19:17],",
+    "and hasten to show me your pearls,",
+    "if I have found favor in your eyes."
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Here is the letter, set it before you,",
+    "for by it your eyes will be enlightened [1 Sam 14:29],",
+    "for it alone among pieces of eloquence will quench your thirst:"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "prose",
+   "en": [
+    "To all perfection we have seen an end [Ps 119:96],",
+    "yet we have grown weary of trying to see an end to your praise.",
+    "Eloquence is too short to stretch itself out [Isa 28:20], and the hand of praise is too short,",
+    "and our heart has retained no strength [2 Chr 13:20].",
+    "Formerly the love of your excellence shot an arrow into us,",
+    "and behold, the half was not told to us [1 Kings 10:7].",
+    "We have come to know concerning your excellence what hitherto we did not know;",
+    "you have added wisdom and goodness to the report that we heard [1 Kings 10:7],",
+    "and your excellence has broadened and wound upward, ever upward [Ezek 41:7],",
+    "and now your praise soars on high [Job 39:18];",
+    "the sheaves of the days come around and bow down to your sheaf [Gen 37:7].",
+    "And we fetch our knowledge from afar, and ascribe righteousness to our Maker [Job 36:3],",
+    "that before the sun of our sages had set [b. Kiddushin 72b],",
+    "your sun shone forth, O honorable and precious prince, Samuel our Nasi.",
+    "Blessed be the Lord, the God of Israel,",
+    "who has not left us this day without a redeemer [Ruth 4:14].",
+    "And behold, we are the prisoners of hope [Zech 9:12], who bless ourselves by your name, the members of the community of Rome, whose elders and sages",
+    "and the cornerstones of all our people [Judg 20:2]",
+    "come as signatories, extending to you peace like a river, and honor like an overflowing stream [Isa 66:12].",
+    "We have seen your letter, preeminent among ten thousand [Song 5:10];",
+    "it makes the hinds of love calve [Ps 29:9],",
+    "and the writing is the writing of God [Exod 32:16], engraved upon the hearts.",
+    "It has satisfied our soul in drought [Isa 58:11],",
+    "and we have bound it as a crown unto our head [Job 31:36].",
+    "And behold, with us at the head is the headstone [Zech 4:7],",
+    "known for piety and holiness,",
+    "clothed in settings of the gold of intellect [Ps 45:14],",
+    "a tried stone, a costly cornerstone, a sure foundation [Isa 28:16],",
+    "our chief, head to all who show themselves pious:",
+    "he is the man raised on high [2 Sam 23:1], instructing in the burden [1 Chr 15:22],",
+    "like a lioness he rises above the sages of Time, and like a lion he lifts himself up [Num 23:24]—",
+    "the great sage, the divine philosopher, Rabbi Kalonymus, son of his honor, the greatness of the holiness of the great sage, the Nasi Rabbi Kalonymus, may his memory be a blessing for the life of the world to come, who stands at the post of the work of the service of our lord the King Roberto, may he live,",
+    "of whom we said: Under his shadow we shall live [Lam 4:20],",
+    "bold as a leopard, light as an eagle, swift as a gazelle, and strong as a lion [m. Avot 5:20].",
+    "From the day that we smelled his vessel [b. Avodah Zarah 35b],",
+    "we saw that his dwelling is enduring, and his nest is set in the rock [Num 24:21].",
+    "He was a treasure to the treasured,",
+    "and a praise to praise,",
+    "and a bowl to the capitals that are on the top of the pillars [1 Kings 7:41].",
+    "He drew the hearts with his beauty,",
+    "and was marvelous in the eyes of the thoughts,",
+    "and they said one to another: It is manna (man hu) [Exod 16:15], ⚠3",
+    "for they did not know what it was [Exod 16:15].",
+    "Extol Him who rides upon the skies [Ps 68:5],",
+    "for the merit of the fathers has not ceased [b. Shabbat 55a];",
+    "and if hitherto the bread of the mighty [Ps 78:25] and the grain of heaven [Ps 78:24] had failed from our vessels [1 Sam 9:7],",
+    "Time has restored that which it took by robbery [Lev 5:23].",
+    "And now, O beloved of our soul [Jer 12:7],",
+    "our chariot and our horsemen [2 Kings 2:12],",
+    "who puts ornaments of gold upon our apparel [2 Sam 1:24]:",
+    "concerning the wonder of our time,",
+    "the great sage Rabbi Kalonymus, you command us—",
+    "him who satisfies our old age with good,",
+    "so that our youth is renewed like the eagle [Ps 103:5]!",
+    "Do you not know, O our prince,",
+    "that you are a prince of God among us [Gen 23:6]?",
+    "And from the day of his being with us,",
+    "we have gathered his myrrh with his spices,",
+    "and we have eaten his honeycomb and his honey [Song 5:1] and his delicacies [Ps 141:4];",
+    "and because of the good he did among his people,",
+    "we said in our heart:",
+    "This is Sinai [b. Berakhot 64a]!",
+    "This one shall comfort us in our work and in the toil of our hands, out of the ground which the Lord has cursed [Gen 5:29].",
+    "Through him the horn of our majesty shall be exalted,",
+    "and our splendor and our honor shall grow great.",
+    "In his days Judah shall be saved [Jer 23:6], and our soul shall be precious;",
+    "the Jews shall have light and gladness, and joy and honor [Esth 8:16].",
+    "How great is his beauty, and how great is his goodness [Zech 9:17]!",
+    "Glorious things are spoken of him [Ps 87:3],",
+    "and the breastplate of judgment is upon his heart [Exod 28:30];",
+    "he who is fit for royalty,",
+    "who stands over the blessing;",
+    "and those who pass through the valley of Baca",
+    "make him a spring [Ps 84:7];",
+    "they bear him upon the shoulder, they carry him [Isa 46:7].",
+    "His excellency mounts up to the heavens [Job 20:6],",
+    "and above the stars of God he has set his throne [Isa 14:13].",
+    "How could the heart of our sages despair of desiring him,",
+    "when the voice of his excellence cleaves flames of fire [Ps 29:7] for loves?",
+    "The stars of God were too exhausted to cross the brook [1 Sam 30:10] of his excellence,",
+    "and grew weary of overtaking in their course the dust of his praise.",
+    "Who is he that would say: I will set in order before the splendor of his sun the lamp of my shining?",
+    "What need have I of a lamp at noonday [b. Hullin 60b]?",
+    "For men of knowledge shine sevenfold,",
+    "and the prince of our princes [Num 3:32] seventy and sevenfold [Gen 4:24].",
+    "And had he fed us with the manna of his sayings,",
+    "and we had not tasted the nectar of the honeycomb of his translations,",
+    "it would have been enough for us in what we saw of his desirable qualities,",
+    "apart from the oil of humility that runs down upon the collar of his robes [Ps 133:2]— ⚠4",
+    "and had he uncovered the nakedness of the envious who come down with us against our lives [b. Kiddushin 28a],",
+    "and not executed judgments against them—it would have been enough for us;",
+    "how much more so, doubled and redoubled, is the goodness of his excellence toward us [m. Pesahim 10:4]!",
+    "We have seen light in his light [Ps 36:10],",
+    "through the sealed charters that he obtained from our lord the King, may his majesty be exalted and his splendor grow great.",
+    "He loved what was of benefit to us all,",
+    "and brought it about for us according to his ability,",
+    "apart from his having made the sages of Time quake like locusts,",
+    "and he weighed and sought out, and set in order many proverbs [Eccl 12:9].",
+    "He ascended to the height of the sciences and led captivity captive [Ps 68:19] from them,",
+    "and waxed exceeding great toward the south, and toward the east, and toward the glorious land [Dan 8:9].",
+    "He is Solomon in his sciences,",
+    "who builds his upper chambers [Amos 9:6] in the highest heavens of the intellect,",
+    "and David in his pieces of eloquence and his praises.",
+    "He is Heman and Calcol [1 Kings 5:11],",
+    "who does not turn back before any [Prov 30:30],",
+    "because of the divine efflux that has flowed upon the face of his excellence,",
+    "overflowing beyond his own perfection",
+    "in a measure sufficient to bring others to perfection.",
+    "May the God of faithfulness and without iniquity, just and right [Deut 32:4], not remove him",
+    "from being a guide toward uprightness,",
+    "whose upholder is happy [Prov 3:18],",
+    "and toward felicity, whose holder becomes whole,",
+    "and eats, and lives forever [Gen 3:22].",
+    "In whom shall we glory if not in him,",
+    "and who shall give light over against our face [Num 8:2] if not the light of his star,",
+    "and whom shall those who know his goodness set above their chiefest joy [Ps 137:6] besides him,",
+    "and who shall draw them near if not his golden scepter [Esth 4:11],",
+    "and who shall beat down [Jer 5:17] those who rise up against the people of the Lord if not his sword?",
+    "Who is he that can hold a post against Time?",
+    "Who will stand firm before its accidents, if he does not stand firm?",
+    "Shall there stand before its camp",
+    "the weasel, and the mouse, and the lizard after its kind [Lev 11:29]?",
+    "What shall those who thirst for the waters of counsel do,",
+    "if from his clouds the rains of wisdom do not drip?",
+    "We have seen him and we did not die,",
+    "and we found in his company all pleasantness and perfection,",
+    "and from the abundance of milk that he gave, we ate curds [Isa 7:22].",
+    "We saw the vision,",
+    "and we said: This is nothing other than by the power of prophecy;",
+    "the hand of the Lord has done this, and the Holy One of Israel has created it [Isa 41:20]!",
+    "And the more we drank, the more we added thirst;",
+    "and our nobles raised his praise upon their lips,",
+    "and our lawgivers, with their staves [Num 21:18],",
+    "and in the cleft of the rock of Etam [Judg 15:8],",
+    "for the knowledge of his lips they spoke clearly [Job 33:3],",
+    "and the plantings of his love the planters planted and enjoyed the fruit thereof [Jer 31:5].",
+    "Some of them lapped, each man with his tongue [Judg 7:5],",
+    "to quench his thirst,",
+    "and the rest of the people bowed down upon their knees to drink [Judg 7:6],",
+    "beating upon the doors [Judg 19:22],",
+    "and they said one to another: It is manna [Exod 16:15], and the bread of the mighty [Ps 78:25],",
+    "that comes down from upon the tops of the mountains,",
+    "from the top of Amana, from the dens of lions, from the mountains of leopards [Song 4:8].",
+    "Through him we forgot the distress of our time, and it became as naught;",
+    "we bore him upon the shoulder [Isa 46:7] and guarded him as the apple of the eye [Ps 17:8],",
+    "for his excellence and for the splendor of his light,",
+    "for he is all-complete in his majesty.",
+    "What more can we add to speak, O seal of perfection [Ezek 28:12],",
+    "when the desire of the love of your excellence has made long its furrows upon our back [Ps 129:3],",
+    "and to describe your excellence the hands of the people are heavy [Exod 17:12],",
+    "for in you wisdom and humility and princely rank ride in pairs [Isa 21:7]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "קול מוס",
+   "note": "Pun on קולמוס (reed-pen, as in 74.2) and קול מוס ('the sound -mos', the rhyme syllable of the poem, taken from the name Kalonymus)."
+  },
+  "2": {
+   "he": "מגדיאל",
+   "note": "Traditional rabbinic designation for Rome (Gen 36:43; cf. 85.17)."
+  },
+  "3": {
+   "he": "מן הוא",
+   "note": "In Exod 16:15 both 'It is manna' and 'What is he?'"
+  },
+  "4": {
+   "he": "מדותיו",
+   "note": "In Ps 133:2 'his robes'; here also 'his moral qualities'."
+  }
+ }
+}

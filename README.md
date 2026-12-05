@@ -10,10 +10,9 @@ Immanuel ben Solomon of Rome (about 1261 to about 1335) wrote 28 *maḥberot* in
 
 | Maḥberet | Status |
 |---|---|
-| 1 (the poet's ruin, the Prince, Time, his books, his wife) | Draft, 13-Nov-2026. 1,212 lines. Allusions not verified. 9 uncertain renderings. |
-| 2 (Tamar and Beriah) | Pilot, 13-Nov-2026. 350 lines. Allusions not verified. 8 uncertain renderings. |
-| 3–21 | Machine translation, 05-Dec-2026: Gemini 4 Argon (Google, via OpenRouter), close and literal, one English line per Hebrew line; uncertain renderings marked ⚠ with notes. Bible references compared automatically with the verse (`data/refcheck/`); not yet reviewed line by line. |
-| 21–28 | Not started (the run was paused; the pieces will be run later) |
+| 1 (the poet's ruin, the Prince, Time, his books, his wife) | Translated 13-Nov-2026 (Claude). 1,212 lines. Allusions not verified. 9 uncertain renderings. |
+| 2 (Tamar and Beriah) | Translated 13-Nov-2026 (Claude). 350 lines. Allusions not verified. 8 uncertain renderings. |
+| 3–28 | Machine translation, 05-Dec-2026: Gemini 4 Argon (Google, via OpenRouter), close and literal, one English line per Hebrew line; uncertain renderings marked ⚠ with notes. Bible references compared automatically with the verse (`data/refcheck/`); not yet reviewed line by line. |
 
 ## Sources
 
@@ -64,7 +63,7 @@ py -3.13 scripts/build_page.py 2 "The Second Maḥberet" "Tamar and Beriah: a co
 
 ## Credits
 
-The English draft is by Claude (Anthropic), directed and reviewed by Ezra Brand.
+The English of maḥberot 1–2 is by Claude (Anthropic); the English of maḥberot 3–28 is by Gemini 4 Argon (Google). Directed and reviewed by Ezra Brand.
 
 ## Licence
 

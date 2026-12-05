@@ -1,0 +1,286 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 56.6,
+ "cost": 0.120956,
+ "usage": {
+  "prompt_tokens": 8599,
+  "completion_tokens": 4328,
+  "total_tokens": 12927,
+  "cost": 0.120956,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.120956,
+   "upstream_inference_prompt_cost": 0.034396,
+   "upstream_inference_completions_cost": 0.08656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  51,
+  61
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "And some of them were worthless physicians [Job 13:4]",
+    "and folly was a crown to them.",
+    "They knew nothing of the books of medicine,",
+    "and by their vanities the hearts of the sick were crushed.",
+    "They said: Who is like us, and who will summon us [Jer 49:19]?",
+    "And who is that physician who can stand before us [Jer 49:19]?",
+    "And who will draw back our right hand [Lam 2:3],",
+    "and who will restrain us?",
+    "Thus spoke Hippocrates, and thus answered Galen;",
+    "if you do not believe in us, you shall not be established [Isa 7:9]!",
+    "And the simpletons leaned upon them,",
+    "and these fools did not know",
+    "that through the multitude of dreams and vanities [Eccl 5:6]",
+    "which they speak in vain,",
+    "they destroy a life,",
+    "and these guilty ones are considered",
+    "by their deeds to be shedders of blood."
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "prose",
+   "en": [
+    "And some of them did not share in the distress of the community [b. Taanit 11a],",
+    "neither in deed nor in word.",
+    "They said: What have we to do with the distress? God will instruct them and help them;",
+    "and behold, what happens to them will not happen to us in the end!",
+    "And therefore He will hurl them down by the hands of death:",
+    "Visit and utterly destroy [Jer 50:21]!",
+    "And relief and deliverance will arise for the Jews from another place [Esth 4:14], and the end",
+    "of the wicked shall be cut off [Ps 37:38],",
+    "and brimstone shall be scattered upon their habitation [Job 18:15]."
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "And some of them swore falsely [Jer 7:9, Lev 5:24]",
+    "and robbed God and men [Mal 3:8].",
+    "And therefore they sank in the mire of the deep of Topheth [Ps 69:3],",
+    "and were sated with bitterness [Job 9:18],",
+    "for falsehood before God, may He be blessed, is abominable and corrupt [Job 15:16],",
+    "and therefore an arrow will suddenly pierce their liver [Prov 7:23]."
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "prose",
+   "en": [
+    "And some of them plastered their eyes from seeing [Isa 44:18],",
+    "and made a show that their intention was good and their eyes were lifted to heaven;",
+    "they made for themselves ritual baths in their courts and in their castles [Gen 25:16],",
+    "in order to lie with the assembling women [Exod 38:8, 1 Sam 2:22],",
+    "and therefore they were given over to latrines [2 Kings 10:27]",
+    "through the wrath of the Lord of hosts [Isa 9:18]."
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "prose",
+   "en": [
+    "And some of them were villains and misers [Isa 32:5];",
+    "their spirit did not move them to revive the heart of the contrite [Isa 57:15].",
+    "And therefore, because they were wicked, they came down wonderfully [Lam 1:9],",
+    "and He struck them in the place of spectators [Job 34:26],",
+    "and their soul is among lions [Ps 57:5]."
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "prose",
+   "en": [
+    "And some of them were infatuated with a strange woman and embraced the bosom of a foreign woman [Prov 5:20],",
+    "though they had a woman of grace [Prov 11:16], a fruitful vine [Ps 128:3];",
+    "they erred in vision, they stumbled in judgment [Isa 28:7],",
+    "and therefore the hand of the Lord is upon them [Exod 9:3]."
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "prose",
+   "en": [
+    "And some of them pursued high offices [b. Berakhot 55a]",
+    "and made crowns for themselves out of pride.",
+    "Before them the modest were a spectacle [Nah 3:6],",
+    "and a mockery and a derision in their eyes [Ps 79:4] were the men of lowliness and humility;",
+    "therefore they became a proverb and a byword and a horror [Deut 28:37, Jer 24:9]."
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I heard the words of Daniel, the man greatly beloved [Dan 10:11],",
+    "and the sound of the groaning of the burning souls,",
+    "and the sound of the wailing of the spirits beating upon their breasts [Nah 2:8] and mourning,",
+    "and when I saw the carcasses of the men who transgressed [Isa 66:24], rotted like seeds [Joel 1:17],",
+    "my eyes were running down with water [Lam 1:16]",
+    "and my thoughts were perishing [Ps 146:4],",
+    "from my fear lest at my death they execute judgments upon me [Ezek 5:10],",
+    "and my soul be among lions, that I lie down among those who are aflame [Ps 57:5],",
+    "and when I saw that my iniquities had gone over my head [Ps 38:5]",
+    "and there was no refuge for my soul [Ps 142:5]."
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "prose",
+   "en": [
+    "And when Daniel, the man greatly beloved [Dan 10:11], saw that I was terrified,",
+    "and had sunk into the depths of anxieties,",
+    "and had thrust my horn in the dust [Job 16:15],",
+    "and had profaned my crown to the ground [Ps 89:40],",
+    "and no longer expected to see good,",
+    "and cursed the day wherein I was born [Jer 20:14],",
+    "he said to me: Why are you terrified, and what do you see,",
+    "that you are full of the fury of the Lord [Isa 51:20] and stand gazing in astonishment [Gen 24:21]?",
+    "Do you grow weary at seeing the vengeance of the Lord upon His enemies?",
+    "And I answered and said: By your life, crown of Time, my holy one!",
+    "My iniquities which have gone over my head [Ps 38:5]",
+    "I remember, and I pour out my soul within me [Ps 42:5],",
+    "for your servant knows the evil I have done,",
+    "and I have exchanged my glory for shame [Hos 4:7],",
+    "when I turned my heart backward [1 Kings 18:37].",
+    "I had a pure soul [b. Shabbat 152b], and I defiled it by my deeds,",
+    "and I did not say: Where is God my Maker [Job 35:10]?",
+    "And if they judge me according to my work,",
+    "woe is me!",
+    "For I was a foolish shepherd [Zech 11:15],",
+    "and I made gold my hope [Job 31:24];",
+    "I was like the leech that says: Give, give [Prov 30:15]!",
+    "For my soul still sought [Eccl 7:28] and I loved",
+    "Laban, and Hazeroth, and Di-zahab [Deut 1:1] ⚠1,",
+    "and I multiplied my guilts and my presumptuous sins",
+    "more than all who were before me [Eccl 1:16, 1 Kings 16:33].",
+    "And after I have sinned and committed iniquity and transgressed [1 Kings 8:47],",
+    "righteous is the Lord in all that He brings upon me, for He will do truth and I have acted wickedly [Neh 9:33]."
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "prose",
+   "en": [
+    "And Daniel, the man greatly beloved [Dan 10:11], said to me:",
+    "Remove vexation from your heart [Eccl 11:10] and do not clothe yourself in terrors [Ezek 26:16],",
+    "for glorious things are spoken of you [Ps 87:3],",
+    "and evil will not touch you as you thought,",
+    "because you have hearkened to the commandment of God [Isa 48:18].",
+    "And there is no doubt that you have sinned and committed iniquity and transgressed [1 Kings 8:47],",
+    "and have robbed God and men [Mal 3:8],",
+    "and have been sated with shame rather than glory [Hab 2:16];",
+    "yet through that wherein you have labored,",
+    "and have expounded the books of prophecy and made known their strength among the peoples [Ps 77:15],",
+    "and have caused wondrous things to be heard in them,",
+    "you have made for yourself a name like the name of the great ones who are in the earth [2 Sam 7:9] and you have saved your soul.",
+    "And how could the world bear it that you should receive shame [Hos 10:6],",
+    "when the Torah had already ceased from its sweetness and its fatness [Judg 9:9, 9:11]",
+    "until you arose [Judg 5:7] and restored the crown of Scripture to its former glory [b. Yoma 69b]?",
+    "Joined to this is that you crown your soul with precious virtues,",
+    "and you were never vengeful or bearing a grudge [Lev 19:18];",
+    "if a man sinned against you, at once you forgot him,",
+    "and if he did good to you, forever you remembered him,",
+    "and you did not rest and were not quiet [Job 3:26] until you had repaid him.",
+    "You were a jar of manna [Exod 16:33],",
+    "and you did not grow angry at the events of Time,",
+    "and for the good and for the bad you blessed the merciful God [m. Berakhot 9:5],",
+    "and by this you built for yourself in the world of the angels a sure house [1 Sam 2:35].",
+    "You never withheld good from those to whom it is due [Prov 3:27],",
+    "and no man joined himself to you upon whom you did not bestow some of your majesty [Num 27:20].",
+    "You were not stingy with your wisdom,",
+    "and to everyone who volunteered to ask you said: Let all your wants be upon me [Judg 19:20];",
+    "whoever is for the Lord, to me [Exod 32:26]!",
+    "You were a faithful friend",
+    "and a compassionate and merciful brother.",
+    "You never heard a man mention the Name in his simplicity",
+    "without your saying: Blessed be He and blessed be His Name!",
+    "And while your companions and the men of your own age [Dan 1:10]",
+    "were mocking you,",
+    "and eating and drinking and feasting [1 Sam 30:16],",
+    "slaughtering sheep and killing cattle [Isa 22:13],",
+    "and delighting themselves in the delights of the world and in its desirable things,",
+    "your thoughts were panting like a hart after the brooks of the waters of the Torah [Ps 42:2];",
+    "you did not give sleep to your eyes or slumber to your eyelids [Ps 132:4]",
+    "until you had gathered all the pearls of wisdom",
+    "and set them in the commentary on the perfect Torah of the Lord [Ps 19:8].",
+    "And the kingdom of the commentators arose in your hand [1 Sam 24:21],",
+    "for you did not leave out the grammar of the words, and plain senses, and novellae,",
+    "and hidden secrets, and wondrous riddles,",
+    "without their being brought into your book,",
+    "until your words were words of prophecy.",
+    "You caused to be forgotten and cast off the names of the rest of the commentators,",
+    "until when they see your commentaries they are confounded and ashamed [Isa 45:16],",
+    "and even the priests who come near [Exod 19:22] trembled at your words [Ezra 9:4].",
+    "How glad was Isaiah the prophet when you expounded his book!",
+    "As I live, when he saw the commentary on 'Why should you be stricken anymore' [Isa 1:5], he swore by his Maker",
+    "that just as you expounded it, so had he intended in his utterance;",
+    "and he vowed to be a mouth [Exod 4:16] and an advocate [Job 33:23] for you,",
+    "and to satisfy your soul in drought and make strong your bones [Isa 58:11].",
+    "And if you knew how much Solomon, King of Israel, rejoiced",
+    "when Michael said to him:",
+    "Immanuel has expounded your books!",
+    "And how much he prayed for your welfare to God,",
+    "then you would know that you have a good advocate [m. Avot 4:11] and redeemer.",
+    "By your life, when he heard that you expounded 'The morsel which you have eaten you shall vomit up' [Prov 23:8] as deriving from the root of 'And if a man entice' [Exod 22:15] ⚠2, he said: A time to laugh [Eccl 3:4]!",
+    "And he opened his mouth wide without measure [Isa 5:14],",
+    "and the sound was heard afar off [Ezra 3:13],",
+    "and he swore that such had been his intention,",
+    "and he had not seen a commentator who understood his figure [Prov 1:6],",
+    "save you alone, whom Time has anointed with the oil of its holy ointment [Exod 30:25].",
+    "And when the two of us ascend from Topheth",
+    "and set our faces toward Eden,",
+    "his heart will rejoice within him,",
+    "and behold, he too is coming out to meet you, and when he sees you, he will be glad in his heart [Exod 4:14].",
+    "And there you will receive of glory and honor without number;",
+    "by your life, you would not believe it if it were told [Hab 1:5]!",
+    "And there you will obtain joy and gladness [Isa 35:10, 51:11].",
+    "Arise and let us go, for this is not the resting place [Mic 2:10]!",
+    "And I answered and said: Oh, my lord! Do according to your words;",
+    "draw me, and I will run after you [Song 1:4],",
+    "for I have not tried to gaze upon these things [1 Sam 17:39].",
+    "Bring me out from the valley of the carcasses [Jer 31:40], for I am made sick [1 Kings 22:34, 2 Chr 18:33]!",
+    "And the man said to me: Take hold of the skirt of my robe [1 Sam 15:27, Zech 8:23], and you will be prompt and rewarded [m. Pesahim 4:5].",
+    "Do not look behind you, and do not stand still in all the plain [Gen 19:17]!",
+    "Then we set our steps to the road [Ps 85:14]",
+    "and committed our spirit and our soul into the hand of God [Ps 31:6]."
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "saying",
+   "en": [
+    "# Eden"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "לבן וחצרות ודי זהב",
+   "note": "The place names of Deut 1:1 are read punningly as 'white (silver), and courts, and plenty of gold' (cf. b. Berakhot 32a)."
+  },
+  "2": {
+   "he": "פתך אכלת תקיאנה מגזרת וכי יפתה",
+   "note": "Taking פִּתְּךָ in Prov 23:8 not from פַּת ('morsel of bread') but from פתה ('entice, seduce'), i.e., 'her whom you have seduced'."
+  }
+ }
+}

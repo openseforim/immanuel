@@ -1,0 +1,300 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 51.5,
+ "cost": 0.118076,
+ "usage": {
+  "prompt_tokens": 8999,
+  "completion_tokens": 4104,
+  "total_tokens": 13103,
+  "cost": 0.118076,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.118076,
+   "upstream_inference_prompt_cost": 0.035996,
+   "upstream_inference_completions_cost": 0.08208
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  49,
+  62
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 49,
+   "kind": "prose",
+   "en": [
+    "Then the fifty-first approached and said: My soul is bowed down within me [Lam 3:20], and how much more so now,",
+    "and if you explain for me, 'And they shall be coupled together beneath' [Exod 26:24],",
+    "you will have caused all my sighs to cease.",
+    "For I did not know how to explain this verse,",
+    "because it says after it, 'and together they shall be complete upon its head' [Exod 26:24]. ⚠1",
+    "And it seems according to the plain sense of the verses and their context",
+    "that men must be equal in length with their wives.",
+    "Yet we see men whose stature is tall,",
+    "and their treetop was among the thick boughs [Ezek 31:3],",
+    "and they have wives low of stature [Ezek 17:6]",
+    "who are like dung upon the ground [Jer 8:2];",
+    "their form is darker than blackness,",
+    "and their skin has shriveled upon their bone [Lam 4:8],",
+    "and they do not reach up to their navel.",
+    "And likewise you find a man whose length is a span and whose breadth is a span [b. Megillah 10b],",
+    "and scabs have come up over most of him,",
+    "and he has for a wife the flower of gazelles,",
+    "her neck is like the tower of David, built for turrets [Song 4:4].",
+    "And since the Torah commanded that a man and his wife be equal in length,",
+    "how does faintness not enter the heart [Lev 26:36] of the tall man who marries a short woman?",
+    "And likewise the short man who marries a tall woman",
+    "does not act according to the Torah and according to the law.",
+    "And now, my lord, calm the tumult of my heart,",
+    "and lead me in the way of truth [Gen 24:48], if there be any way of sorrow in me [Ps 139:24]! And I answered and said: By your life! I will not hide from you and I will not conceal:",
+    "'And they shall be coupled together beneath' [Exod 26:24] is not a positive commandment,",
+    "rather the verse lets us hear good counsel",
+    "and makes known to us the way of understanding [Isa 40:14]:",
+    "that what is good and pleasant [Ps 133:1] is to match the partners of a union,",
+    "so that the tall man marries a tall woman and the short man a short woman.",
+    "And the man said: You have comforted me!",
+    "After you have let me hear thus,",
+    "that this verse is not a positive commandment;",
+    "for I was afraid for my soul because of this deed,",
+    "and for some time now I have stood gazing in wonder [Gen 24:21]",
+    "because I am short of stature, as my lord sees,",
+    "and Time gave me a wife of beautiful form and beautiful appearance [Gen 29:17],",
+    "her measure is longer than the earth [Job 11:9],",
+    "and when we are coupled together beneath [Exod 26:24]—my head does not reach her breast. Then the fifty-second approached and said: I have wondered once and twice",
+    "at its saying, 'Let there be a firmament in the midst of the waters' [Gen 1:6],",
+    "for how can the heavens be in the midst of the waters? And I answered and said: The sage has already explained this matter:",
+    "that one who looks into the water sees the form of the heavens in their midst."
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "prose",
+   "en": [
+    "Then the fifty-third approached and said: I was astonished at the one who said, 'Eat not the bread of him who has an evil eye' [Prov 23:6], ⚠2",
+    "for, by the life of Naamah the sister of Tubal-cain [Gen 4:22],",
+    "I would desire to eat bread from what is his and to drink wine,",
+    "until I would reduce his wealth to nothing!"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Had you listened to the words of the commentators of the Torah,",
+    "then you would have known that the meaning of 'one who has an evil eye' [Prov 23:6] is not as you thought;",
+    "for the meaning of 'one who has an evil eye' is: one who suffers in his eyes,",
+    "and he who eats of the bread that he eats—his sorrows will multiply,",
+    "for it is one of the contagious diseases,",
+    "as the sages explained, and the matters are ancient [1 Chr 4:22]."
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "prose",
+   "en": [
+    "Then the fifty-fourth approached and said: My lord! Give me one gift on condition of returning it:",
+    "when was it that he said this which Scripture says: 'Who makes the mountains sprout swine' [Ps 147:8]? ⚠3"
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: This will be at the coming of the Redeemer;",
+    "and therefore it is called ḥazir [swine], because the Holy One, blessed be He, is destined to return it [lehaḥaziro] to Israel. Then the fifty-fifth approached and said: I am astonished how the author was not terrified",
+    "to say: 'Let her breasts satisfy you at all times' [Prov 5:19]?"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! Had he said thus concerning a woman—it would have been folly;",
+    "however, he said thus concerning the hind;",
+    "for when the hind is fat,",
+    "her breasts will be a portion for you.",
+    "And in this matter you may test the truth,",
+    "for the beginning of the verse is, 'A lovely hind and a graceful doe' [Prov 5:19]. Then the fifty-sixth approached and said: It seems that our ancestors were a band of scoffers,",
+    "for they said, 'We will pass over ḥalutsim' [Num 32:32], ⚠4",
+    "or else they were poor and wretched, driven and pushed about,",
+    "since they used to walk barefoot."
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Go down to the end of the verse [b. Berakhot 10a], for Scripture says: 'We will pass over barefoot [ḥalutsim] before the Lord' [Num 32:32];",
+    "and we have a tradition in our hands from Mount Sinai,",
+    "according to what the teachers have taught,",
+    "that this verse speaks of the Day of Atonement,",
+    "which is set apart for good from among the rest of the days,",
+    "and therefore the wearing of sandals is forbidden on it [m. Yoma 8:1]."
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "prose",
+   "en": [
+    "Then the fifty-seventh approached and said: Whom did Moses curse when he said: 'Whether beast or man, it shall not live' [Exod 19:13],",
+    "and when he said: 'Every ḥerem [ban/destruction] in Israel shall be yours' [Num 18:14]? And I answered and said: He cursed Amalek, because he fought with Israel in Rephidim [Exod 17:8],",
+    "and he cursed Haman, because he laid his hand upon the Jews [Esth 8:7]."
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "prose",
+   "en": [
+    "Then the fifty-eighth approached and said: I have heard people say that the delight of souls",
+    "will be for the soul after the death",
+    "of the body, like a fresh and watered garden;",
+    "then what is this that Scripture says: 'Hearken diligently unto Me, and eat what is good,",
+    "and let your soul delight itself in deshen' [Isa 55:2]? ⚠5",
+    "And now, hear me, by the life of your heads!",
+    "What delight will there be for the soul of a man, who despairs of the good of this world,",
+    "in the midst of the ashes that the fire consumes [Lev 6:3]?"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: This verse was not said concerning the pure souls,",
+    "but only to the souls that fall short,",
+    "to whom Scripture says: Eat in this world, which you have loved,",
+    "the little bit of good that you have done;",
+    "and after death walk in the light of your fire [Isa 50:11],",
+    "and let your soul delight itself in the ashes [Isa 55:2]. Then the fifty-ninth approached and said: My lord! Make haste to help me [Ps 22:20] and be not far off [Ps 22:12]:",
+    "what is this that Scripture says: 'He who sits in the heavens, Yitsḥak' [Ps 2:4]? ⚠6",
+    "And since we know that the Patriarchs—they themselves are the Chariot [Gen. Rab. 47:6],",
+    "according to what I heard in Aram-zobah,",
+    "and the Patriarchs were Abraham, Isaac, and Jacob,",
+    "why does it mention Isaac [Yitsḥak] alone by name,",
+    "and say that he alone sits in the heavens?"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Hearken to my words: It is true that Abraham and Jacob are also on high, yet they minister in the service standing,",
+    "whereas Isaac alone sits, because of the Binding."
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "prose",
+   "en": [
+    "Then the sixtieth approached and said: By your life, my lord! I received from my fathers",
+    "and I have heard all my days",
+    "that the commandments of the Torah which were given at Sinai to our fathers",
+    "shall not depart from our mouth or from the mouth of our seed [Isa 59:21],",
+    "in their details and in their general principles,",
+    "from everlasting to everlasting [Ps 90:2];",
+    "and the things that were forbidden—shall remain in their prohibition,",
+    "and those that were permitted—shall remain in their permission.",
+    "Yet I have found in the Psalms",
+    "the opposite of these words,",
+    "for it says: 'The Lord permits asurim' [Ps 146:7], ⚠7",
+    "which implies that He will permit the things that He has already forbidden!"
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Hear me, O prince and commander!",
+    "Know that by the way of truth the commandments of the Torah will neither add nor lack,",
+    "and there will be no permission for the things that have already been forbidden.",
+    "However, its saying: 'The Lord releases the bound [matir asurim]' [Ps 146:7],",
+    "according to what the teachers have explained,",
+    "is an allusion to its saying: 'the horse is tied and the ass is tied [asur]' [2 Kings 7:10],",
+    "whose meaning is: that because of our iniquities, which have multiplied in the time that has not passed away and will multiply in what will not pass away,",
+    "the horse of salvation which God will ride to save us,",
+    "and the ass upon which our Messiah will ride [Zech 9:9],",
+    "are, through our new and ancient iniquities,",
+    "bound in chains [Ps 149:8];",
+    "and when His wisdom, may He be exalted, decrees,",
+    "He will reveal His glorious arm [Isa 63:12] in the sight of the nations [Isa 52:10]",
+    "and make known His righteousness in the islands,",
+    "not for our sake, but for the sake of His name which is profaned among the nations [Ezek 36:22–23],",
+    "and He will pour out upon the kingdoms of the earth the wrath of His spirit,",
+    "and He will untie the tied horse and the tied ass [2 Kings 7:10] by His power,",
+    "and He will go forth for the salvation of His people, for the salvation of His anointed [Hab 3:13]. And it came to pass, when the congregations heard",
+    "the voice of the answers that makes the hinds calve [Ps 29:9]",
+    "and words spoken fitly [Prov 25:11],",
+    "they fell upon their faces [Lev 9:24]",
+    "and said to me: You have comforted us, O prince, you have comforted us,",
+    "in that you have let us hear thus!",
+    "And they swore by the orphaned soul of their fathers",
+    "that they had not heard words of delight [Eccl 12:10] and wisdom like them",
+    "from the day they were upon the earth [Deut 4:32],",
+    "and they would not exchange what they had learned on that day for all their treasures,",
+    "and fine gold cannot be given in exchange for them [Job 28:15]."
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard, he was covering his face [2 Sam 19:5] and laughing,",
+    "and when I saw his deed, I went and sat down opposite him, a bowshot away [Gen 21:16],",
+    "lest the men perceive his laughing",
+    "and return to him the reproach sevenfold into his bosom [Ps 79:12].",
+    "And when the voices ceased [Exod 9:34]",
+    "and the congregations parted,",
+    "we returned, the Prince and I, rejoicing and glad [Esth 8:15],",
+    "and we stored up from that joy for three months. And the Prince said to me: Blessed be the Lord of hosts,",
+    "who has put today into your mouth words of prophecy,",
+    "and never have you done, except today, wondrous mighty deeds!",
+    "And the Prince commanded to write these words for a memorial [Exod 17:14],",
+    "so that the generation to come might know them [Ps 78:6];",
+    "and I did so as he commanded me, and I placed them in the ark."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ויהיו תאמים מלמטה ויחדו יהיו תמים על ראשו",
+   "note": "Exod 26:24 speaks of the boards of the Tabernacle; the questioner takes it of a man and wife lying together, equal at the feet and at the head."
+  },
+  "2": {
+   "he": "רע עין",
+   "note": "In Prov 23:6 'a grudging, stingy man'; in 51.3 Immanuel explains it literally as 'bad of eye', one with an eye disease."
+  },
+  "3": {
+   "he": "המצמיח הרים חזיר",
+   "note": "Ps 147:8 has חָצִיר (ḥatsir, 'grass'); the questioner mispronounces or misreads it as חֲזִיר (ḥazir, 'swine')."
+  },
+  "4": {
+   "he": "חלוצים",
+   "note": "In Num 32:32 'armed for war'; the questioner takes it from חלץ 'to draw off the shoe', hence 'barefoot'."
+  },
+  "5": {
+   "he": "בדשן",
+   "note": "In Isa 55:2 'in fatness, rich food'; the questioner reads it in the sense of Lev 6:3, 'ashes'."
+  },
+  "6": {
+   "he": "יושב בשמים ישחק",
+   "note": "Ps 2:4 has יִשְׂחָק (yisḥak, 'laughs'), which the questioner reads as the name יִצְחָק (Yitsḥak, 'Isaac')."
+  },
+  "7": {
+   "he": "מתיר אסורים",
+   "note": "In Ps 146:7 'releases prisoners (אֲסוּרִים, those bound)'; the questioner takes matir as 'permits' and asurim as 'forbidden things'."
+  }
+ }
+}

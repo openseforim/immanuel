@@ -1,0 +1,400 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 81.4,
+ "cost": 0.161864,
+ "usage": {
+  "prompt_tokens": 11106,
+  "completion_tokens": 5872,
+  "total_tokens": 16978,
+  "cost": 0.161864,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.161864,
+   "upstream_inference_prompt_cost": 0.044424,
+   "upstream_inference_completions_cost": 0.11744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  32,
+  48
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 32,
+   "kind": "prose",
+   "en": [
+    "And the thirty-fourth approached and said: I was amazed, and I stood trembling [Dan 10:11] and appalled [Ezek 3:15]",
+    "for a month of days [Gen 29:14],",
+    "because the verse testified of Noah that he was 'a righteous and wholehearted man' [Gen 6:9];",
+    "yet I have heard people saying,",
+    "when they read the Scroll of Purim,",
+    "the opposite of these words:",
+    "that he joined with Haman and his treacherous sons",
+    "to destroy, to slay, and to annihilate all the Jews [Esth 3:13]!",
+    "And that is its saying: 'And Noah from their enemies [Esth 9:16],",
+    "and slaying among those who hated them [Esth 9:5]'! ⚠1 And I answered and said:",
+    "This matter Bar Kappara explained:",
+    "for Scripture testified of Noah that he was righteous in his generations [Gen 6:9];",
+    "however, in the days of Haman, because of his great old age, he forgot the Torah of his fathers.",
+    "Moreover, from the day that he planted a vineyard [Gen 9:20] and redeemed its fruit [Deut 20:6],",
+    "and drank of the wine and became drunk, and uncovered himself within his tent [Gen 9:21],",
+    "his sweetness and his sense ceased,",
+    "and he turned his heart to hate his people [Ps 105:25]."
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And the thirty-fifth approached and said: Save, my lord [2 Sam 14:4], for my bowels moan like a harp [Isa 16:11]!",
+    "For what shall we eat on the Sabbath of Naḥamu,",
+    "and what shall the rural Jews do, who dwell in the unwalled towns [Esth 9:19],",
+    "seeing that Scripture has forbidden geese?",
+    "And that is what Ezekiel said:",
+    "'and they shall no longer be for a goose [Ezek 34:28]—Blessed are You, O Lord, who has redeemed Israel'! ⚠2"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Take heed and be quiet; do not fear [Isa 7:4],",
+    "and do not tremble and do not be terrified.",
+    "For Scripture did not forbid the eating of geese at all times;",
+    "it only forbade eating them on the second day of the week, ⚠3",
+    "while the command to eat them on Naḥamu stands forever fixed."
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And the thirty-sixth approached and said: My lord! If you tell us this thing [Judg 14:12], you shall be the head [Judg 11:8]:",
+    "Who is he, and where is he [Esth 7:5], who devises evil [Prov 3:29] against the king,",
+    "and seeks to take his wife from him,",
+    "and is not sated with wormwood [Lam 3:15] and gall [Deut 29:17]?",
+    "For Scripture said: 'And Esther was taken to King Ahasuerus' [Esth 2:16]! ⚠4",
+    "And it seems in my eyes that this taker",
+    "was a fool and not wise,",
+    "and he made the perfumer's oil stink [Eccl 10:1]! And I answered and said: By your life, he who took her was flogged according to his deserts,",
+    "and received from the king's hand double for all his sins [Isa 40:2]!",
+    "And that is Haman, who devised evil against her,",
+    "just as its saying testified: 'And Haman was falling upon the couch upon which Esther was' [Esth 7:8];",
+    "and therefore he suffered what he suffered,",
+    "and at his end he was a fool [Jer 17:11]."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And the thirty-seventh approached and said: My lord! Over that which the Torah commanded,",
+    "'With shoes removed you shall cross the Jordan' [Deut 3:18], ⚠5 I wondered with utter wonder!",
+    "For had Israel then crossed the Jordan in the water,",
+    "it would have been wondrous wisdom to command to remove the shoes;",
+    "however, after God from above dried up the waters of the Jordan [Josh 5:1],",
+    "what need was there to go barefoot [Isa 20:2]? And I answered and said: You have thought well;",
+    "however, you have not hearkened to the correct interpretation of it.",
+    "For the faithful Torah did not command",
+    "that they should cross the Jordan with shoes removed the first time,",
+    "but only when they cross through it on the rest of the days of the year."
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "And the thirty-eighth approached and said: Tell now, O officer,",
+    "why was Adam complaining when he said: 'She gave me of the goat, and I ate' [Gen 3:12]? ⚠6",
+    "Does not the goat part the hoof [Lev 11:3]?",
+    "Why then was the goat repulsive in his eyes?",
+    "Ask now the commandment of the Torah and it will answer you,",
+    "for it said: 'And now send, goat, your cattle' [Exod 9:19]! ⚠7",
+    "And how, when he said 'She gave me of the goat,' was he not terrified?",
+    "Is it not a daily occurrence that her breasts satisfy us at all times [Prov 5:19],",
+    "joined to the fact that they bless in all the congregations of a people of strange speech [Ps 114:1]",
+    "over the eating of milk: 'Creator of the fruit of the goat'? ⚠8 And I answered and said: By your life! At the time when she fed him goat meat he was sick,",
+    "and his loins were filled with burning [Ps 38:8],",
+    "and he needed a fowl or capon meat;",
+    "yet she gave him a goat that has horns and hooves [Ps 69:32]. And the thirty-ninth approached and said: My lord! How do you explain in your knowledge",
+    "'Do not plow upon your fellow' [Prov 3:29]? ⚠9",
+    "For how can a man plow with oxen [Amos 6:12] upon his fellow? And I answered and said: Hear the sound of the verse when it shouts [Exod 32:17]!",
+    "This was in the days of Pharaoh,",
+    "and it is what the holy prophets said:",
+    "'Upon my back the plowers plowed' [Ps 129:3].",
+    "Also the teachers explained it",
+    "that it is a warning that one should not plow upon the graves. And the fortieth approached and said: How many times do I adjure you [1 Kings 22:16]",
+    "to make known to me the meaning of 'And put a knife in your throat' [Prov 23:2]! And I answered and said: This is a command to the physician",
+    "to lance the croup with a knife."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And the forty-first approached and said: I know that you draw from the source of intellect;",
+    "and now make known to me the meaning of 'A wise son rejoices in Av' [Prov 10:1]. ⚠10",
+    "For I have heard people saying that he who rejoices in Av does not know how to do right [Amos 3:10],",
+    "since 'when Av enters, we diminish joy' [m. Taanit 4:6]!"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Though there is no joy in Av, there is hope for joy in it:",
+    "for the youths to play with wax on it."
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "prose",
+   "en": [
+    "And the forty-second approached and said: I entreat your favor [Ps 119:58] to make known to me in its truth",
+    "the meaning of 'whose house I have made a willow' [Job 39:6]; ⚠11",
+    "for I have never seen a man whose house is made of willow,",
+    "from the rising of the sun to its setting [Ps 113:3]!"
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: This verse Rabbah explained,",
+    "that it is said regarding the day of Hoshana Rabbah."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And the forty-third approached and said: If my soul finds favor in your eyes,",
+    "carry to me a portion from before your wisdom [Gen 43:34],",
+    "and explain to me: 'bathed in milk, sitting by a full pool' [Song 5:12];",
+    "for who are they that have seen in their days",
+    "men washing their eyes in milk? And I answered and said: By your life! This is said of the men",
+    "who have an ailment in their eyes,",
+    "that they should wash them in women's milk. And the forty-fourth approached and said: If you are wise and understand,",
+    "what is the meaning of 'Take heed, do not turn to a stone' [Job 36:21]? ⚠12 And I answered and said: This is known even to little ones:",
+    "that at the time when the youths throw stones,",
+    "one should not turn then, lest they mar the face."
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "prose",
+   "en": [
+    "And the forty-fifth approached and said: How did the verse say: 'The hands of compassionate women have boiled their children' [Lam 4:10]?",
+    "How can it call them 'compassionate'—when they are their own witnesses [Isa 44:9]",
+    "that they have committed adultery, and blood is in their hands [Ezek 23:37]! And I answered and said: By your life! You have explained well,",
+    "and in the explanation of 'compassionate' you have put on righteousness [Job 29:14];",
+    "for the meaning of 'compassionate' is harlots—may the Lord make the pestilence cleave to them [Deut 28:21]!—",
+    "derived from 'a womb, two wombs for every man' [Judg 5:30]. ⚠13 And the forty-sixth approached and said: What did Scripture mean by saying: 'She opens her mouth with wisdom' [Prov 31:26]? And I answered and said: So that the flies should not enter her mouth in the days of summer."
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "prose",
+   "en": [
+    "And the forty-seventh approached and said: My lord! Seeing that you have merited this lofty degree,",
+    "I wish that you would explain to me by the way of wisdom:",
+    "'He who increases flesh increases worms' [m. Avot 2:7];",
+    "for I see a man buy much meat, reaching up to the neck [Isa 8:8],",
+    "and fill the house and the side-chamber with it,",
+    "and salt it with salt [Lev 2:13], and therefore it does not breed worms [Exod 16:24]!"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The men of wisdom have already explained",
+    "that 'He who increases flesh increases worms' [m. Avot 2:7]",
+    "is said of one who buys much meat in the days of summer. And the forty-eighth approached and said: How did the text say: 'He who increases possessions increases worry' [m. Avot 2:7],",
+    "when we see that many possessions remove sorrow and grief,",
+    "and set the soul hedged about with the lilies of joys [Song 7:3]!"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: He who wrote de'agah ('worry') with an alef in your book",
+    "was not Rabbi Eleazar ben Arakh,",
+    "nor Abed-nego, Meshach, and Shadrach [Dan 3:12],",
+    "the hair of whose head was not singed [Dan 3:27];",
+    "and he wrote de'agah with an alef in error.",
+    "In the accurate books it is written lacking the alef: dagah ('fish'),",
+    "from: 'And the fish that is in the Nile shall die' [Exod 7:18].",
+    "And it said that those who increase possessions in perfection,",
+    "Time will lead them eternally [Ps 48:15],",
+    "and they will buy fish in abundance,",
+    "and they will be eating and drinking and celebrating [1 Sam 30:16],",
+    "while sorrow and worry will remain with the grieved. And the forty-ninth approached and said: I have seen you, O colleague,",
+    "rending the mountains of questions and shattering their rocks [1 Kings 19:11];",
+    "and now my thoughts yearn",
+    "to know the meaning of 'He who increases wives increases witchcraft' [m. Avot 2:7]."
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Alas for men of kindness who are gathered away with none understanding [Isa 57:1]!",
+    "You thought that keshafim ('witchcraft')",
+    "is from 'You shall not let a sorceress live' [Exod 22:17];",
+    "and whoever explained it to you thus, his blood shall be upon him [Lev 20:9]—",
+    "whether beast or man, he shall not live [Exod 19:13]!",
+    "And behold, I cry out over myself: Woe is me, that I sojourn in Meshech [Ps 120:5]!",
+    "It needs to be kesafim ('moneys'), with a samekh, from: 'You shall not give him your money at interest' [Lev 25:37].",
+    "And the sense of this verse is that whoever increases wives, his moneys will increase,",
+    "and the young of his flock and the issue of his herd [Deut 28:18];",
+    "for through the abundance of his dowries, the sun of righteousness will be with healing in its wings [Mal 3:20],",
+    "and he will put grief to flight with his thousands,",
+    "and the outspread of his wings will be",
+    "the full breadth of the lands [Isa 8:8],",
+    "and Time will clothe him in festive garments [Zech 3:4]. And the fiftieth approached and said: I see that we are all joined to idols [Hos 4:17],",
+    "we moan like bears [Isa 59:11],",
+    "and we have taken nine kavs of folly [b. Kiddushin 49b]!",
+    "And now make known to me the meaning of 'He who whitens the face of his fellow in public' [m. Avot 3:11]; ⚠14",
+    "for I do not know the interpretation of the thing or its solution,",
+    "since I have not seen in my days, nor has any man seen in his generation,",
+    "a man who whitens the face of his fellow.",
+    "Indeed, I have seen, and men have seen in their days,",
+    "women hastening their cosmetics [Esth 2:9]",
+    "and whitening their blackness for the sake of the shame of their faces!"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: My brother! Awaken from the sleep of folly:",
+    "this is not the way, and this is not the city [2 Kings 6:19]!",
+    "For 'He who whitens the face of his fellow,'",
+    "according to what the author of the Tosafot wrote in his book,",
+    "is that whitening of the face",
+    "and jesting prank which the jesters perform:",
+    "they make a vessel with which to amuse themselves,",
+    "a span its length and a span its breadth [Exod 28:16],",
+    "hollow [Exod 27:8], and in the middle of it they make",
+    "a dividing partition, to conceal its design.",
+    "The one side he leaves empty,",
+    "and into the second side he throws fine flour.",
+    "And if those who do not understand blow into it,",
+    "though their hairs be like scarlet, they become white as snow [Isa 1:18],",
+    "and they are as though they had not been [Obad 1:16],",
+    "and though they be red as crimson, they become like wool [Isa 1:18].",
+    "And when the congregations assemble,",
+    "they call one of the empty-headed ones and lay schemes [Deut 22:14],",
+    "and they show him the side that is empty—like himself—",
+    "and train him to blow into it time after time;",
+    "and they do so in order to give him confidence,",
+    "so that he will blow into it at their request in the heat of his spirit [Ezek 3:14].",
+    "And he, upon seeing the vessel empty, is confident,",
+    "and thinks himself then to be Simeon ben Shetaḥ,",
+    "for his eyes aresmeared over from seeing [Isa 44:18];",
+    "and he does not know that the other side is a spreading-place for nets [Ezek 26:5] and snares.",
+    "He is ashamed because he was confident [Job 6:20]:",
+    "for suddenly the jester turns his hand",
+    "and brings the side full of fine flour near to his side,",
+    "while he does not know that his calamity has come [Jer 48:16]",
+    "and his spirit within him will be emptied out [Isa 19:3].",
+    "And the jester commands him to blow into it with force,",
+    "and the empty-headed one blows upon the place of the flour,",
+    "while the jester calls out: Behold, I bring My servant the Branch [Zech 3:8]! ⚠15",
+    "And then the flour scatters over his face,",
+    "and over his head and over his beard and over his eyebrows;",
+    "and the empty-headed one gnashes his teeth [Ps 112:10],",
+    "and is bewildered in all his affairs,",
+    "and says: Behold, I recognize what I did not recognize,",
+    "and I know the meaning of 'I have sojourned with Laban' [Gen 32:5]! ⚠16",
+    "And the men of the congregation",
+    "shout over him a great shout [Josh 6:5],",
+    "like the sound of archers between the watering-places [Judg 5:11],",
+    "until the planks of the house and the beams [1 Kings 6:15] shake.",
+    "And this is the meaning of 'He who whitens the face of his fellow in public' [m. Avot 3:11]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ונוח מאויביהם",
+   "note": "Esth 9:16 has ונוח מאויביהם ('and resting [nuaḥ] from their enemies'); the questioner reads ונוח as 'and Noah' (Noaḥ)."
+  },
+  "2": {
+   "he": "ולא תהיינה עוד לאווז",
+   "note": "Ezek 34:28 has ולא תהיינה עוד לבז ('and they shall no longer be for prey [la-baz]'); the questioner mishears לבז as לאווז ('for a goose'), run together with the blessing after the Haftarah."
+  },
+  "3": {
+   "he": "ביום שני מהשבוע",
+   "note": "Immanuel replies in kind, reading לאווז as לו-בז ('on Monday, the sixth day [vav, 6] of the month, and the seventh [zayin, 7]') or playing on לבז ('for Lunes/Monday')."
+  },
+  "4": {
+   "he": "ותלקח אסתר אל המלך אחשורוש",
+   "note": "The questioner reads אל המלך אחשורוש ('to King Ahasuerus') as 'of [belonging to] King Ahasuerus', as if someone took King Ahasuerus's wife Esther away from him."
+  },
+  "5": {
+   "he": "חלוצים תעברו",
+   "note": "In Deut 3:18 חלוצים means 'armed / in battle array'; the questioner takes it from חלץ נעל, 'with shoes removed, barefoot'."
+  },
+  "6": {
+   "he": "היא נתנה לי מן העז",
+   "note": "Gen 3:12 has מן העץ ('of the tree [ets]'); the questioner pronounces צ as ז (as in Italian Jewish pronunciation) and hears מן העז ('of the goat [ez]')."
+  },
+  "7": {
+   "he": "ועתה שלח העז את מקנך",
+   "note": "Exod 9:19 has העז ('gather in safety [ha'ez]'); the questioner reads it as העז ('the goat [ha-ez]')."
+  },
+  "8": {
+   "he": "בורא פרי העז",
+   "note": "The blessing over wine is בורא פרי העץ ('Creator of the fruit of the tree/vine' [m. Berakhot 6:1]); pronounced with z for ts, it sounds like 'Creator of the fruit of the goat'."
+  },
+  "9": {
+   "he": "אל תחרש על רעך",
+   "note": "In Prov 3:29 אל תחרש means 'do not devise [evil]'; the questioner takes חרש literally as 'to plow'."
+  },
+  "10": {
+   "he": "בן חכם ישמח אב",
+   "note": "In Prov 10:1 אב means 'a father'; the questioner takes it as the month of Av."
+  },
+  "11": {
+   "he": "אשר שמתי ערבה ביתו",
+   "note": "In Job 39:6 ערבה means 'the steppe, wilderness'; the questioner takes it as 'willow' (used on Hoshana Rabbah)."
+  },
+  "12": {
+   "he": "אל תפן אל אבן",
+   "note": "Job 36:21 has אל תפן אל און ('do not turn to iniquity [aven]'); the questioner hears אבן ('a stone [even]')."
+  },
+  "13": {
+   "he": "רחם רחמתים",
+   "note": "In Judg 5:30 רחם means 'a damsel, womb' (spoils of war); Immanuel derives רחמניות ('compassionate women') from it in the sense of 'women of the womb, harlots'."
+  },
+  "14": {
+   "he": "המלבין פני חברו ברבים",
+   "note": "Idiomatically 'he who puts his fellow to shame in public' (literally 'makes his face turn white'); the questioner takes it as literally whitening someone's face with cosmetics."
+  },
+  "15": {
+   "he": "עבדי צמח",
+   "note": "Pun on צמח ('Branch') and קמח ('flour')."
+  },
+  "16": {
+   "he": "עם לבן גרתי",
+   "note": "In Gen 32:5 'I have sojourned with Laban'; here punning on לבן (lavan, 'white')."
+  }
+ }
+}

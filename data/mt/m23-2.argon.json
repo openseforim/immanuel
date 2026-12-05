@@ -1,0 +1,483 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 86.9,
+ "cost": 0.164796,
+ "usage": {
+  "prompt_tokens": 11199,
+  "completion_tokens": 6000,
+  "total_tokens": 17199,
+  "cost": 0.164796,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.164796,
+   "upstream_inference_prompt_cost": 0.044796,
+   "upstream_inference_completions_cost": 0.12
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  36,
+  67
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! In the days of my youth [Job 29:4] I desired a pleasant woman,",
+    "fair as the moon, clear as the sun [Song 6:10].",
+    "I desired her with a mighty and cruel desire,",
+    "thinking to be helped by her,",
+    "yet she counted me as a stranger [Job 19:15].",
+    "I pursue her love – and she flees;",
+    "I plead with her with a broken heart – and she cries out bitterly [Zeph 1:14].",
+    "I dwell in the west – and she is in the east;",
+    "and if I dwell in the north – she is in the south;",
+    "and if I am in the lowest Sheol [Deut 32:22] – she soars on high [Job 39:18];",
+    "and if I am on high – she goes down to the pit of destruction [Ps 55:24].",
+    "And I never found rest with her. And it came to pass one day that Time restored the robbery which he had robbed [Lev 5:23],",
+    "and fortune brought me",
+    "to graze in the gardens",
+    "and to gather lilies [Song 6:2],",
+    "and to see whether the vine had budded, whether the pomegranates had bloomed [Song 6:11].",
+    "And as I was walking in the garden in the breeze of the day [Gen 3:8], I stood gazing in wonder [Gen 24:21],",
+    "and I lifted up my eyes and saw [Zech 2:1],",
+    "and behold, the fair one, her eyes like doves by streams of water [Song 5:12],",
+    "shining like the sun in the midst of the sky [Josh 10:13];",
+    "the earth was filled with brightness from her splendour,",
+    "and she was like a work of sapphire pavement and like the very heaven for clearness [Exod 24:10].",
+    "Then, if my heart rejoiced – there is no cause for wonder;",
+    "and I blessed the High above the high [Eccl 5:7].",
+    "And I arose and went with a joyful heart to the fair one,",
+    "who looks forth like the dawn [Song 6:10].",
+    "And I said to her, after begging pardon for the error:",
+    "Peace be upon you, O comely and delicate one [Jer 6:2],",
+    "who are hedged about with the lilies of friendship [Song 7:3]!",
+    "Please, my lady, mistress of kingdoms [Isa 47:5]! How long shall my grieving soul",
+    "pant like a deer for the streams of the waters of your friendship [Ps 42:2],",
+    "while the light of your splendour oppresses me day by day?",
+    "Yet I have done for your sake what no lover has ever done for his beloved;",
+    "and if you would consent – I would lick and kiss the dust of your feet [Isa 49:23]!",
+    "O that, my lady, this time you would reveal to me the hidden thought of your heart,",
+    "which is concealed in your bosom [Job 31:33],",
+    "and no longer lodge your thoughts of iniquity within you [Jer 4:14]!",
+    "If you delight in my desire – here I am;",
+    "and if you refuse my desire – the desire for another gazelle will never afflict me."
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "When the fair one saw me calling out of distress [Ps 118:5],",
+    "while she was in a narrow path [Num 22:24],",
+    "where there was no way to turn right or left [Num 22:26],",
+    "and she remembered what I had done for the sake of her love both yesterday and the day before [Exod 5:8],",
+    "she said in her heart: I ought to have pity on this man,",
+    "and not repay him according to the work of his hands [Lam 3:64].",
+    "It is better for me to remove my love from his heart permanently [Lev 25:23],",
+    "so that he writes it a bill of divorce [Deut 24:1],",
+    "and does not pursue me in the streets and in the squares [Song 3:2] and on all sides,",
+    "as one hunts a partridge on the mountains [1 Sam 26:20].",
+    "I shall ask of this fool",
+    "what he will never be able to do.",
+    "I shall test him with riddles [1 Kings 10:1];",
+    "perhaps the hands of his intellect will be too heavy to save [Isa 59:1].",
+    "If I let him hear my riddle in my parables,",
+    "and he is not able to tell it to me [Judg 14:14],",
+    "then his murmuring against me will cease [Num 17:25]. And she turned to me and lifted up her voice and said:",
+    "Ho, impetuous and bitter lover [Hab 1:6],",
+    "who embitter yourself toward me,",
+    "and whose flesh bristles [Ps 119:120] over me!",
+    "Behold, I swear by the life of the Dread and Awesome One [Hab 1:7],",
+    "that with two things you shall become my groom today [1 Sam 18:21]:",
+    "I will propound to you my riddle [Judg 14:12],",
+    "which I have caught in my net;",
+    "and if fortune decrees that you stand in its secret counsel [Jer 23:22],",
+    "and you are able to tell the riddle,",
+    "behold, I swear by the everlasting God [Gen 21:33]",
+    "that I give you my covenant of peace [Num 25:12],",
+    "and I will no longer curse lovers,",
+    "but I will make my crooked heart straight [Isa 40:4];",
+    "I will make Ephraim ride, Judah shall plow, Jacob shall break clods for me [Hos 10:11]. ⚠1",
+    "But if you do not find out my riddle completely,",
+    "do not ever hope for pleasantness from me,",
+    "and on the day you see my face you shall die [Exod 10:28]. Behold, I lodge in the shade of this apple tree,",
+    "whose fruit is for healing [Ezek 47:12] and whose leaf is green [Jer 17:8],",
+    "and all of it is at ease and quiet [Jer 48:11].",
+    "By this you shall be tested [Gen 42:15],",
+    "whether you find favour in my eyes:",
+    "if you tell me true things [1 Kings 10:6]",
+    "according to the number of the apples that rest upon it,",
+    "and lies and mockeries according to the number of the leaves,",
+    "then I will fulfill the desires of your heart [Ps 37:4];",
+    "and if not – I will hide my eyes from seeing you [Isa 1:15],",
+    "and you shall be like one of the fools [2 Sam 13:13]. When I heard, I blessed: Blessed is the Comforter of mourners,",
+    "who restores a lost thing to its owners!"
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Hear, O splendid form,",
+    "the telling of the riddle and its interpretation [Judg 7:15]!",
+    "Behold, I tell you true things according to the number of the apples:",
+    "All the apples have stems, by which they hang;",
+    "and I will hasten to tell lies according to the number of the leaves:",
+    "Every leaf is of gold and of fine gold [Ps 19:11]."
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "A graceful gazelle by an apple tree arouses",
+    "her lover to take refuge beneath its shadows."
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "verse",
+   "en": [
+    "Step back [Gen 19:9], come not near me [Isa 65:5], until you say",
+    "truths like its apples, and falsehoods too like its leaves."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "verse",
+   "en": [
+    "See stems matching the apples in number,",
+    "and on each and every leaf, fine gold at its edges!"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "In brief speech I reveal your secret, O unique one:",
+    "give me now for a portion the thigh and what is upon it [1 Sam 9:24]! ⚠2"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the pleasant form heard",
+    "the telling of the hidden riddle,",
+    "another spirit was with her [Num 14:24],",
+    "and she said to me with a broken heart:",
+    "The thing has gone forth from the Lord [Gen 24:50]!",
+    "You laid a snare for me and I was caught [Jer 50:24];",
+    "you have found out the riddle that I propounded [Judg 14:18].",
+    "You have acquired me today with your intellect,",
+    "and the light of my splendour, which reigned over every light,",
+    "I have set shining before you;",
+    "and behold, my love is before you and beside you,",
+    "in the sight of the children of my people I give it to you [Gen 23:11]. And I answered and said: My lady! And what will be the pledge [Gen 38:17]",
+    "that you will give me for grain for the famine [Gen 42:19]?",
+    "And she answered and said: Since God has made all this known to you – there is none so wise and discerning as you [Gen 41:39]!",
+    "Cursed be the gazelles",
+    "and the doves of the valleys [Ezek 7:16],",
+    "who hide their eyes from the wise and the clear-sighted [Exod 23:8],",
+    "and lust, to hide their counsel, after the blind and the lame [2 Sam 5:8]!",
+    "Behold, my beloved, you are a cluster of henna [Song 1:14], master of clear songs,",
+    "and I am like a lily among the thorns [Song 2:2];",
+    "and the sages have already said: He kisses the lips who gives a right answer [Prov 24:26].",
+    "And she hastened and stripped off her robe [1 Sam 18:4] and cast it under one of the bushes [Gen 21:15],",
+    "and she said to me: You shall be over my house, and upon your mouth shall I kiss [Gen 41:40], ⚠3",
+    "and you shall never be defrauded of my desire.",
+    "And she drew near to me and kissed me [Gen 27:27],",
+    "her left hand under my head and her right hand embracing me [Song 2:6].",
+    "And her loves were sweet to me,",
+    "and until the day declined [Judg 19:8] we delighted ourselves with loves [Prov 7:18].",
+    "And our love was added to day by day,",
+    "growing greater and greater,",
+    "until in the end death snatched her away,",
+    "and the Gatherer of the souls of the pious gathered her in.",
+    "Thus far reached the story of the fair one. When the Prince heard how my wisdom had helped me,",
+    "and made me ride upon the high places [Deut 32:13] of the graceful doe [Prov 5:19],",
+    "and made me suck honey from her rock",
+    "and oil from the flinty rock [Deut 32:13] to satisfaction,",
+    "he said: Behold, I swear by Him who stretches out the heavens like a curtain [Ps 104:2]",
+    "that you are first over all the burden of the house of lovers [1 Kings 11:28],",
+    "and there is none like you who stretches out the tents of wisdom and sets up her curtains!",
+    "Indeed, old age has made your yoke heavy [1 Kings 12:10],",
+    "and because of it the steps of the chariots [Judg 5:28] of your parables have tarried;",
+    "and from the day that you became diseased in your feet [1 Kings 15:23],",
+    "among the poets of the time your voice has not been heard,",
+    "nor the rumbling of your chariot and the tumult of your wheels [Jer 47:3],",
+    "as we heard them when the friendship of God was upon your tents [Job 29:4]. And I answered and said: My lord! If you had listened to my words [Job 33:1],",
+    "and sat in the council of the discerning,",
+    "then you would know that the matter is not as you yourself thought;",
+    "for in the matter of poetry and eloquence – as my strength was then, so is my strength now [Josh 14:11]!",
+    "And when did I compose sweet poems,",
+    "cast in the thick clay [1 Kings 7:46] of the intellect?",
+    "Only when my limbs [Job 17:7] were sighing and groaning",
+    "when I was diseased in my feet [1 Kings 15:23];",
+    "then I took up my parables,",
+    "and behold, today they are engraved upon the palms [Isa 49:16],",
+    "and upon the necks of men of wisdom like pendants [Prov 1:9],",
+    "and they empty out the gold [Zech 4:12] of the intellect from upon them. And the Prince said: Is this your kindness to your friend [2 Sam 16:17]?",
+    "And why have you not shown me the work of your sculptures [2 Chr 3:10]?"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! I have made in my days glorious poems,",
+    "a двух-mules' burden [2 Kings 5:17].",
+    "Do you think that you have seen them all?",
+    "By your life! Had you seen a tenth of them – you would have stood mute [Dan 10:15];",
+    "and if a man should recount them – the earth would split at their sound [1 Kings 1:40];",
+    "and whoever thinks that he has reached their end – has dreamed a dream [Gen 37:5]!",
+    "And so that you may know that I have not forgotten the poems and will not forget them,",
+    "I will mention the poems that I composed when I was diseased in my feet; hurry and take them [2 Kings 9:13]!",
+    "Let my lord the Prince know that when I was in the city of Ancona,",
+    "I became diseased in my feet [1 Kings 15:23], a severe illness, and it passed on to Azmonah [Num 34:4], ⚠4",
+    "and the hilt also went in after the blade, and it came out at the dirt [Judg 3:22].",
+    "I stood all the days of the Omer like a beaten palm-tree [Jer 10:5];",
+    "I did not approach a woman,",
+    "for my pain was perpetual and my wound incurable [Jer 15:18],",
+    "and the hand of the sickness grew harder and harder [Judg 4:24].",
+    "I was hungry and thirsty;",
+    "I ate no fish and drank no wine.",
+    "I cried out from pain of heart, and from a broken spirit I wailed [Isa 65:14],",
+    "and I forgot joy of heart like one who goes with a flute [Isa 30:29];",
+    "for my pain was total,",
+    "and clearly visible,",
+    "and the physicians were worthless physicians [Job 13:4].",
+    "And while I was in the grip of the pain,",
+    "my soul divined as if by a ghost [1 Sam 28:8],",
+    "and the Lord answered me out of the whirlwind [Job 38:1],",
+    "and I composed this precious poem. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "Who would have believed [Isa 53:1] that all the days of the Omer",
+    "I would sit stiffly, in the likeness of a palm-tree [Jer 10:5],"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "verse",
+   "en": [
+    "for my senses were silenced and I was troubled [Ps 77:5], and there is nothing",
+    "of humanity in me except the matter [Exod 8:10]? ⚠5"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "verse",
+   "en": [
+    "My heart, which meditated on the law of God day and night [Ps 1:2],",
+    "refuses today to say 'And He said.' My steps were hunted [Lam 4:18] and my bones were scattered [Ps 141:7],",
+    "would that Baasha had been my father, and my mother Gomer [Hos 1:3]! ⚠6"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "I remember the days when I sat like a king in the troop [Job 29:25],",
+    "my people waited for me [Job 29:21] and I decreed a word [Job 22:28]."
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "I am in distress, O balm of Gilead [Jer 8:22]! And there is no man who will put",
+    "of you into my jar [Exod 16:33] a full omer [Exod 16:32]."
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the forceful poem [Job 6:25],",
+    "he said: By my life! In your days vision was widespread [1 Sam 3:1].",
+    "And now, let me know, by your life,",
+    "whether you composed another poem about your illness."
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! I composed one about the drunken physicians",
+    "who used to come to inquire after me;",
+    "and when I saw them prophesying [1 Sam 19:20],",
+    "I moaned utterly [Isa 16:7]",
+    "and said: My soul is among lions [Ps 57:5]!",
+    "And behold the poem that I composed about them,",
+    "and cursed them in the name of their gods [1 Sam 17:43]:"
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "verse",
+   "en": [
+    "Hurry, my heart, take for yourself a jar"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "—one—and put there manna, a full omer [Exod 16:33],"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "or from the balm of Gilead [Jer 8:22] take for yourself a homer,"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "to be a balm for a chronic sickness!"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "If I walk outside without a staff [Exod 21:19] –"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "verse",
+   "en": [
+    "then I shall think myself to be Chedorlaomer [Gen 14:1];"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "I shall sit at the head of peoples and decree a word [Job 22:28],"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "and for my redeemers I shall ordain peace [Isa 60:17] and so forth [Ezra 4:10]."
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "In torment you shall lie down [Isa 50:11], O physicians,"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "verse",
+   "en": [
+    "for your molten image is falsehood [Jer 10:14] and you are nothing [Isa 41:24]! ⚠7"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "verse",
+   "en": [
+    "You laugh at me when sorrows muster against me;"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "you see terror [Job 6:21] – and hide your eyes [Isa 1:15]."
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "How can you keep silent, O gluttons and drunkards [Deut 21:20]?"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "Behold, I am drunk with wrath – and not with wine [Isa 51:21]!"
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: By your life, O poet, you have comforted me [Isa 12:1],",
+    "now that you have let me hear such glorious poems as these!",
+    "And now let me know, in your kindness,",
+    "whether you have ever in your life [Gen 48:15] seen the honoured prince Rabbi Kalonymus;",
+    "for I have heard that he alone in this time is desired and beloved, and his is the tongue of gold and the mantle [Josh 7:21],",
+    "and every prince and rhetorician beside him is like a thief found breaking in [Exod 22:1]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ארכיב אפרים יחרוש יהודה ישדד לי יעקב",
+   "note": "Hos 10:11 is used here as an erotic image of submission to her lover."
+  },
+  "2": {
+   "he": "שוק ועליו",
+   "note": "Punning on עליו ('its leaves', matching the rhyme word in 40.2 and 41.2) and 'what is upon it' (the hip/thigh of the beloved, from 1 Sam 9:24)."
+  },
+  "3": {
+   "he": "ועל פיך אשק",
+   "note": "In Gen 41:40 'according to your word shall all my people be ruled'; here literalized as 'upon your mouth shall I kiss'."
+  },
+  "4": {
+   "he": "ועבר עצמונה",
+   "note": "In Num 34:4 'and pass on to Azmon'; here punning on עצם, 'it penetrated to the bone'."
+  },
+  "5": {
+   "he": "החמר",
+   "note": "Philosophical 'matter' (as opposed to form), punning on חמר ('heap' in Exod 8:10, or 'clay')."
+  },
+  "6": {
+   "he": "לו בעשא אבי ואמי גמר",
+   "note": "Punning on the names Baasha (בעשא, 'in decay/moth') and Gomer (גמר, 'an end/destruction'): 'would that my father and mother had come to an end'."
+  },
+  "7": {
+   "he": "נסככם",
+   "note": "'Your molten image' (Jer 10:14) or 'your potion/draught' (medical mixture)."
+  }
+ }
+}

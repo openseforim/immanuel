@@ -1,0 +1,128 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 61.9,
+ "cost": 0.088952,
+ "usage": {
+  "prompt_tokens": 4133,
+  "completion_tokens": 3621,
+  "total_tokens": 7754,
+  "cost": 0.088952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.088952,
+   "upstream_inference_prompt_cost": 0.016532,
+   "upstream_inference_completions_cost": 0.07242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1936,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  25,
+  26
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 25,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Here is the praised lament",
+    "which I composed in the name of her husband: Hoping for peace, and there is none,",
+    "drunken, and not with wine [Isa 51:21],",
+    "over the taking away of the delight of every eye [Ezek 24:16],",
+    "the lady of praises,",
+    "fruit of holiness for giving praise [Lev 19:24],",
+    "a woman of valor [Prov 31:10], great in deeds [2 Sam 23:20],",
+    "the beloved of my soul [Jer 12:7] and the delight of my joy,",
+    "a seal upon my heart and a seal upon my arm [Song 8:6],",
+    "the blossom of humility and the head of those called to her,",
+    "a wife of youth [Isa 54:6], Esther, finding favor in the eyes of all who saw her [Esth 2:15]!",
+    "Who has purposed this against you, Esther, the crowning one [Isa 23:8],",
+    "a crown of beauty and a diadem of glory [Isa 28:5]?",
+    "Who would have believed that your light would grow dim,",
+    "and the fine gold [Lam 4:1] of your majesty and your splendor would be changed?",
+    "Cursed is the ground because of you [Gen 3:17]!",
+    "Alas, delight of my soul, my dove, my perfect one [Song 5:2]!",
+    "Alas, fruitful vine in the recesses of my house [Ps 128:3]!",
+    "Alas, beloved of my soul and my chief joy [Ps 137:6]!",
+    "Alas, peace of my house and my resting place!",
+    "Alas, righteous woman! Alas, merciful woman!",
+    "Alas, modest woman! Alas, peaceful woman!",
+    "Woman of Aaron's stock, moon-bright woman, wakeful woman! ⚠1",
+    "Because of your parting I have walked in gloom [Mal 3:14],",
+    "and grief has lengthened its furrow upon my back [Ps 129:3].",
+    "Have you heard my sighs?",
+    "Have you seen my tears,",
+    "how they drop like rain [Deut 32:2],",
+    "how waters flow [Ps 147:18] and streams flood [Ps 78:20]?",
+    "Show me your face, let me hear your voice [Song 2:14],",
+    "that my soul may live because of you [Gen 12:13]!",
+    "Have you heard, delight of my soul, the voice of your sons crying out in the bitterness of their soul?",
+    "They have girded on sackcloth, they have cast dust upon their heads [Lam 2:10];",
+    "they raise a cry of destruction [Isa 15:5],",
+    "and like chaff from the threshing-floor they are storm-tossed [Hos 13:3].",
+    "They rebuke the comforters;",
+    "they say: The terror is great, and there is no room for consolations!",
+    "Alas, wife of my youth!",
+    "In whose hand have you left my youths,",
+    "whom you dandled and whom you reared [Lam 2:22],",
+    "for whom you toiled and whom you raised?",
+    "Who will comfort them from their pain,",
+    "and who will quiet the tumult of their heart?",
+    "You used to hover over my fledglings [Deut 32:11];",
+    "they dwelt in safety by you, and over them you sheltered all the day [Deut 33:12].",
+    "And now, how have your mercies turned cruel toward them,",
+    "and your consolations become estranged from them!",
+    "They cry out before you—and none turns to them;",
+    "they rend the enclosure of their heart [Hos 13:8]—and there is no voice and none answering [1 Kings 18:26].",
+    "What will your father and your mother do, who loved you as they loved their own soul [1 Sam 20:17]?",
+    "And what will your brothers and your sisters say—when you were the crown of their head [Lam 5:16]?",
+    "What will the husband of your youth do—when he will see you no more,",
+    "when he longs to see your face—and will not find you?",
+    "What will your sons do, sated with bitterness,",
+    "mourners for a mother, going about in gloom, weeping at the head of the night-watches [Lam 2:19],",
+    "whom people comfort, yet they will not be comforted—",
+    "clusters of bitterness are theirs [Deut 32:32]!",
+    "What shall I speak and how shall I clear myself [Gen 44:16], O wife of my youth,",
+    "when you have become one of those who trouble me [Judg 11:35]?",
+    "Never will I be comforted over you,",
+    "because I was not present before you ⚠2",
+    "to bemoan you and to eulogize you",
+    "as befits your honor.",
+    "And now, you have indeed gone away [Gen 31:30],",
+    "because you longed deeply [Gen 31:30]",
+    "to go after so-and-so and so-and-so, my grandchildren—why did you steal our hearts and lead them away like captives of the sword [Gen 31:26]? O that the Gatherer of holy souls may gather in your soul,",
+    "and the glory of the Lord gather you in [Isa 58:8]!"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "prose",
+   "en": [
+    "And this is the lament which I composed in the name of her sons,",
+    "her pleasant plantings [Isa 17:10]:"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "אהרונית סהרונית ערונית",
+   "note": "Three coined feminine epithets: of priestly (Aaronide) lineage; bright as the moon (סהר); and alert/watchful (ער), or else refined/urban (עיר)."
+  },
+  "2": {
+   "he": "על אשר לא הייתי על פניך",
+   "note": "Literally 'upon your face,' meaning present with you at the time of your death (playing on Gen 11:28)."
+  }
+ }
+}

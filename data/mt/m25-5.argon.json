@@ -1,0 +1,474 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 39.0,
+ "cost": 0.078744,
+ "usage": {
+  "prompt_tokens": 5271,
+  "completion_tokens": 2883,
+  "total_tokens": 8154,
+  "cost": 0.078744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.078744,
+   "upstream_inference_prompt_cost": 0.021084,
+   "upstream_inference_completions_cost": 0.05766
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  145,
+  196
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 145,
+   "kind": "verse",
+   "en": [
+    "This is my kindness with my friend [2 Sam 16:17], that whoever",
+    "finds me says: Surely I have become rich! [Hos 12:9]"
+   ]
+  },
+  {
+   "b": 146,
+   "kind": "verse",
+   "en": [
+    "And when a man is satisfied with me,",
+    "he says: I have lacked nothing! [Deut 2:7]"
+   ]
+  },
+  {
+   "b": 147,
+   "kind": "verse",
+   "en": [
+    "From the heart of a prisoner I remove sorrow,",
+    "joy and gladness I have awakened for him,"
+   ]
+  },
+  {
+   "b": 148,
+   "kind": "verse",
+   "en": [
+    "and to bring him to his desired haven [Ps 107:30]",
+    "with the oars of my intellect I have rowed."
+   ]
+  },
+  {
+   "b": 149,
+   "kind": "verse",
+   "en": [
+    "They were dwellers in the dust [Isa 26:19], on the day upon",
+    "their heart a dew of lights [Isa 26:19] I rained down."
+   ]
+  },
+  {
+   "b": 150,
+   "kind": "verse",
+   "en": [
+    "A man who has not drunk wine grows faint,",
+    "he says: I have retained no strength! [Dan 10:8]"
+   ]
+  },
+  {
+   "b": 151,
+   "kind": "verse",
+   "en": [
+    "I have been the joy of creatures,",
+    "and the year of their goodness I have crowned [Ps 65:12]."
+   ]
+  },
+  {
+   "b": 152,
+   "kind": "verse",
+   "en": [
+    "From my birth is the dew of my youth [Ps 110:3];",
+    "when I grow old, then my glory grows great."
+   ]
+  },
+  {
+   "b": 153,
+   "kind": "verse",
+   "en": [
+    "From the day Noah planted a vineyard [Gen 9:20],",
+    "to reign over the world I was crowned."
+   ]
+  },
+  {
+   "b": 154,
+   "kind": "verse",
+   "en": [
+    "In me let everyone who glories glory [Jer 9:23];",
+    "above all delights I have been called happy,"
+   ]
+  },
+  {
+   "b": 155,
+   "kind": "verse",
+   "en": [
+    "and to show the peoples my beauty [Esth 1:11],",
+    "upon my skin I have not sewed sackcloth [Job 16:15]; ⚠1"
+   ]
+  },
+  {
+   "b": 156,
+   "kind": "verse",
+   "en": [
+    "naked they see me, yet I am not ashamed [Gen 2:25],",
+    "I am not abashed, for I am glorious."
+   ]
+  },
+  {
+   "b": 157,
+   "kind": "verse",
+   "en": [
+    "Every man desires to kiss my mouth,",
+    "and in the eyes of those who see me I am precious;"
+   ]
+  },
+  {
+   "b": 158,
+   "kind": "verse",
+   "en": [
+    "prince and merchant alike seek my face,",
+    "and the face of another I have not sought."
+   ]
+  },
+  {
+   "b": 159,
+   "kind": "verse",
+   "en": [
+    "I remove speech from the trusty [Job 12:20],",
+    "and the tongue of stammerers I have made strong;"
+   ]
+  },
+  {
+   "b": 160,
+   "kind": "verse",
+   "en": [
+    "I separate hearts that are joined together,",
+    "a lover with a young doe I have joined,"
+   ]
+  },
+  {
+   "b": 161,
+   "kind": "verse",
+   "en": [
+    "and virgins I have made to speak [Zech 9:17], and into the hand",
+    "of the lovers I have delivered them."
+   ]
+  },
+  {
+   "b": 162,
+   "kind": "verse",
+   "en": [
+    "All the lovers have sacrificed to me,",
+    "and have burned incense to my net [Hab 1:16],"
+   ]
+  },
+  {
+   "b": 163,
+   "kind": "verse",
+   "en": [
+    "for by them their portion is fat [Hab 1:16],",
+    "and to provide their allotted portion I have hastened."
+   ]
+  },
+  {
+   "b": 164,
+   "kind": "verse",
+   "en": [
+    "Every path I tread, light has shone [Job 22:28];",
+    "a word I have decreed is established for me [Job 22:28]."
+   ]
+  },
+  {
+   "b": 165,
+   "kind": "verse",
+   "en": [
+    "Men thought to bury me—",
+    "how many of them have I buried already!"
+   ]
+  },
+  {
+   "b": 166,
+   "kind": "verse",
+   "en": [
+    "They meant to kill me—and by the strength",
+    "of my hands I have prevailed over them all."
+   ]
+  },
+  {
+   "b": 167,
+   "kind": "verse",
+   "en": [
+    "What they permitted, I forbade;",
+    "what they forbade, I permitted; ⚠2"
+   ]
+  },
+  {
+   "b": 168,
+   "kind": "verse",
+   "en": [
+    "and when they laughed, then I wept;",
+    "when they wept, then I sang [Eccl 3:4];"
+   ]
+  },
+  {
+   "b": 169,
+   "kind": "verse",
+   "en": [
+    "and when they broke through, I built;",
+    "and when they built, then I tore down [Eccl 3:3];"
+   ]
+  },
+  {
+   "b": 170,
+   "kind": "verse",
+   "en": [
+    "and when they plucked up, I planted;",
+    "and when they planted, I plucked up [Eccl 3:2];"
+   ]
+  },
+  {
+   "b": 171,
+   "kind": "verse",
+   "en": [
+    "and when they spoke, I kept silent;",
+    "and when they kept silent, then I spoke [Eccl 3:7];"
+   ]
+  },
+  {
+   "b": 172,
+   "kind": "verse",
+   "en": [
+    "and when they kept, I cast away;",
+    "and when they cast away, I kept [Eccl 3:6];"
+   ]
+  },
+  {
+   "b": 173,
+   "kind": "verse",
+   "en": [
+    "a strong bond I untie, and a covenant",
+    "made between friends I have broken;"
+   ]
+  },
+  {
+   "b": 174,
+   "kind": "verse",
+   "en": [
+    "I have plundered a city, indeed kingdoms,",
+    "and the boundaries of peoples I have removed [Isa 10:13];"
+   ]
+  },
+  {
+   "b": 175,
+   "kind": "verse",
+   "en": [
+    "and the foundations of a city I have laid bare [Mic 1:6], indeed",
+    "the stones of a city I have poured down into the valley [Mic 1:6]."
+   ]
+  },
+  {
+   "b": 176,
+   "kind": "verse",
+   "en": [
+    "Like the host of the height in the habitation [Isa 24:21, Hab 3:11] I have remained,",
+    "and I alone am left a prophet [1 Kings 18:22];"
+   ]
+  },
+  {
+   "b": 177,
+   "kind": "verse",
+   "en": [
+    "the sun and the moon have grown dark [Joel 2:10, 4:15], yet",
+    "my light shines [Job 31:26], I have not grown dark!"
+   ]
+  },
+  {
+   "b": 178,
+   "kind": "verse",
+   "en": [
+    "Whether it will be or will not be,",
+    "in a great congregation I have proclaimed righteousness [Ps 40:10];"
+   ]
+  },
+  {
+   "b": 179,
+   "kind": "verse",
+   "en": [
+    "men trusted in my vows—yet",
+    "I have not fulfilled what I vowed;"
+   ]
+  },
+  {
+   "b": 180,
+   "kind": "verse",
+   "en": [
+    "a vineyard I did not plant, I vintage;",
+    "a field I do not sow, I have reaped."
+   ]
+  },
+  {
+   "b": 181,
+   "kind": "verse",
+   "en": [
+    "Against me the wise of the world have opened their mouth [Ps 22:14];",
+    "they said that I was stubborn and rebellious;"
+   ]
+  },
+  {
+   "b": 182,
+   "kind": "verse",
+   "en": [
+    "and to blind my eyes they thought—",
+    "yet their eyes I have blinded; ⚠3"
+   ]
+  },
+  {
+   "b": 183,
+   "kind": "verse",
+   "en": [
+    "and while they thought that they had drunk me,",
+    "upon the vault of their head I entrenched myself;"
+   ]
+  },
+  {
+   "b": 184,
+   "kind": "verse",
+   "en": [
+    "I laid bare the hidden things of their hearts,",
+    "and within them I left no secret [b. Eruvin 65a];"
+   ]
+  },
+  {
+   "b": 185,
+   "kind": "verse",
+   "en": [
+    "they despised me because I was sold—",
+    "they forgot that I sold them;"
+   ]
+  },
+  {
+   "b": 186,
+   "kind": "verse",
+   "en": [
+    "day by day I make men drunk without end,",
+    "yet in all my days I have never been drunk;"
+   ]
+  },
+  {
+   "b": 187,
+   "kind": "verse",
+   "en": [
+    "and though I was trampled by their feet,",
+    "I remember that I have chastised many [Job 4:3]."
+   ]
+  },
+  {
+   "b": 188,
+   "kind": "verse",
+   "en": [
+    "Men brought out an evil report of me—",
+    "they fell into the pit I dug [Ps 7:16];"
+   ]
+  },
+  {
+   "b": 189,
+   "kind": "verse",
+   "en": [
+    "and when they conspired against me,",
+    "within their hearts I was then bound;"
+   ]
+  },
+  {
+   "b": 190,
+   "kind": "verse",
+   "en": [
+    "they had no hands [Josh 8:20]",
+    "on the day I hid my face from them [Deut 31:18]."
+   ]
+  },
+  {
+   "b": 191,
+   "kind": "verse",
+   "en": [
+    "I broke the heads of the sea-monsters [Ps 74:13],",
+    "and by my strength I split the sea [Ps 74:13];"
+   ]
+  },
+  {
+   "b": 192,
+   "kind": "verse",
+   "en": [
+    "they did not escape from the hand of my net;",
+    "they dreamed, but I interpreted;"
+   ]
+  },
+  {
+   "b": 193,
+   "kind": "verse",
+   "en": [
+    "the dreaded ones I brought low to the ground [Isa 25:12],",
+    "princes I covered with dust [2 Sam 16:13]."
+   ]
+  },
+  {
+   "b": 194,
+   "kind": "verse",
+   "en": [
+    "And as I sat alone in silence [Lam 3:28, Ps 62:2],",
+    "my heart trusted, and I was helped [Ps 28:7];"
+   ]
+  },
+  {
+   "b": 195,
+   "kind": "verse",
+   "en": [
+    "yet when waters flowed over",
+    "my head, I said: I am cut off! [Lam 3:54] ⚠4"
+   ]
+  },
+  {
+   "b": 196,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince and the congregations heard",
+    "the voice of the song that makes the hinds calve [Ps 29:9],",
+    "they blessed Him who is glorious in holiness, awesome in praises [Exod 15:11],",
+    "who has such as this in His world [b. Berakhot 58b],",
+    "and all the people returned to their place [1 Sam 14:46]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "על גלדי שק לא תפרתי",
+   "note": "That is, the wine is served in clear glass rather than a leather skin or sackcloth-covered vessel."
+  },
+  "2": {
+   "he": "את שהתירו אסרתי את שאסרו התרתי",
+   "note": "Also: \"what they untied, I bound; what they bound, I untied.\""
+  },
+  "3": {
+   "he": "לעור עיני",
+   "note": "\"My eyes\" (עיני) also means \"my color, my appearance\" (as of wine in the cup, Prov 23:31), which drinkers dilute with water."
+  },
+  "4": {
+   "he": "צפו מים על ראשי אמרתי נגזרתי",
+   "note": "Refers to wine being ruined when too much water is poured into it."
+  }
+ }
+}

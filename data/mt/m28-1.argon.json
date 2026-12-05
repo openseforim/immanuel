@@ -1,0 +1,245 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 68.3,
+ "cost": 0.10806,
+ "usage": {
+  "prompt_tokens": 7160,
+  "completion_tokens": 3971,
+  "total_tokens": 11131,
+  "cost": 0.10806,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.10806,
+   "upstream_inference_prompt_cost": 0.02864,
+   "upstream_inference_completions_cost": 0.07942
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  1,
+  8
+ ],
+ "title_en": "The Twenty-Eighth Maḥberet: Which Is the Maḥberet of Hell and Eden",
+ "short_en": "Immanuel's vision after his sixtieth year, guided by Daniel through Hell and Eden.",
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said the author, Immanuel, son of the honorable Rabbi Solomon, the memory of the righteous be for a blessing [Prov 10:7]:"
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "After sixty of my years had passed,",
+    "and the pangs of mortality were coming toward me in haste [Isa 5:26],",
+    "behold, all of a sudden [Num 6:9], a living man, of many deeds [2 Sam 23:20], of holy seed [Isa 6:13], closed his day,",
+    "and he was younger than I in days [Job 30:1].",
+    "And when I saw it, terrors fell upon me [Ps 55:5],",
+    "and I said: Woe is me [Ps 120:5], the fool who hides himself!",
+    "How can I not be ashamed and not be confounded [Isa 45:17],",
+    "when I have acted wickedly,",
+    "and have sinned and done iniquity and transgressed [1 Kings 8:47; Dan 9:5],",
+    "and have sunk in the mire of the deep of Time [Ps 69:3],",
+    "and have robbed God and men [Mal 3:8],",
+    "and have multiplied my guilts and my willful sins",
+    "more than all who were before me [1 Kings 16:25, Eccl 2:9]?",
+    "And behold, all of a sudden [Num 6:9] they will call me on high [Hos 11:7],",
+    "and they will bear me upon the shoulder, they will carry me [Isa 46:7],",
+    "and those who know my name will seek me and will not find me [Prov 1:28, Hos 5:6].",
+    "And what is the provision",
+    "that I have prepared for the day of parting",
+    "for my devastated soul?",
+    "What shall I speak and how shall I justify myself [Gen 44:16] and what shall I hope for,",
+    "if the mercies of Him who forgives and pardons do not come to meet me [Ps 59:11]?"
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And while I was taking such things as these to my heart [Lam 3:21],",
+    "my heart grew hot within me [Ps 39:4],",
+    "and the sluices of my tears were opened [Gen 7:11],",
+    "and my groanings were poured out like water [Job 3:24],",
+    "and I made a great and grievous mourning [Gen 50:10],",
+    "thinking that the end of my sorrowing soul would be unto destruction [Num 24:20],",
+    "because I had been a tributary bondman to my inclination [Gen 49:15].",
+    "And I said: Where then is Daniel, man greatly beloved [Dan 10:11], and where is your wisdom?",
+    "Oh that I knew where I might find you [Job 23:3]!",
+    "I would come even to your seat [Job 23:3];",
+    "I would ask you, and you would inform me [Job 42:4],",
+    "and from the stream of your delights you would satisfy me [Ps 36:9],",
+    "and you would let me know the measure of my days and my end [Ps 39:5],",
+    "and show me the place of my rest [Isa 66:1] and my lying down!"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And while I was sinking in the mire of the deep of grief [Ps 69:3],",
+    "and my tear was like a flowing brook [Prov 18:4],",
+    "and I spent the night sated with grief and sighing,",
+    "behold, a dread, a great darkness fell upon me [Gen 15:12],",
+    "and a vision appeared to me [Dan 8:1],",
+    "and I was by the stream Ulai [Dan 8:2],",
+    "and my heart went forth, running and returning like the appearance of a flash of lightning [Ezek 1:14].",
+    "And I lifted up my eyes and saw [Zech 2:1], and behold, a great and strong wind [1 Kings 19:11],",
+    "hovering [Gen 1:2] and growing mighty,",
+    "rending mountains and shattering rocks [1 Kings 19:11],",
+    "and after the wind an earthquake [1 Kings 19:11], at the sound of which my ears tingled [1 Sam 3:11, Hab 3:16],",
+    "and my eyes ran down with streams of water [Ps 119:136, Lam 3:48];",
+    "and after the earthquake a fire, and a still small voice [1 Kings 19:12],",
+    "and a light sevenfold, as the light of the sun [Isa 30:26].",
+    "And behold, an old man, wrapped in a robe [1 Sam 28:14], passing before me,",
+    "and his appearance was like the appearance of an angel of the Lord [Judg 13:6].",
+    "And when I saw him, I was troubled [Ps 77:5],",
+    "and I fell to the ground at my full length [1 Sam 28:20] and became mute [Dan 10:15].",
+    "And when the man saw that I retained no strength [Dan 10:8],",
+    "he said to me: What ails you, O sleeper [Jonah 1:6]? Shall I not seek rest for you [Ruth 3:1]?",
+    "Arise, for this is not the resting place [Mic 2:10]!",
+    "Today I shall find relief for you,",
+    "and grief and sighing shall flee away [Isa 35:10].",
+    "And as he spoke with me, I was strengthened [Dan 10:19],",
+    "and I took hold of the skirt of his robe [1 Sam 15:27],",
+    "and I licked [Isa 49:23] and kissed the dust of his feet,",
+    "and I said to him: Please, my lord! If now I have found favor in your eyes, I and your people [Exod 33:16],",
+    "tell me, please, your name [Gen 32:30]!",
+    "And he said to me: I am Daniel, man greatly beloved [Dan 10:11],",
+    "whom you called while your eyes were running down with water [Lam 1:16].",
+    "At the beginning of your supplications a word went forth [Dan 9:23] to show you awesome things [Ps 65:6] and riddles;",
+    "today I shall show you fortified things [Jer 33:3] and secrets.",
+    "Open your eyes and see [2 Kings 19:16],",
+    "and understand the matter, and have understanding of the vision [Dan 9:23];",
+    "for on your account I have been sent, and now I have come [Dan 10:12],",
+    "and to give you skillful understanding I have come forth [Dan 9:22].",
+    "Ask it either in the depth, or in the height above [Isa 7:11], ⚠1",
+    "for I cannot tarry [Gen 19:16].",
+    "And I said to him: Would that it be pleasing before you, my lord, to show me the world that is wholly long [b. Kiddushin 39b],",
+    "and Hell, which since yesterday is arranged [Isa 30:33] for the wicked,",
+    "and to make known to me the place of my encamping [2 Kings 6:8]",
+    "after my death,",
+    "and what is the house that you will build for me, and what is the place of my rest [Isa 66:1]!",
+    "Draw me, and I will run after you [Song 1:4]!",
+    "And he said: I will do according to your word [1 Kings 17:13]!",
+    "And the man asked me and said: Where shall we turn first?",
+    "And I answered and said: Hell shall be first, and Eden shall be last."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "saying",
+   "en": [
+    "Hell"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And the man said to me: Take hold of the skirt of my robe [Zech 8:23] and grasp it,",
+    "so that no air can come between me and you [Job 41:8];",
+    "for the place to which we turn is a parched land [Jer 17:6],",
+    "a shadow of death, without any order [Job 10:22],",
+    "called by its name 'The Valley of the Corpses' [Jer 31:40].",
+    "And I took hold of the skirt of his robe [1 Sam 15:27], my thoughts trembling,",
+    "and as we went on we were descending.",
+    "And the way was a way not cast up [Jer 18:15],",
+    "gloom of anguish and thick darkness [Isa 8:22],",
+    "and crooked paths [Judg 5:6];",
+    "we saw nothing there but lightnings and thunders [Exod 19:16],",
+    "and we heard nothing but a voice as of women in travail,",
+    "and anguish as of those who bring forth their first child [Jer 4:31];",
+    "and I called the name of that day a day of wrath [Zeph 1:15].",
+    "And at the last we reached a tottering bridge, and beneath it a raging torrent [Isa 30:28],",
+    "as though it robbed and snatched away the heart of those who saw it,",
+    "and then my soul began to faint [Jonah 2:8].",
+    "And at the head of the bridge was a gate, and there was the flame of the whirling sword [Gen 3:24],",
+    "and the man said to me: This is called the Gate of Shallekheth [1 Chr 26:16], ⚠2",
+    "and all who depart from the world and whose camp is to be in Hell,",
+    "their faces are set this way [Jer 50:5].",
+    "Let us not depart from here for an hour or two,",
+    "and we shall see of those who pass away from the world by the tens of thousands [Ps 68:18],",
+    "about two cubits above the face of the earth [Num 11:31],",
+    "and how angels of death [Prov 16:14] lead them",
+    "to a land of drought and the shadow of death [Jer 2:6].",
+    "Afterward we shall inquire of them in their pits,",
+    "and you shall see what their end is [Deut 32:20].",
+    "And there is no need to wonder at their pain,",
+    "and at the greatness of their evil and their sorrow,",
+    "for they are a perverse generation, children in whom is no faithfulness [Deut 32:20],",
+    "and therefore their sword shall enter into their own heart [Ps 37:15].",
+    "And while we were sitting there",
+    "and listening to the sound of terrors,",
+    "behold, we heard a voice as of a woman in travail [Jer 4:31], and it terrified us:",
+    "the voice of ones saying: Our hope is lost, we are clean cut off [Ezek 37:11]!",
+    "And when they drew near to us, we saw",
+    "a band of angels of evil [Ps 78:49] passing by,",
+    "dragging corpses [Jer 15:3] by hundreds and by thousands [1 Sam 29:2].",
+    "And as they passed through the gate, they would say to each one of them: Son of man, who were sated with the choicest of the world [Gen 43:11],",
+    "and robbed God and men [Mal 3:8],",
+    "and cast off the law of instruction [Prov 15:32],",
+    "behold, you shall vomit up what you have swallowed [Job 20:15],",
+    "and you shall reap the fruit of your deeds [Jer 17:10] that you have sown;",
+    "behold, the reward of your work you shall find:",
+    "let him who enters enter, and let him who goes out not go out [Josh 6:1]!",
+    "And those dragged and hauled cry out with a bitter voice,",
+    "and groan the groanings of a mortally wounded man [Ezek 30:24],",
+    "knowing that they will suck the poison of asps [Job 20:16]."
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And the man said to me: Have you seen the lost sheep [Jer 50:6],",
+    "who are destined to be a target for the arrows [Lam 3:12] of Hell?",
+    "You shall yet again see shortly",
+    "of those who perish, as the stars of the heavens for multitude [Deut 1:10]."
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And when we crossed the bridge, we came into the nethermost parts of the earth [Ps 63:10, Ezek 31:14],",
+    "and all who saw me would say to me: How have you broken forth a breach upon yourself [Gen 38:29]?",
+    "And there we saw a great pyre in a land of thick darkness [Jer 2:31];",
+    "its flashes were flashes of fire, a flame of the Lord [Song 8:6];",
+    "its pyre was fire and much wood [Isa 30:33],",
+    "night and day it shall not be quenched [Isa 34:10].",
+    "And the man said to me: This pyre,",
+    "which burns like a stream of brimstone [Isa 30:33],",
+    "is for the souls that have deeply revolted [Isa 31:6];",
+    "and if you desire to know the name of the wicked who are in it and concerning them,",
+    "look closely at their names engraved upon their foreheads."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "העמק שאלה או הגבה",
+   "note": "In Isa 7:11, שאלה can be read either as 'ask' (from שאל) or 'to Sheol' (the netherworld); here it also anticipates the request to see both Hell below and Eden above."
+  },
+  "2": {
+   "he": "שער שלכת",
+   "note": "A Temple gate in 1 Chr 26:16; here used for its literal sense, 'the Gate of Casting Out'."
+  }
+ }
+}

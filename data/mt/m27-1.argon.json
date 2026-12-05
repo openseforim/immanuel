@@ -1,0 +1,499 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 82.7,
+ "cost": 0.174408,
+ "usage": {
+  "prompt_tokens": 11162,
+  "completion_tokens": 6488,
+  "total_tokens": 17650,
+  "cost": 0.174408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.174408,
+   "upstream_inference_prompt_cost": 0.044648,
+   "upstream_inference_completions_cost": 0.12976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  1,
+  33
+ ],
+ "title_en": "The Twenty-Seventh Maḥberet: Which is the Maḥberet of the Constellations",
+ "short_en": "A contest of wisdom between Immanuel and the Prince on the planets and constellations.",
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Immanuel the author said: I was with the Prince in the days of youth in the city of Vienna, ⚠1",
+    "and while we were roaming through its streets, one this way and one that way [2 Kings 4:35],",
+    "on the festivals and the appointed seasons [Ezek 46:11],",
+    "we saw a company of men gathered together,",
+    "thinking that they were speaking words of wisdom,",
+    "though there is none among them who knows how long [Ps 74:9]:",
+    "this one asks and that one answers,",
+    "this one taunts and that one disparages,",
+    "this one shouts and that one seeks a pretext against him [2 Kings 5:7]—",
+    "there is a sound of war in the camp [Exod 32:17]!",
+    "There is no agreement among them about anything.",
+    "Some of them tell of deeds that already were [Eccl 1:10],",
+    "and some of them say: Such-and-such a king prevailed,",
+    "and came into the lands and overflowed and passed through [Dan 11:40];",
+    "and some of them say: I was by the river Chebar [Ezek 1:1],",
+    "and some nobles of the peoples were gathered together [Ps 47:10],",
+    "and longed to speak pleasant things,",
+    "and they prophesied, and did not cease [Num 11:25];",
+    "without knowledge they speak, and their words are without insight [Job 34:35].",
+    "And there was in my heart as it were a burning fire shut up in my bones, and I was weary with holding it in [Jer 20:9]."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And I said to the Prince: Have you seen what they are doing [Ezek 8:6],",
+    "as though they were plundering the threshing-floors [1 Sam 23:1],",
+    "or like mighty men trampling in battle [Zech 10:5]?",
+    "There is no man among them who conducts his words with justice [Ps 112:5],",
+    "and each one of them makes foolish the counsel of his fellow [2 Sam 15:31].",
+    "How long shall we keep silent [2 Kings 7:9],",
+    "and not draw near to the battle line,",
+    "and bring forth from our mouths the beryls?",
+    "Come, let us go down, and there confound their speech [Gen 11:7],",
+    "and show them that their counsel has become brutish [Jer 10:21],",
+    "and let us know what their end will be [Deut 32:20],",
+    "and let us make them hear the pearls of our words,",
+    "and play with them as with a bird, and bind them for our maidens [Job 40:29]! And the Prince said to me: May God answer with your peace [Gen 41:16],",
+    "and may your name be remembered for good!",
+    "I am as you are, my people as your people [1 Kings 22:4];",
+    "incline me to whatever you desire [Prov 21:1];",
+    "call, and I will say: Here I am [Isa 58:9]! And I said to the Prince: And what is the wisdom in which we shall speak,",
+    "and muster our forces over it [Eccl 10:10]?"
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Let me find favor in your eyes [Gen 34:11], and let us speak of the science of the constellations,",
+    "and then you will see whether I turn the shadow backward ten steps [2 Kings 20:10],",
+    "and whether I know the gates of Makhon and Vilon [b. Hagigah 12b],",
+    "and whether I can say: Sun, stand still in Gibeon, and Moon, in the valley of Aijalon [Josh 10:12]!",
+    "For I am the one who sits first in the science of the constellations [Esth 1:14],",
+    "and the hand of all the people is afterward [Deut 17:7].",
+    "Let me not show partiality to any man, nor give flattering titles to any human [Job 32:21];",
+    "for I will tear down, and it cannot be built up [Job 12:14];",
+    "so that if a man can count the dust of the earth, then my wisdom too shall be counted [Gen 13:16].",
+    "Therefore call, and I will answer [Job 13:22],",
+    "and let us not turn to another science.",
+    "And then you will see that these men will find no answer [Job 32:3],",
+    "for the place is a place for cattle [Num 32:1],",
+    "and they will keep a muzzle on their mouth [Ps 39:2],",
+    "for it shall be night to them, without vision, and darkness to them, without divining [Mic 3:6]. And I said to the Prince: Draw me after you [Song 1:4];",
+    "behold, would that it might be according to your word [Gen 30:34]!"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And we drew near to the elders and the princes,",
+    "and I said to them: Hear now, you rebels [Num 20:10]! ⚠2",
+    "Shall windy words have an end [Job 16:3]?",
+    "Either let a man be a man, or let him be a mandrake!",
+    "This day is holy to the Lord [Neh 8:9], an offering of praise [Lev 19:24];",
+    "it is no time to speak words of mockery [Job 17:2],",
+    "and to tell of dreams and vanities [Eccl 5:6].",
+    "Either let us speak of a matter of lofty wisdom, or let us keep silent!",
+    "Do you not know that he who pursues empty things will have his fill of poverty [Prov 28:19]?",
+    "Behold, how good and how pleasant it is [Ps 133:1] that what we have inherited of wisdom we should bequeath! And the people were silent, and answered me not a word [1 Kings 18:21];",
+    "and insolence prevailed in the heart of some of them,",
+    "and it swept through them and overflowed and passed on [Isa 8:8]."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Instead of speaking today words of delusions [Isa 30:10],",
+    "now that the noises have ceased [Exod 9:29],",
+    "let us speak of the praised sciences,",
+    "and let us mention the nature of the twelve constellations;",
+    "and instead of hearing the matters of the terebinth and the oak when they cast their leaves [Isa 6:13],",
+    "and of Athaliah reigning [2 Kings 11:3],",
+    "let us speak of the nature of the seven planets [b. Shabbat 156a],",
+    "and of the secrets of God who redeemed us,",
+    "and brought us up out of the pit of tumult, out of the miry clay [Ps 40:3],",
+    "which we have heard and known, and our fathers have told us [Ps 78:3]. And I said to the Prince: Draw me after you [Song 1:4];",
+    "open your mouth, and let your words give light [Ps 119:130]!"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Who is like Saturn for divine wisdom?",
+    "And who is like Jupiter, the key of the woman in childbirth [b. Ta'anit 2a]? ⚠3",
+    "And who is like Mars over motion and inclination?",
+    "And who is like the Sun over kingship and exaltation?",
+    "And who is like Venus over beauty and abundance?",
+    "And who is like Mercury, whose hand is upon script and writing [m. Avot 5:6]?",
+    "And who is like the Moon—flowing with milk and honey is she, and this is her fruit [Num 13:27]!"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Who is like Saturn, whose way is in the sea [Ps 77:20]?",
+    "And who is like Jupiter, peering through his lattice [Song 2:9]?",
+    "And who is like Mars in his shedding of blood?",
+    "And who is like the Sun when he reigns over the stars of God [Isa 14:13]?",
+    "And who is like Venus in desire, to set his array in order?",
+    "And who is like Mercury when he grasps the scribe's staff [Judg 5:14]?",
+    "And who is like the Moon, whose palate is smoother than oil [Prov 5:3]?"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Who is like Saturn, striking peoples in wrath [Isa 14:6]?",
+    "And who is like Jupiter, leading them by a straight way [Ps 107:7]?",
+    "And who is like Mars, drawing his sword from its sheath [Ezek 21:8]?",
+    "And who is like the Sun, causing light to shine upon us [Job 3:4]?",
+    "And who is like Venus, burning like an oven [Hos 7:4] with the fire of desire?",
+    "And who is like Mercury, the finger of God [Exod 31:18] to engrave the Ten Commandments?",
+    "And who is like the Moon, bringing forth cold from the scattering winds [Job 37:9]?"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Who is like Saturn, shutting up the drop [of seed]?",
+    "And who is like Jupiter, who overlaid and covered its head?",
+    "And who is like Mars, who loosed the belt of its channel [Job 12:21]?",
+    "And who is like the Sun, who drew the breath of life into its wings?",
+    "And who is like Venus, who embroidered [Ps 139:15] and beautified its form?",
+    "And who is like Mercury, who fashioned head and tail, palm-branch and reed [Isa 9:13]?",
+    "And who is like the Moon, who brings forth the bridegroom from his chamber [Ps 19:6]? ⚠4"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Who is like Saturn over the donkeys?",
+    "And who is like Jupiter over the camels and the dromedaries?",
+    "And who is like Mars over the goats and the bucks?",
+    "And who is like the Sun over the mighty steeds [Jer 50:11]?",
+    "And who is like Venus over the cursed mules?",
+    "And who is like Mercury over the sheep and the flocks?",
+    "And who is like the Moon over the oxen?"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Who is like Saturn, testifying of my Sabbaths?",
+    "And who is like Jupiter,",
+    "to repair every breach [2 Kings 12:6]?",
+    "And who is like Mars,",
+    "who is quick to shed blood [Prov 1:16]?",
+    "And who is like the Sun,",
+    "to renew the face of the earth [Ps 104:30]?",
+    "And who is like Venus,",
+    "with brightness round about him [Ezek 1:4]?",
+    "And who is like Mercury,",
+    "who bowed and lay down between the feet [Judg 5:27] of the Sun?",
+    "And who is like the Moon,",
+    "who turns aside to tarry for a night like a wayfarer [Jer 14:8]?"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: There is none like Saturn, uprooting kingdoms and destroying;",
+    "and there is none like Jupiter, righteous and bringing righteousness near [Isa 46:13]; ⚠5",
+    "and none like Mars, kindling strife [Prov 26:21];",
+    "and none like the Sun, shining forth in the morning and bringing on the evening;",
+    "and there is none like Venus in desire and in his whoredoms;",
+    "and none like Mercury, with a scribe's inkhorn at his loins [Ezek 9:2];",
+    "and there is none like the Moon, speaking a word fitly spoken [Prov 25:11]."
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: There is none like the day of Saturn among the days of the year;",
+    "and none like Jupiter, who keeps faith with righteousness [Esth 2:20];",
+    "and none like Mars, grasping shield and buckler [Ps 35:2];",
+    "and none dainty [Isa 47:8] like the Sun;",
+    "and there is none whorish like Venus;",
+    "and there is no figure in the firmament as small as the figure of Mercury;",
+    "and none as swift as the Moon."
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: There is none like Saturn, wise and luminous;",
+    "and none as heedful as Jupiter;",
+    "and none like Mars, a proud and haughty man [Prov 21:24];",
+    "and none like the Sun, shining and gleaming;",
+    "and none like Venus, bright in the skies [Job 37:21];",
+    "and none like Mercury, a skilled scribe [Ps 45:2];",
+    "and none like the Moon, gleaming between their rows [Job 24:11]."
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: There is none like Saturn, sluggish and lame;",
+    "and none victorious like Jupiter;",
+    "and none a murderer like Mars;",
+    "and none like the Sun, panting and rising [Eccl 1:5];",
+    "and none like Venus, desiring and rejoicing;",
+    "and none like Mercury, a scribe and clever;",
+    "and no man of words [Exod 4:10] and interpreter [Job 33:23] like the Moon."
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The years of Saturn are for graves [Job 17:1];",
+    "and the years of Jupiter—to pursue righteousness [Isa 51:1] and to teach;",
+    "and the years of Mars, to wander after merchandise;",
+    "and the years of the Sun, to pursuehigh offices;",
+    "and the years of Venus, to go astray [Prov 5:20] with strange women;",
+    "and the years of Mercury, to learn the sciences;",
+    "and the years of the Moon, burning with the fire of youth like the appearance of torches [Nah 2:5]. ⚠6"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The Sun is like a bridegroom [Ps 19:6] in the order of high degree [1 Chr 17:17],",
+    "and the Moon covers herself with a veil and wraps herself [Gen 38:14] like a bride,",
+    "and the five stars of God [Isa 14:13] are like groomsmen singing with the sound of a tumult [Ezek 1:24],",
+    "and twelve princes according to their nations [Gen 25:16] whirl in dances [Judg 21:21] and go round about continually,",
+    "and the host of heaven on their right and on their left [1 Kings 22:19] shout with a great shout [Josh 6:5],",
+    "and the city of Shushan shouted for joy [Esth 8:15]."
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: The Sun is like the king, and the Moon is his queen-consort;",
+    "Venus is his concubine and his attendant;",
+    "and Mercury is a scribe skilled in his work [Ezra 7:6, Prov 22:29];",
+    "and Saturn is one who has understanding of the times [1 Chr 12:33];",
+    "and Jupiter judges a true judgment According to its truth [b. Shabbat 10a];",
+    "and Mars is the captain of the guard [Gen 37:36], and the constellations are the captains of the hosts of his kingdom,",
+    "and all the host of heaven are his people and his inheritance [Deut 9:29],",
+    "sitting each under his vine and under his fig-tree [1 Kings 5:5]."
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Who is like Aries—bringing forth the wind out of his storehouses [Ps 135:7]?",
+    "And like Taurus—making darkness his hiding-place, his pavilion round about him [Ps 18:12]?",
+    "And like Gemini—making a weight for the wind, and meting out the waters by his measure [Job 28:25]?",
+    "And like Cancer—watering the mountains from his upper chambers [Ps 104:13]?",
+    "And like Leo—strong and mighty [Ps 24:8] in his dominions?",
+    "And like Virgo—going down to the spring [Gen 24:16] to draw the rain of his showers [Job 37:6]?",
+    "And like Libra—weighing the everlasting mountains and his hills [Isa 40:12, Hab 3:6]?",
+    "And like Scorpio—having his ways in the whirlwind and in the storm [Nah 1:3]?",
+    "And like Sagittarius—shooting the early rain and the latter rain with his bows? ⚠7",
+    "And like Capricorn—whose nights grow long?",
+    "And like Aquarius—fulfilling 'he shall not break his word and that which proceeds out of his mouth' [Num 30:3]?",
+    "And like Pisces—the rear-guard for all his camps [Num 10:25]?"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Aries—his dominion is over the head;",
+    "and Taurus—upon the neck is the yoke of his burden [Isa 9:3];",
+    "and Gemini—with his hands he contends for himself [Deut 33:7];",
+    "and Cancer—the breast is his border;",
+    "and Leo—the stomach is in his lot;",
+    "and to Virgo belongs the navel in its entirety;",
+    "and to Libra—the belly and its rampart;",
+    "and to Scorpio—the testicles and the stroke of his battering-ram [Ezek 26:9]; ⚠8",
+    "and to Sagittarius—the thighs of his tent;",
+    "Capricorn—the knees dwell in his shadow [Hos 14:8];",
+    "and Aquarius—the calves are for his portion;",
+    "and Pisces—the feet encamp by their ensigns under his standard [Num 2:2]."
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Aries says: I ascended above the stars of God [Isa 14:13] through my humility,",
+    "and my fleetness did not help me to this."
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Taurus says: I ascended to the skies because of the yoke of my burden [Isa 9:3],",
+    "and any might that I had did not help me to this."
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Gemini says: I came to be in the sky because of brotherhood,",
+    "and without it I would have been a spectacle before kings [Ezek 28:17]."
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Cancer says: I came to be in the heavens to serve as a pattern for the wicked,",
+    "to turn their heart backward [1 Kings 18:37]. ⚠9"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Leo says: Learn from me modesty and might,",
+    "for beside me is a virgin [Virgo], and I have never rebuked her with a rebuke."
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Virgo says: With me is the love of kindness and walking modestly [Mic 6:8],",
+    "for the seven planets have not seduced me."
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Libra says: Weigh the path of your feet [Prov 4:26], my sons,",
+    "for a just balance and scales are the Lord's [Prov 16:11]."
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Scorpio says: If you follow a multitude to do evil [Exod 23:2],",
+    "I will chastise you with scorpions [1 Kings 12:11]."
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Sagittarius says: I was set in the heavens to show firebrands, arrows, and death [Prov 26:18]",
+    "to those who forsake the paths of uprightness [Prov 2:13] to walk in the way of the shadow of death."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Capricorn says: I lie down with Leo and Sagittarius, and my soul delights itself in fatness [Isa 55:2];",
+    "they do not hurt and do not destroy in all my holy mountain [Isa 11:9]."
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Aquarius says: Counsel is in your heart, and you have a bucket—how then do you not draw it out [Prov 20:5],",
+    "while I cause vapors and wind and rain to ascend from the ends of the earth [Ps 135:7]?"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Pisces says: Nothing brought me up to the heavens except silence;",
+    "now therefore, go, write it on the tablet of your heart [Prov 3:3] and inscribe it in a book [Isa 30:8]!"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: How great is the virtue of humility,",
+    "for Aries [the lamb] preceded among the constellations all the possessors of might and pride!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ויאנה",
+   "note": "Uncertain Italian place name; also read as Vienne or linked to Siena or Ancona in scholarship."
+  },
+  "2": {
+   "he": "המורים",
+   "note": "Pun on Num 20:10 ('you rebels') and 'the teachers/instructors'."
+  },
+  "3": {
+   "he": "חיה",
+   "note": "Both 'woman in childbirth' (as in b. Ta'anit 2a) and 'living creature/life'."
+  },
+  "4": {
+   "he": "הטפה",
+   "note": "Block 9 describes the seven planets' roles in the nine months of gestation, from the drop of semen to childbirth ('bringing forth the bridegroom from his chamber')."
+  },
+  "5": {
+   "he": "צדיק וצדק",
+   "note": "Tzedeq is both the planet Jupiter and 'righteousness/justice'."
+  },
+  "6": {
+   "he": "שנות",
+   "note": "Block 16 lists the seven ages of man governed by the planets (in reverse order from childhood under the Moon to old age under Saturn)."
+  },
+  "7": {
+   "he": "יורה יורה",
+   "note": "Wordplay on yoreh ('shoots', as an archer/Sagittarius) and yoreh ('early rain')."
+  },
+  "8": {
+   "he": "ומחי קבלו",
+   "note": "Literally 'the stroke of his battering-ram' (Ezek 26:9), used here as an anatomical euphemism for the phallus."
+  },
+  "9": {
+   "he": "אחורנית",
+   "note": "Alluding both to the crab's backward walk and to turning the heart of sinners back in repentance (as in 1 Kings 18:37)."
+  }
+ }
+}

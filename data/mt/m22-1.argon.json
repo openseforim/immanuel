@@ -1,0 +1,388 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 98.0,
+ "cost": 0.156232,
+ "usage": {
+  "prompt_tokens": 10843,
+  "completion_tokens": 5643,
+  "total_tokens": 16486,
+  "cost": 0.156232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.156232,
+   "upstream_inference_prompt_cost": 0.043372,
+   "upstream_inference_completions_cost": 0.11286
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  1,
+  16
+ ],
+ "title_en": "The Twenty-Second Maḥberet: [Answer a Fool According to His Folly]",
+ "short_en": "Immanuel and the Prince meet a company of fools and answer their foolish questions.",
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Immanuel the author said: I was with the fortunate Prince, the desire of hearts,",
+    "and whenever I was with him, I thought myself to be in the sphere of Aravot [b. Ḥagigah 12b],",
+    "for he, with his wisdoms that bring forth thousands and ten thousands [Ps 144:13],",
+    "and with his pleasant and noble qualities,",
+    "has scattered the peoples that delight in war [Ps 68:31];",
+    "and our love was added to day by day,",
+    "surpassing all love of lovers. And it came to pass one day, when we went out to the gate up to the city [Job 29:7],",
+    "behold, there were honorable men, for glory and for beauty [Exod 28:2];",
+    "yet at the edge of the coupling [Exod 26:4],",
+    "men of folly were gathered there into a troop [2 Sam 23:11];",
+    "they took as their portion nine kavs of madness,",
+    "and all the world took one [b. Qiddushin 49b],",
+    "until, for lack of their sense,",
+    "they did not know between their right hand and their left hand [Jonah 4:11];",
+    "Time gave them simplicity as a heritage [Exod 6:8],",
+    "and the field of folly and its pasture [1 Chr 6:41],",
+    "and they had the form of men and the sense of a woman.",
+    "And it came to pass, when they saw us, they thought that they had found a great thing,",
+    "and from all the places where they had been scattered [Ezek 34:12] they assembled there,",
+    "and out of the holes where they had hidden themselves [1 Sam 14:11]",
+    "they came out to gather the pearls of our words.",
+    "And they said to us: Our lords, may your coming be in peace [1 Sam 16:4]!",
+    "Blessed be the chance that brought you hither [Judg 18:3],",
+    "and the former days shall fall away [Num 6:12], for what has passed is a dream.",
+    "Behold, we are in the depths of doubts,",
+    "and like dumb dogs [Isa 56:10] at the rock of divisions [1 Sam 23:28];",
+    "and we have more difficulties than enough [Exod 36:5],",
+    "and those who resolve them have not sanctified themselves sufficiently [2 Chr 30:3].",
+    "And it has been told to us that you have a resolution for every difficulty,",
+    "and your fruit is better than fine gold and than choice gold [Prov 8:19],",
+    "and you make that which stands exceed that which is breached [m. Avot 3:17],",
+    "and in your time faith is covered with silver, and her pinions with yellow gold [Ps 68:14].",
+    "And now, take, please, our blessing [Gen 33:11],",
+    "and remove our perplexities from our heart;",
+    "for we have mighty questions,",
+    "and to you all hidden things are revealed. When the Prince heard, his heart exulted [1 Sam 2:1],",
+    "and he said to me: How honored is this day, and how great is its goodness [Zech 9:17]!",
+    "Let us rejoice and be glad in it [Ps 118:24]!",
+    "Come, let us deal wisely with them [Exod 1:10] and rejoice in their downfall,",
+    "in our answering the fools according to their folly [Prov 26:5]."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And the Prince turned to the men",
+    "and said: Happy are you, seed of holy ones,",
+    "happy are you and happy is she who bore you!",
+    "This is my beloved and this is my friend [Song 5:16]; he shall redeem your redemption,",
+    "and he will make your officers peace [Isa 60:17].",
+    "You have met him who rejoices and does righteousness [Isa 64:4],",
+    "who repairs every breach with his intellect;",
+    "he will be to you for salvation [Exod 15:2],",
+    "and he will make the crooked straight, and the rough places a plain [Isa 40:4].",
+    "If you ask for dew, his teaching will drop as the rain [Deut 32:2];",
+    "the lamp of understanding has shone upon his forehead,",
+    "and if your intellect is a sea, behold, he is its bar [Job 38:10].",
+    "The Lord of hosts has sent him, and His spirit [Isa 48:16],",
+    "and with him is balm of Gilead [Jer 8:22] and balsam from Jericho;",
+    "the commentators walk by his light, and the Geonim by the brightness of his rising [Isa 60:3].",
+    "And now, O nobles and grandees,",
+    "if you are for me and you hearken to my voice,",
+    "do not ask a sign and do not test [Isa 7:11-12];",
+    "look upon me and do likewise [Judg 7:17].",
+    "And the Prince stripped off the mantle of his glory,",
+    "and the men hastened and took every man his garment,",
+    "and put it under me on the bare steps,",
+    "and blew the horn, and said: The resolver of questions is king [2 Kings 9:13]!",
+    "And it came to pass, when I saw that they had set me at the height of praises,",
+    "I said to the assemblies:",
+    "Gather yourselves together and hear [Gen 49:2], O men of the praised questions!",
+    "For I have a voice in the matter of resolutions that makes the hinds calve [Ps 29:9];",
+    "I strip bare the forests [Ps 29:9] of secrets with my parables;",
+    "and whoever has a cause, let him come near to me [Exod 24:14]! And the first came near and said: My lord! Behold, I am perplexed in all my paths,",
+    "for I have found written the opposite of what I received from my fathers",
+    "and believed all my days.",
+    "For my fathers told in my ears [Ps 44:2]",
+    "that the Torah was given at Sinai,",
+    "and the Lord descended upon it in fire [Exod 19:18],",
+    "and they prove this from its saying: 'And Mount Sinai was altogether on smoke' [Exod 19:18];",
+    "yet I have found written in an accurate, ancient book",
+    "that the law was given in Shushan [Esth 3:15]! ⚠1 And I answered and said: By your life! At Sinai the Torah was given;",
+    "and the verse that says, 'and the law was given in Shushan the fortress' [Esth 3:15],",
+    "means to say that God gave the Torah to the people near to Him [Ps 148:14]",
+    "in the month of Sivan, in which the roses are found, ⚠2",
+    "and therefore it was given in that month,",
+    "to glorify the holy temple with them.",
+    "And the man said: Happy am I [Gen 30:13] that thus you have let me hear!",
+    "Let me find favor in your eyes, my lord, for you have comforted me [Ruth 2:13]."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the second saw that I had interpreted well [Gen 40:16],",
+    "and that I had rowed hard to bring his fellow back from the sea of perplexity to the dry land [Jonah 1:13] of rest;",
+    "and he said to me: My lord! I have seen that your answers are right [Prov 8:9],",
+    "and in your presence is fulness of joys [Ps 16:11].",
+    "And now, bring me out of this distress,",
+    "over which my thoughts havebeen seized with shuddering [Job 21:6]:",
+    "why did the verse say: 'Enoch to the youth' [Prov 22:6], ⚠3",
+    "and did not say: 'Arpachshad to the youth',",
+    "or 'Methuselah'? And I answered and said: Methuselah and Arpachshad came to the grave in full vigor [Job 5:26],",
+    "and they had a covenant of salt [Num 18:19] with Time,",
+    "and whoever would call them by the name of 'youth'",
+    "would be a fool and a brutish man [Ps 49:11];",
+    "however, Enoch it calls by the name of 'youth'",
+    "because 'And Enoch walked with God, and he was not' [Gen 5:24].",
+    "And the man said: Behold, I swear by the life of my fathers",
+    "that over this matter I have grieved all my days,",
+    "and I could not stand in its secret;",
+    "blessed be He who has imparted of His glory to you [b. Berakhot 58a]! And the third came near and said: Behold, I stagger in one verse like a drunken man [Isa 19:14]:",
+    "how can Scripture, in the praises of the woman, mention:",
+    "'She makes a sheet and sells it' [Prov 31:24]?",
+    "When it is known that when a woman sells the goods of her house,",
+    "it points to the greatness of her wickedness! And I answered and said: The sheet in this place is a cloth,",
+    "and the pious woman sells it to rabbis to make from it a prayer-shawl."
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And the fourth came near and said: Save, my lord, father of counsel!",
+    "How can the verse say, 'Only with insolence does one give matzah' [Prov 13:10]? ⚠4",
+    "Yet behold, we, who are not reckoned among the men of wisdom,",
+    "as the stranger, so the resident [Lev 24:16]",
+    "gives matzah with a cheerful face to every passer-by! And I answered and said: Attend and hear my words [Job 33:31]:",
+    "this verse is said of the miserly man,",
+    "who gives the matzah to the poor man with an evil face",
+    "and with base talk."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And the fifth came near and said: Tell, please, O prince of delight,",
+    "how do you explain, 'and a simpleton a louse kills' [Job 5:2]? ⚠5",
+    "For what simplicity is there in the killing of lice,",
+    "which are cruel to us like ostriches [Lam 4:3]? And I answered and said: Know, my pure lord,",
+    "that there are three explanations in the matter:",
+    "the first is the explanation of Rabbenu Phinehas of Tahpanhes,",
+    "who explained that a simpleton is he who kills a louse in the presence of a squeamish person;",
+    "and the second is the explanation of Rabbenu Isaac of Rabbah,",
+    "who explained that a simpleton is he who kills a louse on the Sabbath [b. Shabbat 12a];",
+    "and the third the Geonim explained,",
+    "who said: A simpleton is he whom the lice have killed. And the sixth came near and said: My lord, how did the Torah command, 'Do not forget grapes' [Deut 24:21], ⚠6",
+    "and did not mention the pleasant figs,",
+    "and the sweet pomegranates,",
+    "and the quinces and the peaches? And I answered and said: The Torah mentioned the grapes because a novel thing is found in them,",
+    "for with the wine that comes out of them Havdalah and Qiddush are made;",
+    "and they are the praised fruits,",
+    "because of their being laxative."
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "prose",
+   "en": [
+    "And the seventh came near and said: How did Solomon say, 'I said: I will climb up into a palm tree' [Song 7:9]?",
+    "Why should he climb up into the tree, and not tell the matter to his servants? And I answered and said: The wise Solomon",
+    "wished to perform the commandment by himself [b. Qiddushin 41a],",
+    "and he desired to climb up upon the palm tree",
+    "to cut a palm-branch for the commandment,",
+    "for to perform the commandment he panted like a hart [Ps 42:2];",
+    "and thus the letters of e'eleh ('I will climb up') stand for: hadas (myrtle), lulav (palm-branch), aravah (willow), etrog (citron)."
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "prose",
+   "en": [
+    "And the eighth came near and said: Why did Scripture mention: 'Praise Him with cymbals of teru'ah' [Ps 150:5], ⚠7",
+    "and did not say: 'Praise Him with cymbals of three shevarim and a teqi'ah'?"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The teachers have already explained",
+    "that in its saying, 'Praise Him with the blast (teqa) of the horn' [Ps 150:3], a teqi'ah and three shevarim are hinted at."
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "prose",
+   "en": [
+    "And the ninth came near and said: How very hard it is for me:",
+    "how did Scripture not say: 'Therefore the daughters of Israel eat not the sinew of the thigh-vein' [Gen 32:33],",
+    "when I learned in Tractate Ketubbot",
+    "that it is forbidden to males and to females? And I answered and said: By your life! Had Scripture mentioned thus, we would have become a byword and a proverb [Deut 28:37],",
+    "for they would have forbidden it to themselves raw and cooked. ⚠8"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "And the tenth came near and said: Tell, please, O wonderful counselor [Isa 9:5],",
+    "what did Scripture mean in its saying, 'She gave me of the tree' [Gen 3:12],",
+    "when it ought to have said, 'of the fruit of the tree', as it seems?",
+    "And now, tell, please, in your kindness, what explanation do you see in it? And I answered and said: By your life, beloved of my soul [Jer 12:7]!",
+    "The explanation of the verse is: She gave me of the wood upon my head, ⚠9",
+    "and crushed my life to the ground [Ps 143:3],",
+    "until I ate against my will, not for my own good."
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And the eleventh came near and said: How did Scripture say to Rebekah: 'Two gentiles (goyim) are in your womb' [Gen 25:23], ⚠10",
+    "when one of them was Jacob, whose image is engraved beneath the Throne of Glory [b. Ḥullin 91b]?",
+    "And it is a wonder that the verse calls him by the name of 'gentile',",
+    "when his sons would be a seed that serves Him [Ps 22:31]!"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: Scripture calls him 'gentile' and does not spare him",
+    "because he was not yet circumcised;",
+    "and after he was circumcised, He chose him,",
+    "and called him the seed of Abraham His friend [Isa 41:8]. And the twelfth came near and said: How very foolish was David in my eyes,",
+    "who said: 'Ropes have fallen to me' [Ps 16:6]! ⚠11",
+    "For if the ropes fell from his hand and he lost them,",
+    "why was he complaining of them to people?"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! 'Ropes have fallen to me' [Ps 16:6] are the words of the thieves,",
+    "whom they hang with ropes at the gate of Bat-rabbim [Song 7:5]. And the thirteenth came near and said: Behold, I am parted from my desires",
+    "if you do not explain to me, 'I will praise the Lord in my life' [Ps 146:2];",
+    "for who among all the men of wisdom does not know",
+    "that the dead do not praise the Lord, neither any that go down into silence [Ps 115:17]!"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! You are far from this knowledge;",
+    "for the word 'be-ḥayyay' ('by my life') is an oath, ⚠12",
+    "and 'I am weary, by my life (be-ḥayyay), because of the daughters of Heth' [Gen 27:46] is an oath as well,",
+    "and according to this sense the verse is sound. And the fourteenth came near and said: My lord! Take up, please, your parables,",
+    "and make known to me the explanation of 'No cabbage (kerov) unto you' [Ps 32:9]; ⚠13",
+    "for how did Scripture forbid us to eat cabbage,",
+    "when it is the thing dear to us and near!"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: The Torah forbade it because it is harmful in abundance,",
+    "and lies in wait to darken the eyes,",
+    "and the body that is accustomed to it is utterly laid waste;",
+    "the land is ruined by reason of the swarm [Exod 8:20];",
+    "and therefore the Ishmaelite sage said:",
+    "'He has redeemed my soul in peace from cabbage (mi-keruv) unto me' [Ps 55:19]. ⚠14 And the fifteenth came near and said: By your life, my lord! I would gladly know",
+    "the explanation of 'and Rachel came with the flock' [Gen 29:9];",
+    "for that a prophet's wife should be a shepherdess",
+    "is a sore evil [Eccl 5:12]!"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! It is not as the lacking in sense think;",
+    "rather, 'raḥel' ('ewe') is from the 'two hundred ewes (reḥelim) and twenty rams' [Gen 32:15]. And the sixteenth came near and said: I saw written in the portion:",
+    "'Live life with a woman' [Eccl 9:9];",
+    "yet what life can we have",
+    "with a people that has consumed us",
+    "and that has devised against us [2 Sam 21:5]?",
+    "Behold, they have caused death for all living things,",
+    "and they nurse men at the breasts of death!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "הדת נתנה בשושן",
+   "note": "In Esth 3:15 dāt means 'the royal decree'; the questioner takes it in its rabbinic sense, 'the Torah'."
+  },
+  "2": {
+   "he": "בשושן... שהשושנים",
+   "note": "Punning on Shushan (the Persian capital) and shoshannim ('roses/lilies')."
+  },
+  "3": {
+   "he": "חנוך לנער",
+   "note": "In Prov 22:6 ḥanokh is the imperative 'train up (a youth)'; the questioner reads it as the proper name Enoch."
+  },
+  "4": {
+   "he": "יתן מצה",
+   "note": "In Prov 13:10 matzah means 'strife'; the questioner reads it as 'unleavened bread' (matzah)."
+  },
+  "5": {
+   "he": "ופותה תמית כנה",
+   "note": "In Job 5:2 the verse reads וּפֹתֶה תָּמִית קִנְאָה ('and jealousy slays the simple'); the questioner reads כִּנָּה ('a louse') for קִנְאָה ('jealousy')."
+  },
+  "6": {
+   "he": "אל תשכח ענבים",
+   "note": "A garbled recollection of Deut 24:21 (לא תעולל אחריו, on leaving gleanings of grapes) combined with Deut 24:19 (ושכחת עמר)."
+  },
+  "7": {
+   "he": "בצלצלי תרועה",
+   "note": "In Ps 150:5 teru'ah means 'a resounding clang'; the questioner takes it as the technical term for the staccato shofar call on Rosh Hashanah, which is paired with teqi'ah and shevarim."
+  },
+  "8": {
+   "he": "את גיד הנשה... חי ומבושל",
+   "note": "Double entendre on gid ('sinew', also 'penis')."
+  },
+  "9": {
+   "he": "מן העץ",
+   "note": "Etz means both 'tree' (as in Gen 3:12) and 'wood / a wooden stick' (compare b. Eruvin 100b)."
+  },
+  "10": {
+   "he": "שני גוים",
+   "note": "In Gen 25:23 goyim means 'nations'; the questioner takes goy in its post-biblical sense, 'a gentile'."
+  },
+  "11": {
+   "he": "חבלים נפלו לי",
+   "note": "In Ps 16:6 ḥavalim means 'measuring-lines, allotted portions'; the questioner takes it simply as 'ropes'."
+  },
+  "12": {
+   "he": "בחיי",
+   "note": "In Ps 146:2 and Gen 27:46 be-ḥayyay means 'in my life / of my life'; Immanuel explains it as the colloquial oath 'by my life!'."
+  },
+  "13": {
+   "he": "בל כרוב אליך",
+   "note": "In Ps 32:9 the text reads בַּל קְרֹב אֵלֶיךָ ('else they will not come near unto you'); the questioner hears קְרֹב (qerov) as כְּרוֹב (keruv, 'cabbage')."
+  },
+  "14": {
+   "he": "מכרוב לי",
+   "note": "In Ps 55:19 the text reads מִקְּרָב־לִי ('from the battle against me'); Immanuel puns on קְרָב (qerav) as כְּרוּב (keruv, 'cabbage')."
+  }
+ }
+}

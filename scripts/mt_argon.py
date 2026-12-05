@@ -343,12 +343,22 @@ def from_ids(n, k, d):
             continue
         pairs = [(str(ln.get("id", "")).strip(), ln.get("en")) for ln in b.get("lines") or []]   # pilot form (m21)
         for x in b.get("en") or []:                   # compact form: "12.3 English"; no id -> "" -> rejected
+            if isinstance(x, str) and not x.strip():
+                continue                              # an empty string between two lines (m26-4): nothing is lost
             m = re.match(r"\s*(\d+\.\d+)[\s|:]*(.*)", x, re.S) if isinstance(x, str) else None
             pairs.append((m.group(1), m.group(2)) if m else ("", x))
         for i, e in pairs:
             got.append((i, e))
             kind.setdefault(i.split(".")[0], b.get("kind"))
     ids, bad = [g[0] for g in got], []
+    diff = [x for x in range(len(want))] if len(ids) != len(want) else [x for x in range(len(want)) if ids[x] != want[x]]
+    fixed = None
+    if len(ids) == len(want) and len(diff) == 1:
+        # one id is wrong at its own place and every other id is in its place (m23-1: "2.2" written for "20.2"):
+        # a slip in the id, not a lost or doubled line, which would shift the ids that follow
+        fixed = f"{ids[diff[0]]} read as {want[diff[0]]}"
+        got[diff[0]] = (want[diff[0]], got[diff[0]][1])
+        ids = [g[0] for g in got]
     if ids != want:
         seen = set(ids)
         missing = [x for x in want if x not in seen]
@@ -366,6 +376,7 @@ def from_ids(n, k, d):
                "en": [en[f"{i + 1}.{j + 1}"] for j in range(len(he["blocks"][i]))]} for i in idx]
     notes = {str(x.get("n")): {"he": x.get("he", ""), "note": x.get("note", "")} for x in d.get("notes") or []}
     return {**{t: d[t] for t in ("title_en", "short_en") if t in d}, "format": "line ids",
+            **({"id_slip": fixed} if fixed else {}),
             "blocks": blocks, "notes": notes}, []
 
 

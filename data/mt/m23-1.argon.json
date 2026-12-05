@@ -1,0 +1,497 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 168.6,
+ "cost": 0.279011,
+ "usage": {
+  "prompt_tokens": 10249,
+  "completion_tokens": 5605,
+  "total_tokens": 15854,
+  "cost": 0.121955,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 8195,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.121955,
+   "upstream_inference_prompt_cost": 0.009855,
+   "upstream_inference_completions_cost": 0.1121
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  1,
+  35
+ ],
+ "title_en": "The Twenty-Third Maḥberet: [The Poem of the Wretch. The Riddle of the Beloved. The Disgrace of the Physicians. The Praise of Kalonymos]",
+ "short_en": "Immanuel treats a kinsman of the Prince with a purgative that produces a poem.",
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Immanuel the author said: When I was with the Prince, may his majesty be exalted [Num 24:7],",
+    "his kinsmen and his friends considered me to be the man of his counsel.",
+    "I loved them and they loved me,",
+    "and they considered me an expert physician.",
+    "And to me would come every man who had an affliction [Deut 21:5]",
+    "or an evil occurrence [1 Kings 5:18] or a mishap,",
+    "and I would heal them in an instant. And it happened one day [2 Kings 4:18] that there came to me a man of the Prince's kinsmen and of the royal seed [Dan 1:3]",
+    "to seek healing for his illness,",
+    "and he told me all the afflictions of his heart [1 Kings 8:38],",
+    "and he urged me to set my eye upon him [Gen 44:21] and to remove his sorrow,",
+    "for his head and the greater part of him were in distress,",
+    "and his stomach was empty, void, and waste [Nah 2:11]. And I said to the man: By your life! From doing your will I shall not be slack;",
+    "behold, I will bring you healing and cure [Jer 33:6].",
+    "And I rose swiftly and quickly according to the pace of the work that was before me [Gen 33:14],",
+    "and I roused my thoughts,",
+    "and I girded up my loins [1 Kings 18:46]",
+    "to prepare balm for his illness,",
+    "to be clear from his oath [Gen 24:41].",
+    "And I prepared for him a potent remedy,",
+    "gathered from the choice [Gen 43:11] of remedies,",
+    "which was lying in the books of Hippocrates.",
+    "I made it by the hand of a skilled man,",
+    "a compound of ointment, the work of a perfumer [Exod 30:25].",
+    "And I gave him the remedy in a dish,",
+    "and I chose for him the most praised of hours,",
+    "when the moon was in Scorpio in an ascending degree.",
+    "And I thought that through that draught would be his healing,",
+    "and the removal of his crop [Lev 1:16],",
+    "and that his filth would be consumed [Ezek 24:11],",
+    "for that draught, according to the words of the sages,",
+    "had in it the measure to purge him twenty times.",
+    "And I said to the man: Seclude yourself after you drink this draught,",
+    "and turn away from all your affairs until your body is cleansed,",
+    "and do not trouble your mind with any matter at all,"
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "and shut the doors of your house on all sides,",
+    "for the wind will cause to make a teki'ah, a teru'ah, and three shevarim. ⚠1",
+    "And I cautioned him regarding everything necessary,",
+    "and in this there is no need to be lengthy.",
+    "Yet he did not mean so, nor did his heart think so [Isa 10:7],",
+    "for after drinking the remedy he went out, going back and forth [Gen 8:7],",
+    "and he set counsels in his soul [Ps 13:3]",
+    "to compose on that night poems and rhymed prose;",
+    "and the poor man did not cease",
+    "all the night from doing so,",
+    "until for this reason",
+    "the power of the remedy was extinguished,",
+    "and it did not work any benefit in him;",
+    "and he forgot the saying of the men of wisdom that thought is effective [b. Sanhedrin 26b] ⚠2,",
+    "whereas the folly of fools is folly [Prov 14:24],",
+    "and that remedy became like aterebinth whose leaf withers [Isa 1:30]. And it came to pass in the morning watch [Exod 14:24] that I went to the house of the man,",
+    "a son who causes shame and brings reproach [Prov 19:26],",
+    "and I asked him about himself,",
+    "and how the draught had worked in him, and what had happened to him.",
+    "And the man swore by the life of his fathers,",
+    "and he said: The draught and the diapenidion, which you considered honored and precious,",
+    "did not purge me at all, in any way!",
+    "When I heard, I stood appalled [Dan 8:27],",
+    "and terrors fell upon me [Ps 55:5],",
+    "and my heart devised evil against the remedy;",
+    "and I had no mouth to reply nor forehead to lift up my head.",
+    "And as I stood trembling [Ezra 10:9] and gazing in wonder [Gen 24:21],",
+    "the gloomy man said to me:",
+    "By your life, physician! I composed tonight a glorious and pleasant poem,",
+    "at which everyone who comes to it stops [2 Sam 20:12],",
+    "and behold, I rejoice over it as over all riches [Ps 119:14]!",
+    "And he did not know that he was smitten with madness and with blindness and with astonishment of heart [Deut 28:28].",
+    "And he brought out of his bosom a scroll,",
+    "written upon it a poem that the wretch had composed—",
+    "he thought it to be supreme above all poems.",
+    "And when I looked closely at it, I saw it was full of reproach and plenty of contempt [Esth 1:18],",
+    "and I said to my heart: There is no wonder if Jonah rejoiced over the gourd [Jonah 4:6]!",
+    "And certainly this is from the action of the purgative,",
+    "for what he ought to have brought out by way of Lower Beth-horon [1 Kings 9:17]",
+    "he brought out by way of Upper Beth-horon [2 Chr 8:5]! ⚠3",
+    "For the poem, which he thought was balanced in just balances [Lev 19:36]",
+    "after the manner of the poem of every versifier—",
+    "the corners of its errors were full, furnishing all manner of store [Ps 144:13]:",
+    "the writing was bad,",
+    "and the phrasing was sickly [Ezek 34:21] and limping [Mic 4:6],",
+    "and the meter was crooked [Hab 1:4],",
+    "and he did not whet the edge [Eccl 10:10];",
+    "that poem gathered all reproach and disgrace,",
+    "and blunders without scarcity [Deut 8:9],",
+    "until they were a burden upon me; I was weary of bearing them [Isa 1:14].",
+    "And the man asked me and said: Did I see well [Jer 1:12]? Have I acted wisely?",
+    "And I answered and said: By your life, master of phrasing! You have forgotten the name of the electuary, for you called diapenidion 'diapinion',",
+    "after the manner of the Sidonians who call Hermon 'Sirion' [Deut 3:9]!",
+    "And do not say that the remedy did not work anything,",
+    "for on the contrary, it worked a wondrous work;",
+    "and who has heard such a thing? Who has seen [Isa 66:8]?",
+    "For it brought out from your body all filth and uncleanness,",
+    "and all stench and foul odor and scum [Ezek 24:6],",
+    "without pain and without sorrow,",
+    "as though it had divined for you by a ghost [1 Sam 28:8]!",
+    "And it has done with you awesome things,",
+    "and mighty deeds and wonders;",
+    "and this shall be the sign for you [Exod 3:12]:",
+    "that all that it ought to have brought out from below, it brought out by way of the tongue,",
+    "and the like of this has not been since the days of the first man!",
+    "Lift up now your eyes and see [Gen 13:14] the poem which you have vomited,",
+    "how its stench goes up and its foul odor ascends [Joel 2:20]!",
+    "There is no wonder if you had",
+    "an arrayed battle with illnesses,",
+    "and heaviness in the stomach,",
+    "and piercing of the eyes,",
+    "and tottering of the loins [Ps 69:24],",
+    "and looseness of the teeth,",
+    "and ringing of the ears,",
+    "and the like of them",
+    "from the illnesses according to their kinds.",
+    "Indeed, one must wonder how you have remained alive until now!",
+    "Happy are you, that from now on your limbs remain clean! When the man heard, he was ashamed and confounded [Isa 45:16],",
+    "and he shut his mouth [Job 5:16] and was mute [Isa 53:7],",
+    "and he had an everlasting reproach [Jer 23:40],",
+    "and he hid himself in the recesses of his house [Ps 128:3].",
+    "And I hurried to flee from his terror,",
+    "lest he stir up all his wrath [Ps 78:38] against me. When I returned to the house of the Prince and saw him from afar,",
+    "then my mouth was filled with laughter [Ps 126:2].",
+    "And the Prince wondered at the abundance of my laughter,",
+    "which was not my custom,",
+    "and he said: You have made us amazed at the abundance of your laughter. And I answered and said: God has made laughter for me [Gen 21:6]!",
+    "And when I saw that the Prince longed to know the story,",
+    "I told him the whole event from beginning to end."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard, his mouth was filled with laughter [Ps 126:2],",
+    "and the sound was heard from afar [Ezra 3:13].",
+    "And the Prince swore by the life of his head",
+    "that this story satisfied his soul in parched places [Isa 58:11].",
+    "And he said to me: Behold, I swear by the soul of my fathers",
+    "that no story like this has been pleasant to me all my days,",
+    "and never have you done wondrous mighty deeds",
+    "except this time!",
+    "However, it is hard in my eyes that you lost the expenses",
+    "which you spent on the electuary,",
+    "even though the fool brought out nothing from below."
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! If it comes from his folly that he does not pay,",
+    "I will compose against him a poem, such that you have never seen the like of it for badness [Gen 41:19],",
+    "and when he sees it he will say: A time to rend [Eccl 3:7]!",
+    "And this will be worse upon him than all the evil that has befallen him in his days [2 Sam 19:8],",
+    "for I will publicize his folly before the eyes of the people of his kin,",
+    "and he will become a proverb and a byword [Deut 28:37],",
+    "and he will not lack heartache [Lam 3:65] all his days. And I arose at the command of the Prince my anointed,",
+    "and I sent a messenger to the man to send me the wages of my toil,",
+    "and the cost of the praised electuary",
+    "which delivered him from going down to the Pit [Job 33:24].",
+    "But the man refused and swore by the life of his head",
+    "that he would not send me anything of his property.",
+    "Then I let my mouth sin [Eccl 5:5], and asked for his life with a curse [Job 31:30]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "verse",
+   "en": [
+    "Arise, O Prince, take for yourself a scroll [Isa 8:1],",
+    "and write in it a song from the songs of Zion [Ps 137:3],"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "verse",
+   "en": [
+    "a poem I composed when I gave",
+    "to Joseph a draught of hyssop;"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "verse",
+   "en": [
+    "I thought that it would empty his bowels,",
+    "that it would redeem him from the hand of destruction."
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "verse",
+   "en": [
+    "I said to him: Friend, hide yourself [Isa 26:20],",
+    "and shut the door of the pavilion,"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "beware of cold and snares [Prov 22:5], ⚠4",
+    "for this is for you a day of redemption from ruin."
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "verse",
+   "en": [
+    "The morning grew light [Gen 44:3]—I sought him early",
+    "to see whether it had gone down to the privy,"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "verse",
+   "en": [
+    "and I found him, and in his hand a poem",
+    "full of dross and error,"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "a poem full of reproach and shame,",
+    "there is no measure to the contempt,"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "just as there is no measure for the corner of the field,",
+    "for the firstfruits, and for the appearance-offering [m. Peah 1:1]!"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "And to the reproach of his folly he called",
+    "its name 'The Burden of the Valley of Vision' [Isa 22:1], because he thought that upon the world",
+    "there is no equal or likeness to it."
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "I said: You have rejoiced over a poem",
+    "whose form terrifies every mind,"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "as Jonah the prophet rejoiced,",
+    "when he rejoiced over the gourd [Jonah 4:6]!"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "And I asked the man and said:",
+    "What did the diapenidion do?"
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "And he said to me: By your life,",
+    "the diapinion did nothing! He changed the name of the electuaries,",
+    "like calling Mount Hermon 'Sirion' [Deut 3:9]."
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "And I answered: Do not say that",
+    "the purgative did nothing,"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "for without it you would have been a brother or",
+    "a companion to Mahlon or Chilion [Ruth 1:2]! ⚠5"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "Behold your crop and also your filth—",
+    "a poem you have vomited, O wretched man,"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "for instead of coming out from below,",
+    "it came out from Upper Beth-horon [2 Chr 8:5]!"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: You have composed a poem on the reproach of his poetry;",
+    "will you not compose another poem on his churlishness?"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! Had I known that he was a churl by nature,",
+    "I would have continued to chastise him sevenfold for his sins [Lev 26:28].",
+    "However, from what he sinned against me, one cannot bring proof",
+    "from a single incident that happened."
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Know for a certainty [1 Sam 23:23] that he is the chief father of stinginess, ⚠6",
+    "and no man has attained even to his dust in the matter of churlishness."
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! Against him I will compose a poem,",
+    "and to declare his churlishness I will put forth more strength [Eccl 10:10]."
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "verse",
+   "en": [
+    "My heart undertook to expound [Deut 1:5] the baseness",
+    "of Sir Joseph, for it had grown very great."
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "verse",
+   "en": [
+    "It began to count, but when it saw",
+    "that there was no number, it ceased to count [Gen 41:49]."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "verse",
+   "en": [
+    "On the day the miser made for stinginess",
+    "a booth, he built for it a tower."
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "Righteous and wicked he made alike [Gen 18:25];",
+    "the noble is not regarded more than the poor [Job 34:19]."
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "He learned to shut his hand [Deut 15:7], so that there would not",
+    "fall from his hand a grain of mustard [b. Beitzah 38a]!"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: By your life! Never have you made known to me a gladdening story like this,",
+    "and well have you taken vengeance on this despised one."
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! Had you heard from my mouth",
+    "what happened to me in the days of my youth [Job 29:4]",
+    "with my pleasant beloved,",
+    "who was in Naioth in Ramah [1 Sam 19:19], ⚠7",
+    "and how my wisdom helped me [Eccl 2:9] with her,",
+    "then you would have wondered most wondrously [Isa 29:14] at the event,",
+    "and you would know that through my knowing how to choose the good and refuse the evil [Isa 7:15],",
+    "my right hand saved me [Ps 98:1] and tore open the enclosure of her hard heart [Hos 13:8]."
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: Make known to me how the story went,",
+    "and do not hide anything from me [Josh 7:19] and do not conceal it."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "הרוח יגרם לעשות תקיעה ותרועה ושלשה שברים",
+   "note": "Pun on רוח ('wind/draft' and 'intestinal gas/flatulence') and the blasts of the shofar ('broken blasts' also meaning 'three ruptures/fractures')."
+  },
+  "2": {
+   "he": "מחשבה מועלת",
+   "note": "In b. Sanhedrin 26b the phrase means 'anxiety/thought has an effect (of weakening a person)'; here used in the medical sense that mental exertion diverts the body from the action of a purgative, with a play on מועלת as 'treacherous/harmful'."
+  },
+  "3": {
+   "he": "בית חורון תחתון ... בית חורון עליון",
+   "note": "Literally 'the lower house of the cavity' (the anus) and 'the upper house of the cavity' (the mouth)."
+  },
+  "4": {
+   "he": "מצנים פחים",
+   "note": "In Prov 22:5 'thorns and snares'; in b. Ketubot 30a interpreted as 'cold and heat/drafts'."
+  },
+  "5": {
+   "he": "מחלון או כליון",
+   "note": "The names mean 'sickness' and 'destruction'."
+  },
+  "6": {
+   "he": "אבי אבות הכילות",
+   "note": "Modeled on the rabbinic phrase אבי אבות הטומאה ('primary source of ritual impurity')."
+  },
+  "7": {
+   "he": "בניות ברמה",
+   "note": "Also a play on נאות ('beautiful women') and רמה ('a high/lofty place')."
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 23.7,
+ "cost": 0.035972,
+ "usage": {
+  "prompt_tokens": 3358,
+  "completion_tokens": 1127,
+  "total_tokens": 4485,
+  "cost": 0.035972,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.035972,
+   "upstream_inference_prompt_cost": 0.013432,
+   "upstream_inference_completions_cost": 0.02254
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  86,
+  86
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 86,
+   "kind": "prose",
+   "en": [
+    "And as for your request of us, O honored Prince, our master Rabbi Shemuel,",
+    "to advise the honored one, your brother, the wonder of our time,",
+    "to return quickly to his desired haven [Ps 107:30],",
+    "to his dwelling and to his land—",
+    "even though the request is contrary to our own interest,",
+    "for the rank of the injured parties we shall assess for them from the choicest of the choice [b. Gittin 48b]; ⚠1",
+    "we shall give him no rest [Isa 62:7]",
+    "until he comes to gaze upon the pleasantness of the members of his household and to visit in his palace [Ps 27:4]—",
+    "even though there is no need, for we always see him distressed and anxious [1 Sam 22:2] over his delay,",
+    "and streams of water run down from his eyes [Ps 119:136] over his exile,",
+    "and his heart burns with the fire of wandering,",
+    "moaning and storming,",
+    "and he strives with all his might to complete the work of our lord the King—may he live!—and that which has been decreed upon him, so as to return to his desired haven [Ps 107:30] and to the den of his resting-place,",
+    "to hover over his young [Deut 32:11];",
+    "and because of the excess of his desire to return to you and to be in his house as at the first,",
+    "one day in the year is reckoned a year [b. Yoma 2a].",
+    "Indeed, the work of our lord the King—may he live!—which is in his hand is longer than the earth in measure, and broader than the sea [Job 11:9],",
+    "and he has fulfilled the command of the King [Esth 9:32],",
+    "to wave his hand over the work of translation with his scorching wind [Isa 11:15],",
+    "and he will not let it go until its completion,",
+    "and to fulfill his command is an obligation and wisdom. And may God, who numbers the clouds by wisdom [Job 38:37],",
+    "who hangs the earth upon nothing [Job 26:7],",
+    "and who gives breath to the people upon it [Isa 42:5],",
+    "magnify your eminence, and may He make peace for you,",
+    "peace may He make for you [Isa 27:5],",
+    "according to the desire of our lord and the desire of those who seek your peace and your good all the days [Deut 23:7],",
+    "the members of the community of Rome, the undersigned,",
+    "who extend to your eminence peace like a river [Isa 66:12],",
+    "and blessings like the sand of the seas [Job 6:3],",
+    "and honor according to your desire,",
+    "the fullness of the breadth of your land [Isa 8:8].",
+    "Immanuel said: When the Prince heard the choice letter,",
+    "he leaped up at once and swore and did not delay,",
+    "and he said: Behold, I swear by Him who gave the dew of your youth from the womb of the dawn [Ps 110:3]",
+    "that you are the master of the language,",
+    "and to poetry and to eloquence a redeemer and first,",
+    "and all the poets of the age—the brook Kishon swept them away, that ancient brook, the brook Kishon [Judg 5:21]!",
+    "Blessed is He who set you up as a banner of peoples [Isa 11:10]",
+    "and to be a lamp for His children all the days [2 Kings 8:19]!",
+    "And I dwelt with the Prince in tranquility and in the fatness of the province [Dan 11:24],",
+    "as when I was in upbringing with him [Esth 2:20]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "למעלת הנזקין נשום להם בעידי עידית",
+   "note": "Talmudic legal phrase (damages are paid from the best land): since Kalonymos's stay in Rome harms his family in Provence, the Romans will make good their loss with the best they have—Kalonymos himself."
+  }
+ }
+}

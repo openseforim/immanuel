@@ -1,0 +1,657 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 109.1,
+ "cost": 0.190732,
+ "usage": {
+  "prompt_tokens": 11588,
+  "completion_tokens": 7219,
+  "total_tokens": 18807,
+  "cost": 0.190732,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.190732,
+   "upstream_inference_prompt_cost": 0.046352,
+   "upstream_inference_completions_cost": 0.14438
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 299,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  41,
+  92
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 41,
+   "kind": "verse",
+   "en": [
+    "How did He not bring them near to the slaughter,",
+    "or set them apart for the day of butchery? [Jer 12:3]"
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "verse",
+   "en": [
+    "Though comfort is hidden from my eyes [Hos 13:14]",
+    "for the daughters of grace who have vanished in smoke [Ps 37:20]—"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "I take comfort if they have grown old, for",
+    "since then I have lain down and slept. [Ps 3:6]"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "Hearts were in them like captives—",
+    "today their freedom has been granted to them. [Lev 19:20]"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "verse",
+   "en": [
+    "They are like filthy garments [Zech 3:3]—",
+    "whoever is simple, would he turn in [Prov 9:4] and put them on?"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "As I live! Even if Esther should grow old—",
+    "I would not be a seeker after her desire! ⚠1"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when the Prince heard the honorable discourse",
+    "which over the lost splendor of the gazelles",
+    "laments and wails,",
+    "and the glorious poem",
+    "which speaks clearly [Isa 32:4] and in a pure language, [Zeph 3:9]",
+    "for which solid gold cannot be given in exchange, nor silver be weighed as its price, [Job 28:15]",
+    "he said: Behold, I swear by the Awesome and Terrible One,",
+    "that my soul was not bound up with your soul [Gen 44:30] until today!",
+    "Today you have done wondrous mighty deeds,",
+    "today you have shown me awesome things,",
+    "and made me forget the desire for hinds and gazelles [Song 2:7]",
+    "as you made me hear words of prophecies!",
+    "Indeed, in your saying that gray hair is a wonder and a sign [Deut 28:46]",
+    "that we shall soon part from this world,",
+    "you have made me terrified and trembling,",
+    "for although several times now you have surely rebuked me concerning death,",
+    "I made myself as one who forgets;",
+    "and I see that I must remember the matter of death,",
+    "and not be drunk with the wine of lust.",
+    "And I pray before you to remind me",
+    "of a word that will remove me from the lust of this world."
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! There is nothing that humbles the hearts",
+    "and enlightens the eyes of the thoughts",
+    "and makes them pure and clear,",
+    "and saves a man from the day of wrath, [Zeph 1:15]",
+    "like walking in the valley of the dead bodies [Jer 31:40] and seeing the graves,",
+    "and calling to mind those who dwell there,",
+    "northward and southward and eastward and westward: [Gen 13:14]",
+    "who they are and who they were,",
+    "and what their affair was in the time in which they lived,",
+    "and whether their lovers and those who sought their welfare seek them,",
+    "and whether their beloved ones ask to see them,",
+    "and who their heirs are who have inherited them,",
+    "and who lies in their chambers of imagery, [Ezek 8:12]",
+    "and who is overseer over their treasure-house, [2 Kings 20:13]",
+    "and who lies with their wives,",
+    "and whether they took their treasures with them,",
+    "and whether they still have fierceness and pride",
+    "and the sound of tumult [Isa 13:4]",
+    "and precious light and congealedness, [Zech 14:6] ⚠2",
+    "or whether they are an abhorrence to all flesh; [Isa 66:24]",
+    "and whether they have beauty of face and their splendor",
+    "as it was while their life was yet in them,",
+    "and whether the great among them behaves proudly against the small, [Isa 3:5]",
+    "and whether there are the daughters who say: Give, give! [Prov 30:15]",
+    "and whether any man among them still loves",
+    "Laban and Hazeroth and Di-zahab, [Deut 1:1] ⚠3",
+    "and whether they are joyful or sorrowful,",
+    "and whether they eat and drink and celebrate, [1 Sam 30:16]",
+    "or melt away because of evil, [Ps 107:26]",
+    "and whether they are in wraps of blue [Ezek 27:24] and purple—or in the clothing of the slain, [Isa 14:19]",
+    "and whether there is the sound ofjubilation and tumult,",
+    "the voice of the bridegroom and the voice of the bride; [Jer 7:34]",
+    "and when one brings this to the hearts,",
+    "then the pupils of the eyes shall be opened,",
+    "and they shall fear and be terrified, [Isa 44:8]",
+    "and wail with a bitter lamentation, [Mic 2:4]",
+    "when they see that small and great are there! [Job 3:19]",
+    "By your life, O Prince! Whoever contemplates them and learns from them",
+    "will see there princes who had gold, [Job 3:15]",
+    "and kings of the earth and their counselors, [Job 3:14]",
+    "their judges and their officers, [Josh 8:33]",
+    "their priests and their prophets; [Jer 2:26]",
+    "there are men and women,",
+    "and captains of tens and captains of fifties, [Deut 1:15]",
+    "and captains and horsemen; [Exod 14:23]",
+    "there are fools and wise men, [Ps 49:11]",
+    "the aged with the full of days; [Jer 6:11]",
+    "there are young men and old men, [Josh 6:21]",
+    "desirable young men, governors and rulers; [Ezek 23:6]",
+    "there are the poor and the needy;",
+    "there are those preeminent above ten thousand, [Song 5:10]",
+    "and there is the suckling with the man of gray hairs; [Deut 32:25]",
+    "there is the bridegroom and there is the bride,",
+    "both young man and virgin; [Deut 32:25]",
+    "there is a king and the flock of his hands, [Ps 95:7]",
+    "the pregnant woman and she who gives birth together; [Jer 31:8]",
+    "there is Mordecai and there is Hadassah, [Esth 2:7]",
+    "and there is Asaph, who instructs in the song, [1 Chr 15:22] ⚠4",
+    "and there is Othniel and Achsah, [Josh 15:17]",
+    "and our cattle also shall go with us; not a hoof shall remain behind; [Exod 10:26]",
+    "the nobleman is not recognized before the poor man, [Job 34:19]",
+    "and the rich man is not distinguished from the pauper,",
+    "and no man magnifies himself above his fellow.",
+    "And if you inquire after the affairs of the female lovers and the male lovers,",
+    "and the graves of the rose of Sharon and the lily of the valleys, [Song 2:1]",
+    "and the greatest man among the Anakim, [Josh 14:15]",
+    "who were strong as a molten mirror, [Job 37:18]",
+    "and went deep to hide their counsel, [Isa 29:15]",
+    "you will find thunders and lightnings [Exod 19:16]",
+    "and a miscarrying womb and dry breasts, [Hos 9:14]",
+    "and an evil heart and burning lips, [Prov 26:23]",
+    "for theWasters have wasted them, [Nah 2:3]",
+    "and their eyes, which ran like lightnings, [Nah 2:5]",
+    "you will see them rotting in their sockets! [Zech 14:12]",
+    "And if you seek the grave of the loving hind, [Prov 5:19]",
+    "whom the skillful workman made like cherubim, [Exod 26:1]",
+    "you will be silent and tremble and be appalled, and stand wondering, [Gen 24:21]",
+    "and you will go mad from the sight of your eyes which you shall see! [Deut 28:34]",
+    "For there you will see a people brought low in their iniquity: [Ps 106:43]",
+    "they have feet—but they do not walk; they do not utter a sound in their throat; [Ps 115:7]",
+    "they do not eat and they do not smell, [Deut 4:28]",
+    "and they do not see and they do not hear [Deut 4:28] and they do not speak.",
+    "Time has made them lie down in sorrow, [Isa 50:11]",
+    "and struck them and pursued them unto Hobah, [Gen 14:15] ⚠5",
+    "and profaned their crown to the ground, [Ps 89:40]",
+    "that which was waved and that which was heave-offered; [Exod 29:27]",
+    "and they have no more portion forever, [Eccl 9:6] for the memory of them is forgotten; [Eccl 9:5]",
+    "their Rock has sold them, and the Lord has delivered them up! [Deut 32:30]",
+    "And if a man lifts the dust from upon their faces,",
+    "the stench of their camps will come up even into their nostrils, [Amos 4:10]",
+    "and he will look upon their corpses: [Isa 66:24]",
+    "the grains have rotted under their clods; [Joel 1:17] ⚠6",
+    "their defense has departed [Num 14:9] and worms cover them; [Isa 14:11]",
+    "and instead of the faces shining like the brightness of the firmament, [Dan 12:3]",
+    "and the wanton eyes, [Isa 3:16]",
+    "he will see the dry [Ezek 37:4] and darkened bones,",
+    "which have become food for the worm.",
+    "Both their love and their hatred have already perished; [Eccl 9:6]",
+    "and their soul, which has parted—",
+    "if it betrayed the Lord,",
+    "because it bore strange children [Hos 5:7]—",
+    "is driven from its world,",
+    "and has wandered to where it knew not,",
+    "and laments the degrees that it has gone down.",
+    "And were it not for the word of the Lord, which is faithful,",
+    "who has appointed for His servants a time and a season",
+    "to make My mountains a way, and My highways shall be raised up, [Isa 49:11]",
+    "and My dead shall live—My corpses—they shall arise, [Isa 26:19]",
+    "and the pure souls",
+    "shall be bound in the bundle of life [1 Sam 25:29]",
+    "and shall be for luminaries, [Gen 1:14]",
+    "and the soul that loved all devouring words [Ps 52:6]",
+    "and dashed our little ones against the rock, [Ps 137:9]",
+    "He shall sling out as from the hollow of a sling, [1 Sam 25:29]",
+    "I would have said: Behold, we perish, we are all lost, [Num 17:27]",
+    "our hope is lost, we are clean cut off! [Ezek 37:11]",
+    "And therefore, all the days of my service, until my renewal comes, I will wait, [Job 14:14]",
+    "knowing that He will not profane His good word, [Num 30:3]",
+    "and that He forgives and pardons the iniquities of those who wait for Him;",
+    "and I will choose the good and loathe the evil,",
+    "and fear and tremble before my Creator,",
+    "and I know how I shall inherit eternal life,",
+    "and through the merit of Abraham, Isaac, and Jacob, and Sarah, Rebecca, and Rachel,",
+    "He will appoint salvation for walls and bulwarks. [Isa 26:1]"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "prose",
+   "en": [
+    "And I took up my discourse and said: [Num 23:7]"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "When I behold the graves of the children of the people [2 Kings 23:6]",
+    "my heart melts, [Josh 7:5] it stands agitated;"
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "verse",
+   "en": [
+    "for I remember those who lie there,",
+    "how their path was and also their lying down; [Ps 139:3]"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "I remember the days of their dwelling in the world, and also",
+    "I remember the cause that caused their departure."
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "verse",
+   "en": [
+    "Among them are men who were exceedingly wise,",
+    "so that they fetched their knowledge from afar, [Job 36:3]"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "who sought the good of their people,",
+    "who spoke peace to all their seed; [Esth 10:3]"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "among them are beasts of the field [Ps 8:8] in the figure of a man, [Isa 44:13]",
+    "and God delivered them into the hand of their transgression; [Job 8:4]"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "among them are guilty men like Amon, [2 Chr 33:23]",
+    "and also sinners like Jeroboam,"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "who say to the passers-by: Turn aside! [Lam 4:15]",
+    "and sanctify the people by their touch; [Isa 65:5] ⚠7"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "verse",
+   "en": [
+    "terrors [Job 20:25] would go mad and be cut down,",
+    "and even be brought low—if they heard the report of them."
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "Time grew weary of healing their backsliding, [Jer 14:7]",
+    "for it changed their color, yet not their nature;"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "they did not set their heart upon their end,",
+    "they inclined their heart after their unjust gain. [Ezek 33:31]"
+   ]
+  },
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "There the wicked cease from troubling, [Job 3:17]",
+    "there are the counselors of the earth [Job 3:14] with their knowledge;"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "verse",
+   "en": [
+    "there the servants are free from their masters, [Job 3:19]",
+    "and there, in truth, their plague has grown dim; [Lev 13:6]"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "verse",
+   "en": [
+    "there those weary in time are at rest, [Job 3:17]",
+    "there they have found their refreshment and their repose;"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "small and great are there, [Job 3:19] and all existence",
+    "have spread out their couch [Prov 7:16] and their bed there;"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "together the prisoners are at ease there;",
+    "they do not hear the taskmaster [Job 3:18] or the voice of thunder;"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "noblemen [Job 34:19] and the honored are not recognized",
+    "before obscure men, [Prov 22:29] full of indignation; [Jer 15:17]"
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "verse",
+   "en": [
+    "they have despaired of seeing good,",
+    "no longer do they hope to behold pleasantness. [Ps 27:4]"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "verse",
+   "en": [
+    "My heart palpitates [Ps 38:11] at beholding all this;",
+    "I do not rejoice when I behold their stumbling; [Ps 35:15]"
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "I am distressed, and though I act as one who hides himself [Deut 22:3]—",
+    "day by day I go on their journey;"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "verse",
+   "en": [
+    "Time will lead me and deal wondrously [Job 10:16]",
+    "with me, just as it led them and made them journey;"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "verse",
+   "en": [
+    "I shall go down to the lowest Sheol [Deut 32:22] and reach",
+    "the place where it cast them [Exod 15:4] and brought them;"
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "my Time will give me wormwood and gall to drink, [Jer 9:14]",
+    "just as it gave them to drink and sated them;"
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "verse",
+   "en": [
+    "it will bring low the pride of my heart and humble",
+    "my neck, as it brought them low and humbled them."
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "verse",
+   "en": [
+    "Were it not that the living God has appointed",
+    "to return and have mercy on those whom He abhorred,"
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "verse",
+   "en": [
+    "when all who dwell in the dust shall awake, [Isa 26:19]",
+    "to make known to them His lovingkindness and His might, [Ps 145:4]"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "and to strengthen the bones [Isa 58:11] of His consecrated ones [Isa 13:3]",
+    "He will send His angels to give them rest—"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "when I behold this, my face would fall,",
+    "my heart melts, it stands agitated!"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the honorable discourse",
+    "and the poem that is more desirable than gold and fine gold, [Ps 19:11]",
+    "which laments over the dead,",
+    "there was in his heart a burning fire, [Jer 20:9]",
+    "and there was no more spirit left in him, [Josh 2:11]",
+    "and his heart trembled and was enlarged; [Isa 60:5]",
+    "and he said to me: How very well you have spoken,",
+    "and marshaled forces, [Eccl 10:10]",
+    "and broken the doors of pride,",
+    "except that you have made me afraid of death!",
+    "And now, tell me, I pray, do not hide it: [1 Sam 3:17]",
+    "has death frightened you as you have spoken,",
+    "and have you taken it to your heart as you have recounted?"
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! The matter of death cannot be forgotten,",
+    "and whenever I speak of it [Jer 31:20] I do not retain strength! [Dan 10:8]",
+    "And how can my heart endure, or can my hands be strong, [Ezek 22:14]",
+    "when the day and the night, which are my appointed seasons,",
+    "run and do not grow weary, walk and do not faint, [Isa 40:31]",
+    "panting to return me to the ground from which I was taken; [Gen 3:19]",
+    "and all my friends and my acquaintances will deal treacherously with me,",
+    "and my lovers will stand aloof from my plague, [Ps 38:12]",
+    "and they will strip me of my embroidered garments [Ezek 16:18] and my robes,",
+    "and the tunic of many colors that is upon me, [Gen 37:23]",
+    "and they will clothe me in worn-out clouts and worn-out rags, [Jer 38:11]",
+    "and bury me under one of the bushes, [Gen 21:15]",
+    "with none to inquire and none to seek [Ezek 34:6]—",
+    "and how very perverse must the heart be",
+    "to forget death, which will not forget him,",
+    "and to cast off that which will not cast him off!",
+    "And if he does not set it opposite his thoughts,",
+    "for a sign upon his hands and for a memorial between his eyes [Exod 13:9]—",
+    "by your life, O Prince, the hands of old age and gray hair have fashioned me [Job 10:8] ⚠8",
+    "when they set me up as a target [Lam 3:12] for the arrows of death;",
+    "and how can I return again to my rest, [Ps 116:7]",
+    "when I remember that You will bring me to death, and to the house appointed for all living! [Job 30:23]"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "prose",
+   "en": [
+    "And I took up my discourse and said: [Num 23:7]"
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "verse",
+   "en": [
+    "The hands of old age and gray hair have grieved me,",
+    "they have embittered my life; I moan in my complaint, [Ps 55:3]"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "verse",
+   "en": [
+    "and evil Time has consumed my flesh",
+    "and cut my pieces into pieces, [Ezek 24:4]"
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "verse",
+   "en": [
+    "and death is in the innermost chambers [1 Kings 22:25]—",
+    "and what profit is there [Gen 37:26] though I bar my bars?"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "verse",
+   "en": [
+    "And my heart moans within me [Jer 4:19] when I remember",
+    "that yesterday my blossoms opened in the garden of Eden:"
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "verse",
+   "en": [
+    "men of understanding waited for me as for the rain, [Job 29:23]",
+    "and princes watched to guard my doorways, [Prov 8:34]"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "verse",
+   "en": [
+    "when I satisfied souls in parched places [Isa 58:11]",
+    "with my good doctrine [Prov 4:2] and the yield of my moons; [Deut 33:14]"
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "verse",
+   "en": [
+    "they accounted me a crown of glory upon their head",
+    "and brought my praises up upon their lips;"
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "verse",
+   "en": [
+    "nobles hid themselves [Job 29:10] from my rebuke,",
+    "and terrors trembled at the flash of my spears!"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "verse",
+   "en": [
+    "And what shall I say when I remember mortality,",
+    "which tomorrow will wash away the things that grow of themselves [Job 14:19] for me,"
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "verse",
+   "en": [
+    "and aloof from my plague will stand [Ps 38:12]",
+    "my acquaintances and my companions and my brothers,"
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "verse",
+   "en": [
+    "and they will strip off my precious robes",
+    "and clothe me in worn-out rags! [Jer 38:11]"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "verse",
+   "en": [
+    "And how can I exult, when I am in pain [Ps 69:30]—and to death",
+    "You will bring me, and to the house appointed for all living! [Job 30:23]"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "בלשן",
+   "note": "In Ezra 2:2 Bilshan is a proper name (used here for the rhyme with Shushan); it is read as a noun from the root בלש, 'searcher, inquirer'."
+  },
+  "2": {
+   "he": "יקרות וקפאון",
+   "note": "From Zech 14:6; here used in the sense of 'precious things and weightiness' (splendor and gravity)."
+  },
+  "3": {
+   "he": "לבן וחצרות ודי זהב",
+   "note": "Place names in Deut 1:1, punning on their literal senses: 'white [silver], courts, and abundance of gold'."
+  },
+  "4": {
+   "he": "אסף יסר במשא",
+   "note": "Combines Asaph the Levite singer with Chenaniah in 1 Chr 15:22 (יסר במשא); יסר also plays on סור, 'turn aside under the burden'."
+  },
+  "5": {
+   "he": "חובה",
+   "note": "In Gen 14:15 a place name, Hobah; here punning on חובה, 'guilt, ruin'."
+  },
+  "6": {
+   "he": "עבשו פרודות תחת מגרפותיהם",
+   "note": "Literally 'the grains have rotted under their clods' (Joel 1:17); here applied to the decaying bodies under the clods of the grave."
+  },
+  "7": {
+   "he": "ומקדשים העם במגעם",
+   "note": "Alluding to the hypocrites of Isa 65:5 ('do not come near me, for I would sanctify you'), who claim that their touch transmits holiness (or ritual impurity requiring purification)."
+  },
+  "8": {
+   "he": "עצבוני",
+   "note": "Punning on two senses of עצב: 'fashioned me' (as in Job 10:8, ידיך עצבוני) and 'grieved me' (as in 81.1 below)."
+  }
+ }
+}

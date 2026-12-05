@@ -1,0 +1,402 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 78.4,
+ "cost": 0.146772,
+ "usage": {
+  "prompt_tokens": 10733,
+  "completion_tokens": 5192,
+  "total_tokens": 15925,
+  "cost": 0.146772,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.146772,
+   "upstream_inference_prompt_cost": 0.042932,
+   "upstream_inference_completions_cost": 0.10384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  29,
+  50
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 29,
+   "kind": "prose",
+   "en": [
+    "And when we journeyed from there, we saw at the end, in the joining [Exod 26:4],",
+    "a pan of bronze [Ezek 4:3] full of tin and lead [Ezek 22:20],",
+    "and inside it a man bound in hooks [Ezek 19:4],",
+    "perishing without clothing [Job 31:19],",
+    "and a perpetual fire burning beneath it—it shall not go out [Lev 6:6];",
+    "its pyre is fire and much wood [Isa 30:33].",
+    "And beside the pan is a deep and narrow pit [Prov 23:27],",
+    "full of the terrible ice [Ezek 1:22],",
+    "and angels of indignation and wrath [Ps 78:49]",
+    "take him out of the strange fire [Lev 10:1]",
+    "and bury him in the midst of the ice,",
+    "and from the ice they cast him into the midst of the pan;",
+    "thus they do day by day to terrify him,",
+    "and they give him no rest [Isa 62:7].",
+    "And I asked the man who spoke with me [Zech 1:9] to know about him",
+    "and the cause of his terrors.",
+    "And he said to me: This worthless man [2 Sam 16:7]",
+    "committed a trespass against the Lord [Lev 5:21],",
+    "and committed adultery with a married woman [Deut 22:22],",
+    "and therefore the curse has settled upon him [Deut 29:19], and he is ashamed and disgraced [Isa 24:23],",
+    "because he despised the word of the Lord and broke His commandment [Num 15:31];",
+    "and he sinned in that he taught his neighbor's wife to commit adultery with others",
+    "and to go astray with strangers,",
+    "and she bore bastards from them.",
+    "And her husband, thinking that they were not his sons,",
+    "hid his eyes from them [Isa 1:15],",
+    "and from watching over them he hid his face,",
+    "and did not teach them wisdom and discipline.",
+    "And they, upon seeing that their protection had departed from upon them [Num 14:9],",
+    "took hold of an evil way and melted away in their evil,",
+    "sometimes acting presumptuously and sometimes sinning inadvertently,",
+    "until in the end they killed and were killed;",
+    "and it is as if this adulterer killed them all with his sword,",
+    "so the sin of them all hangs upon him.",
+    "The violent beasts [Isa 35:9] did not know",
+    "that great sins hang upon a single sin;",
+    "none knows them except Him who tests hearts and kidneys [Ps 7:10],",
+    "who is wonderful in counsel and great in sound wisdom [Isa 28:29]—",
+    "for from the smallest evil of evils",
+    "many events are drawn out.",
+    "And men of understanding have already explained",
+    "that one must not look at the smallness of the iniquities,",
+    "for when we look at the greatness of the Master who commands,",
+    "the inadvertent sinner is equal to a man of strife [Prov 26:21]",
+    "who acts presumptuously [Deut 17:12]."
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "prose",
+   "en": [
+    "And when we journeyed from there, we saw a man whose form was darker than blackness [Lam 4:8],",
+    "and his skin shriveled upon his bone [Lam 4:8];",
+    "they strip his skin from upon him [Mic 3:3] and hang him upon the tree,",
+    "and viper snakes [Isa 14:29] eat him there.",
+    "And when I saw this, I was terrified [Dan 8:17],",
+    "and terrors of death fell upon me [Ps 55:5], and I was almost cut off.",
+    "And I asked the man who spoke with me [Zech 1:9] to know the cause",
+    "on account of which that great evil had reached that man.",
+    "And he said to me: This man shed innocent blood [Deut 19:10],",
+    "and therefore there is no wonder if what he swallowed he vomits up [Job 20:15];",
+    "and while he thought that he killed one soul—he killed many.",
+    "For the wife of the murdered man and his sons, being in pain,",
+    "and seeing that their protection had departed from upon them [Num 14:9],",
+    "stole, and also dealt falsely, and also put it in their vessels [Josh 7:11];",
+    "and when their deeds became known and revealed to people,",
+    "some of them went into exile to distant places,",
+    "and some of them were hanged upon the tree [Esth 2:23].",
+    "And those from whom the money was stolen",
+    "made a great and heavy mourning [Gen 50:10], like the mourning of Hadadrimmon [Zech 12:11] son of Tabrimmon [1 Kings 15:18],",
+    "and the flame of the fire [Job 18:5] of poverty and want killed them [Dan 3:22].",
+    "And one transgression draws along [m. Avot 4:2] several transgressions,",
+    "and therefore there is no wonder if the wicked are led to the day of wrath [Job 21:30],",
+    "and troubles cover them as the waters cover the sea [Isa 11:9]—",
+    "for the evil of the sinner is great [Gen 6:5],",
+    "and is a cause for great and heavy sins."
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "prose",
+   "en": [
+    "And when we journeyed from there, we saw deep pits [Prov 22:14],",
+    "and there were troubles and distresses [Zeph 1:15],",
+    "and fire consuming fire [b. Yoma 21b],",
+    "such that anyone seeing them would despair of ever seeing good again,",
+    "and judgments differing from judgments,",
+    "and angels of death [Prov 16:14] cruel like ostriches [Lam 4:3];",
+    "and there judges sit upon judgment-carpets [Judg 5:10]",
+    "to judge the sinners with the four death penalties of the court [m. Sanhedrin 7:1].",
+    "There is none there who pities or spares,",
+    "and you see nothing there but a languishing heart [Ezek 16:30],",
+    "and you hear nothing there but the sound of weeping and wailing,",
+    "and anguish as of a woman bearing her first child [Jer 4:31], and a voice as of a sick woman [Jer 4:31],",
+    "and the sound of the groaning of the slain [Ezek 30:24] and a perishing heart,",
+    "and the soul of the slain cries out [Job 24:12];",
+    "they cry out from pain of heart and wail from brokenness of spirit [Isa 65:14],",
+    "and make great a bitter mourning [Zech 12:10].",
+    "At their voice the ears tingle [1 Sam 3:11],",
+    "and the eyes flow with tears [Jer 9:17].",
+    "And when I saw them, trembling seized me [Ps 48:7];",
+    "my heart reeled, shuddering terrified me [Isa 21:4];",
+    "I was bent from hearing, I was dismayed from seeing [Isa 21:3]",
+    "the happenings that the souls of the sinners find.",
+    "And I said to the angel who spoke with me [Zech 1:9]:",
+    "My lord! At the vision my pangs have turned upon me, and my heart retained no more strength [Dan 10:16]",
+    "to see each and every soul in detail,",
+    "and its judgment that is inscribed upon it;",
+    "indeed, after I have seen in detail some of their trouble,",
+    "I desire that you make known to me in general the sins of these sinners against their own souls [Num 17:3],",
+    "so that they and their happenings may be",
+    "a lesson to the generations that come after them.",
+    "And the man said: You are right in your words;",
+    "I will do according to your word [1 Kings 3:12].",
+    "And now, set your heart to all the words that I speak to you [Ezek 40:4],",
+    "and chasten with them the hearts of the backsliding men through your parables."
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "prose",
+   "en": [
+    "Know, my son, that these men whom you see in these troubles—",
+    "some of them took from the sciences and the teachings",
+    "foreign and strange thoughts,",
+    "and deep ones, and speculations,",
+    "to deceive people with them,",
+    "and to make them fall into the fowler's snare [Ps 124:7],",
+    "as if the teachings and the sciences",
+    "were nets and instruments to deceive;",
+    "and therefore they have reached those confusions."
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "prose",
+   "en": [
+    "And some of them—their ear is uncircumcised [Jer 6:10],",
+    "and they hid their iniquity in their bosom [Job 31:33],",
+    "and were evil and sinful in their hidden places;",
+    "they showed uprightness and righteousness and humility in all their affairs,",
+    "so that people would hang their trust upon them",
+    "and deposit their wealth in their hand,",
+    "and in the end they betray utterly [Jer 12:6];",
+    "they set a trap, they catch men [Jer 5:26]."
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "prose",
+   "en": [
+    "And some of them did not nurse another from the breasts of their wisdom;",
+    "they thought that their wisdom would be diminished when they shared sweet counsel [Ps 55:15] with others.",
+    "They forgot that if the clouds are filled with rain, they empty it upon the earth [Eccl 11:3],",
+    "and those who bestow of their majesty upon others [Num 27:20] and give generously [Deut 15:14]",
+    "are as if they light one lamp from another lamp [b. Shabbat 22b]."
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "prose",
+   "en": [
+    "And some of them did not want another to become wise in their world,",
+    "out of their fear lest a man's name become greater than their name;",
+    "and therefore their flesh became like dung [Zeph 1:17],",
+    "and the souls that do so are cut off from the midst of their people [Lev 18:29]."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "prose",
+   "en": [
+    "And some of them intended to preach in assemblies",
+    "and to make their voice pleasant in prayers",
+    "in order to enter into the heart of the graceful does [Prov 5:19],",
+    "and so that the gazelles would trust in him;",
+    "none knew their foreign intentions",
+    "except Him who tests hearts and kidneys [Ps 7:10]."
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "prose",
+   "en": [
+    "And some of them went in company with workers of iniquity [Job 34:8],",
+    "and even though they did not do it—they saw and rejoiced,",
+    "and it was in their power to protest and they did not protest [b. Shabbat 54b];",
+    "and therefore they were wiped out from the land of the living,",
+    "and received double for all their sins [Isa 40:2]."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "prose",
+   "en": [
+    "And some of them made their heart like an oven in their lying in wait [Hos 7:6];",
+    "and the thing that made them lie down in torment [Isa 50:11]",
+    "is that they suspected others of what was not in them [b. Shabbat 97a],",
+    "and therefore their sword shall enter into their own heart [Ps 37:15]."
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "prose",
+   "en": [
+    "And some of them put phylacteries on their head and fringes on their garment",
+    "so that human beings might be ensnared [Eccl 9:12] by them;",
+    "they made of the honored commandments",
+    "and the statutes and the testimonies",
+    "nets and snares [Eccl 7:26],",
+    "and therefore their faces are set toward evil."
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "prose",
+   "en": [
+    "And some of them did not give a perutah to the unfortunate and the crushed",
+    "except in assemblies and in a place of onlookers;",
+    "but in the places where people do not see them,",
+    "sometimes they drive them away from themselves and sometimes they crush them with their words [Job 19:2],",
+    "and therefore they carry their visitation to the Brook of the Willows [Isa 15:7]."
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "prose",
+   "en": [
+    "And some of them—their heart did not pledge itself [Jer 30:21] to teach others,",
+    "so that no stranger might draw near [Num 18:4]",
+    "to be called 'Rabbi' or 'Rav';",
+    "it suffices for them that they be considered wise in the eyes of those who see them,",
+    "whether there be truth and integrity in their words,",
+    "or whether they be mute idols [Hab 2:18].",
+    "And how great is the folly of a man who rejoices in his heart",
+    "when they praise him for what is not in him!",
+    "And if the one praised for what is not in him were wise and understanding,",
+    "that praise would add to him sorrow of soul [Deut 28:65] and grief;",
+    "he would consider that praise from the praiser an insult,",
+    "and he would seek and search out [Eccl 7:25] with all his heart a reckoning",
+    "that what people think of him might become true,",
+    "and he would not rest [Ruth 3:18] until he brought it forth to action and completed it."
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "prose",
+   "en": [
+    "And some of them were the cause of their own punishment",
+    "in that they were spreaders of an evil report [Num 14:37];",
+    "for the evil report that they devised out of their own heart [1 Kings 12:33]",
+    "was reckoned upon them as if they had done it."
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "prose",
+   "en": [
+    "And some of them denied the Lord and said: It is not He! [Jer 5:12]",
+    "And in every place where the wicked are, there they shall be [Eccl 11:3];",
+    "they do not fear the divine punishment and do not dread [Isa 44:8],",
+    "and they do not follow after God and after His pious ones,",
+    "for their hearts have been plastered over from understanding, and their eyes have grown dim [Isa 44:18],",
+    "as if they had made a pact with Sheol and cut a covenant with Death [Isa 28:15];",
+    "and therefore their name has been wiped out from under the heavens [Deut 9:14], and they have been cut off from the land of the living [Isa 53:8]."
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "prose",
+   "en": [
+    "And some of them were witnesses of falsehood and lies;",
+    "by their falsehoods and their recklessness they made the houses of Achzib a deceitful brook [Mic 1:14];",
+    "they thought that God, may He be blessed, had forsaken the earth [Ezek 8:12].",
+    "They did not know that one who throws is considered like one who hands over,",
+    "and one who holds the skin like one who flays it;",
+    "and therefore the faithful Torah said:",
+    "'The hand of the witnesses shall be upon him first' [Deut 17:7],",
+    "so that all may know that one who testifies against a man regarding what is not in him",
+    "is as if he killed him with his sword."
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "prose",
+   "en": [
+    "And some of them were lacking in brains;",
+    "they thought of nothing except to eat and to drink and to rejoice [Eccl 8:15];",
+    "they did not take to their heart anything of the words of the sciences,",
+    "and they mocked all men of renown [Num 16:2],",
+    "and called lands after their own names [Ps 49:12];",
+    "and therefore there is no wonder if terrors are all around them."
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "prose",
+   "en": [
+    "And some of them prophesied by falsehood [Jer 5:31],",
+    "and devised teachings and statutes out of their own heart [1 Kings 12:33];",
+    "the Lord did not speak to them—yet they called in His name;",
+    "they told what they had neither heard nor seen;",
+    "they taught their tongue to speak falsehood, they wearied themselves with committing iniquity [Jer 9:4];",
+    "they acted foolishly and were deceived [Jer 29:8] ⚠1;",
+    "and therefore they were whipped out of the land [Job 30:8],",
+    "and their bones were laid bare that were not seen [Job 33:21]."
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "prose",
+   "en": [
+    "And some of them—oaths were always found in their mouth;",
+    "they have weeks upon weeks of oaths [Ezek 21:28];",
+    "and from the abundance with which the oaths were fixed in their hearts,",
+    "when a reprover reproves them for an oath they have sworn,",
+    "they will swear that they did not swear, and they do not know."
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "prose",
+   "en": [
+    "And some of them used to utter the Name of Heaven from their mouth in vain [b. Nedarim 8b],",
+    "and mention it for every vile matter,",
+    "like mentioning one of the things that have no holiness or excellence;",
+    "and therefore all the curse has settled upon them [Deut 29:19]."
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "prose",
+   "en": [
+    "And some of them were loungers at street corners [b. Berakhot 28b],",
+    "and used to tell only the happenings of kings and some provinces,",
+    "and dreams and vanities and many words [Eccl 5:6] that cannot be counted [1 Kings 8:5];",
+    "and to every word of wondrous wisdom",
+    "and words of prophecy",
+    "they said: Behold, what a weariness! [Mal 1:13]",
+    "And because they withheld understanding from their souls,",
+    "and the choice song of beliefs from their thoughts,",
+    "their inadvertent sins were reckoned to them as presumptuous sins [b. Yoma 86b],",
+    "and as if they were plundering the threshing floors [1 Sam 23:1]."
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "prose",
+   "en": [
+    "And some of them were judges and officers [Deut 16:18],",
+    "and did not judge a true judgment to its truth [b. Shabbat 10a], but rather took vengeance and bore a grudge [Lev 19:18],",
+    "pursuing men of righteousness and surrounding them [1 Sam 23:26],",
+    "as one hunts a partridge in the mountains [1 Sam 26:20]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ונשאו",
+   "note": "Or 'and exalted themselves' (reading niśśəʾu as in Isa 33:10); the vocalization points to Jer 29:8 / Isa 19:13 ('were deceived')."
+  }
+ }
+}

@@ -1,0 +1,561 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 86.3,
+ "cost": 0.16774,
+ "usage": {
+  "prompt_tokens": 11310,
+  "completion_tokens": 6125,
+  "total_tokens": 17435,
+  "cost": 0.16774,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.16774,
+   "upstream_inference_prompt_cost": 0.04524,
+   "upstream_inference_completions_cost": 0.1225
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 433,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  61,
+  112
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 61,
+   "kind": "verse",
+   "en": [
+    "and the fullness of the sea were wine,",
+    "of the choicest wines,"
+   ]
+  },
+  {
+   "b": 62,
+   "kind": "verse",
+   "en": [
+    "and so that rain would fall no more",
+    "the heavens were shut up [1 Kings 8:35],"
+   ]
+  },
+  {
+   "b": 63,
+   "kind": "verse",
+   "en": [
+    "and the fountains abounding with wa- [Prov 8:24]",
+    "ter and the deep were stopped up [Gen 8:2],"
+   ]
+  },
+  {
+   "b": 64,
+   "kind": "verse",
+   "en": [
+    "lest they come within our border,",
+    "lest they be poured into the sea—"
+   ]
+  },
+  {
+   "b": 65,
+   "kind": "verse",
+   "en": [
+    "then I would not envy princes,",
+    "nor crowned ones or marshals [Nah 3:17],"
+   ]
+  },
+  {
+   "b": 66,
+   "kind": "verse",
+   "en": [
+    "nor would I envy the constellation of the Bear [Job 38:32]",
+    "and the shining host of the sky,"
+   ]
+  },
+  {
+   "b": 67,
+   "kind": "verse",
+   "en": [
+    "I would not envy the Pleiades and Orion [Job 9:9, Amos 5:8],",
+    "nor would I envy the luminaries,"
+   ]
+  },
+  {
+   "b": 68,
+   "kind": "verse",
+   "en": [
+    "if my way were in the sea [Ps 77:20]—I would not fear",
+    "the storming waves."
+   ]
+  },
+  {
+   "b": 69,
+   "kind": "verse",
+   "en": [
+    "And when this drunkard drinks",
+    "wines purer than sapphires [Lam 4:7]—"
+   ]
+  },
+  {
+   "b": 70,
+   "kind": "verse",
+   "en": [
+    "he does not anoint his feet, saying ⚠1",
+    "that it is forbidden by the words of the scribes,"
+   ]
+  },
+  {
+   "b": 71,
+   "kind": "verse",
+   "en": [
+    "and to distinguish between light and darkness [Gen 1:18],",
+    "between clear wine and lees."
+   ]
+  },
+  {
+   "b": 72,
+   "kind": "verse",
+   "en": [
+    "Whoever has not seen with his own eyes the time",
+    "when these accidents befall him,"
+   ]
+  },
+  {
+   "b": 73,
+   "kind": "verse",
+   "en": [
+    "when the cloud of smoke begins to rise [Judg 20:40],",
+    "and when the vapors go up,"
+   ]
+  },
+  {
+   "b": 74,
+   "kind": "verse",
+   "en": [
+    "when he raves inside the house [1 Sam 18:10],",
+    "when he claps hands with the children of strangers [Isa 2:6],"
+   ]
+  },
+  {
+   "b": 75,
+   "kind": "verse",
+   "en": [
+    "when he sets his mind to propound riddles [Judg 14:12],",
+    "and to expound hidden secrets,"
+   ]
+  },
+  {
+   "b": 76,
+   "kind": "verse",
+   "en": [
+    "when concealed blemishes",
+    "are mentioned by his mouth,"
+   ]
+  },
+  {
+   "b": 77,
+   "kind": "verse",
+   "en": [
+    "when he uncovers the secrets of her who bore him",
+    "and when he uncovers the secrets of parents,"
+   ]
+  },
+  {
+   "b": 78,
+   "kind": "verse",
+   "en": [
+    "when children and mockers",
+    "surround him like bees [Ps 118:12],"
+   ]
+  },
+  {
+   "b": 79,
+   "kind": "verse",
+   "en": [
+    "when he becomes stammering in his tongue [Isa 32:4]",
+    "and when his heart is the heart of the rash [Isa 32:4],"
+   ]
+  },
+  {
+   "b": 80,
+   "kind": "verse",
+   "en": [
+    "when he walks through terrors on the way- [Eccl 12:5]",
+    "side, when he falls into nets [Ps 141:10],"
+   ]
+  },
+  {
+   "b": 81,
+   "kind": "verse",
+   "en": [
+    "when they carry him upon the shoulder [Isa 46:7],",
+    "like a dead man borne to the graves [Job 21:32],"
+   ]
+  },
+  {
+   "b": 82,
+   "kind": "verse",
+   "en": [
+    "when his wives wash his weapon and his privy parts",
+    "with cold water,"
+   ]
+  },
+  {
+   "b": 83,
+   "kind": "verse",
+   "en": [
+    "when he lies on the ground upon his neck,",
+    "in the likeness of the dead and the pierced—"
+   ]
+  },
+  {
+   "b": 84,
+   "kind": "verse",
+   "en": [
+    "has never seen joy in his days [b. Sukkah 51b],",
+    "nor taken instruction from him."
+   ]
+  },
+  {
+   "b": 85,
+   "kind": "verse",
+   "en": [
+    "The scoffer has forgotten that wine is a mocker [Prov 20:1],",
+    "he has cast off the thought that all its watchmen are blind [Isa 56:10],"
+   ]
+  },
+  {
+   "b": 86,
+   "kind": "verse",
+   "en": [
+    "all who reel through it are not wise [Prov 20:1],",
+    "those who turn aside from it—they are the mighty ones!"
+   ]
+  },
+  {
+   "b": 87,
+   "kind": "verse",
+   "en": [
+    "I marvel at those who see the accidents of",
+    "drunkenness among the children of the Hebrews:"
+   ]
+  },
+  {
+   "b": 88,
+   "kind": "verse",
+   "en": [
+    "how do they not become, upon seeing",
+    "its accidents, abstainers and Nazirites,"
+   ]
+  },
+  {
+   "b": 89,
+   "kind": "verse",
+   "en": [
+    "or how do they not convert to the religion",
+    "of the nation of Ishmael or the Hagrites [Ps 83:7]?"
+   ]
+  },
+  {
+   "b": 90,
+   "kind": "verse",
+   "en": [
+    "Remember Noah, what happened to him,",
+    "when he planted a vineyard [Gen 9:20] like the brutish:"
+   ]
+  },
+  {
+   "b": 91,
+   "kind": "verse",
+   "en": [
+    "he drank and became drunk and uncovered himself [Gen 9:21],",
+    "he became like the beasts of the forests,"
+   ]
+  },
+  {
+   "b": 92,
+   "kind": "verse",
+   "en": [
+    "what Ham and Canaan did to him,",
+    "the enemies of God like the fat of lambs [Ps 37:20];"
+   ]
+  },
+  {
+   "b": 93,
+   "kind": "verse",
+   "en": [
+    "remember Lot going with Abram [Gen 13:5]",
+    "and his daughters in the clefts of the rocks [Isa 2:19],"
+   ]
+  },
+  {
+   "b": 94,
+   "kind": "verse",
+   "en": [
+    "when they made him drink wine [Gen 19:32], when from",
+    "him they bore bastards."
+   ]
+  },
+  {
+   "b": 95,
+   "kind": "verse",
+   "en": [
+    "Happy would he have been had he not drunk wine,",
+    "happy would he have been had he drunk the waters of Nimrim [Isa 15:6]!"
+   ]
+  },
+  {
+   "b": 96,
+   "kind": "verse",
+   "en": [
+    "Remember Jonadab the son of Rechab [Jer 35:6]",
+    "and his children's children, the choice ones;"
+   ]
+  },
+  {
+   "b": 97,
+   "kind": "verse",
+   "en": [
+    "remember Daniel, who ruled with God [Hos 12:1]",
+    "and in every vision was chief of the interpreters,"
+   ]
+  },
+  {
+   "b": 98,
+   "kind": "verse",
+   "en": [
+    "how great was their goodness [Ps 31:20] because they were careful,",
+    "how majestic, how glorious!"
+   ]
+  },
+  {
+   "b": 99,
+   "kind": "verse",
+   "en": [
+    "When I saw this—then I recognized",
+    "the upright works of the living God,"
+   ]
+  },
+  {
+   "b": 100,
+   "kind": "verse",
+   "en": [
+    "when He made, in His understanding,",
+    "seas and rivers out of water,"
+   ]
+  },
+  {
+   "b": 101,
+   "kind": "verse",
+   "en": [
+    "that the waters of cisterns, ditches, and canals [m. Bava Kamma 5:5]",
+    "were not made of the wine of Helbon [Ezek 27:18]!"
+   ]
+  },
+  {
+   "b": 102,
+   "kind": "prose",
+   "en": [
+    "When the Prince heard the forceful poem,",
+    "he rose from his place and ran toward me",
+    "and embraced me and kissed me [Gen 29:13],",
+    "and as the loincloth cleaves to the loins of a man, so he made me cleave to him [Jer 13:11],",
+    "and he said to me: You have seen well [Jer 1:12];",
+    "today you have done wondrous mighty deeds. And it came to pass, when the deputies and the princes heard",
+    "the precious poems,",
+    "they bowed down upon their knees [1 Kings 8:54],",
+    "knowing that their drink-offerings were falsehood [Jer 10:14]",
+    "and recognizing the worth of my rank above their own worth."
+   ]
+  },
+  {
+   "b": 103,
+   "kind": "prose",
+   "en": [
+    "And there were among the people men of understanding,",
+    "and in their envy of my rank they stood for a moment dismayed;",
+    "words moved away from them [Job 32:15].",
+    "Afterward they thought to muster their strength [Eccl 10:10]",
+    "and began to propound riddles and take up parables [Ezek 17:2],",
+    "and concerning wine they spokeockeries [Job 17:2],",
+    "vanity of vanities [Eccl 1:2];",
+    "and thinking that they could liken themselves to me in the matter of poetry,",
+    "without knowledge they were utterly cut off [Hos 4:6]."
+   ]
+  },
+  {
+   "b": 104,
+   "kind": "prose",
+   "en": [
+    "Then a spirit of jealousy clothed me [Num 5:14, 1 Chr 12:19],",
+    "and I wished to show a wonder and a sign [Deut 13:2] of my rank",
+    "and to let them hear wondrous things and words of prophecy."
+   ]
+  },
+  {
+   "b": 105,
+   "kind": "prose",
+   "en": [
+    "And I said to them: Since you have had your fill of that poem,",
+    "and to compose more poems you have wearied yourselves and wearied others,",
+    "I will satisfy today the hunger of your intellect, if you are willing and obedient [Isa 1:19],",
+    "and concerning wine I will propound riddles and words of parables,",
+    "and I will bring forth from the flinty rock [Deut 8:15] cold, strange, flowing waters [Jer 18:14]."
+   ]
+  },
+  {
+   "b": 106,
+   "kind": "prose",
+   "en": [
+    "And all the people answered together and said [Exod 19:8]: We have surely seen [Gen 26:28] that you alone bear the majesty [Zech 6:13] of poetry and eloquence in perfection;",
+    "speak you with us words of pleasantness,",
+    "and let no other speak with us, lest we die [Exod 20:16]!"
+   ]
+  },
+  {
+   "b": 107,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when I saw that the people were giving ear to my voice,",
+    "I said: Hear my words, you wise men [Job 34:2], and rulers!",
+    "Our fathers have told us [Ps 78:3] these many days and years",
+    "that there were in the city of Heshbon in former days",
+    "eighty elders.",
+    "They were wise men, skilled in wisdom,",
+    "and they built the sanctuary of wisdom like the high heavens [Ps 78:69];",
+    "they were masters of forceful and deep eloquence,",
+    "sweeter than honey and the drippings of the honeycomb [Ps 19:11].",
+    "And the day came [1 Sam 1:4], and behold, the day of Simhat Torah arrived,",
+    "and the eighty elders gathered in the house of the prince of their land for fellowship,",
+    "and there they sucked the breasts of the vine-branch.",
+    "And as they were making their hearts merry [Judg 19:22],",
+    "the spirit of eloquence lifted up a standard within them [Isa 59:19],",
+    "and they said one to another: Let us speak today concerning wine,",
+    "which reduces rulers to nothing [Isa 40:23],",
+    "and let each one of us say what is good and right in his eyes",
+    "concerning wine, a word fitly spoken [Prov 25:11].",
+    "And the elders consented to speak claros concerning wine [Isa 32:4],",
+    "to satisfy the souls in parched places [Isa 58:11]",
+    "and to renew for their prince a fullness of joys [Ps 16:11]. And the first approached and said: Wine says: Happy am I [Gen 30:13]!",
+    "For behold, Solomon, who thought to blot out my remembrance,",
+    "said in his book: I searched in my heart to cheer my flesh with wine [Eccl 2:3]. And the second approached and said: Wine says: In my childhood I am a darling child [Jer 31:20],",
+    "and in my youth—a work of sculpted figures [2 Chr 3:10],",
+    "and in my old age—above the seven firmaments. And the third approached and said: Wine says: Were it not that I am a son who disgraces a father [Mic 7:6],",
+    "for father Noah was pained through me,",
+    "I would boast that I begot Ammon and Moab. And the fourth approached and said: Wine says: There is no cause to wonder if one born of woman [Job 14:1],",
+    "a man of holy soul, vomits me out,",
+    "seeing that the fish vomited out Jonah onto the dry land [Jonah 2:11]. And the fifth approached and said: Wine says: When a man drinks me—I fortify myself in the height of his head,",
+    "and there I build a house or a court,",
+    "and he becomes in my hand like clay in the hand of the potter [Jer 18:6]. And the sixth approached and said: Wine says: I subdue those who drink me with my double bridle [Job 41:5],",
+    "and for my beauty they see me naked and I am not ashamed [Gen 2:25],",
+    "and therefore I do not ask for a garment to wear [Gen 28:20]. And the seventh approached and said: Wine says: I have reigned over the world since the days of Noah;",
+    "I give to the faint and to him who has no might [Isa 40:29] the opening of the prison [Isa 61:1],",
+    "and the older I grow, the more I add strength. And the eighth approached and said: Wine says: Open villages ceased in the world until I arose [Judg 5:7];",
+    "and though I was wrought in the lowest parts of the earth [Ps 139:15],",
+    "no man has wearied me without my taking vengeance upon him. And the ninth approached and said: Wine says: I have created the destroyer to ruin [Isa 54:16];",
+    "for a man who does not drink me—will mourn,",
+    "and he who drinks me—will be like one who lies on the top of a mast [Prov 23:34]. And the tenth approached and said: Wine says: I am wiser than Daniel [Ezek 28:3],",
+    "who did not wish to defile himself with me [Dan 1:8],",
+    "and to reveal every secret—I am a closer kinsman than he and a redeemer [Ruth 3:12]. And the eleventh approached and said: Wine says: I gather up the virgins",
+    "and deliver them into the hand of the lovers like a flock of ewes [Song 6:6],",
+    "and I make all hidden things revealed. And the twelfth approached and said: Wine says: I am the glory of young men [Prov 20:29],",
+    "and through me the wife of one's youth [Prov 5:18] grinds for another,",
+    "and others bow down upon her [Job 31:10]. And the thirteenth approached and said: Wine says: I am terrible and dreadful [Hab 1:7],",
+    "and I sweeten the wormwood of those who curse the day [Job 3:8],",
+    "and I am a ransom for the calamity of the day. ⚠2 And the fourteenth approached and said: Wine says: I have added wisdom and honor,",
+    "and as one gathers abandoned eggs, I have gathered all the earth [Isa 10:14],",
+    "and there has been no hidden thing that I have not uncovered. And the fifteenth approached and said: Wine says: I make the peoples drink a cup of reeling [Zech 12:2],",
+    "and without me the gazelles would not have bowed down to the master [1 Kings 19:18] ⚠3",
+    "and would not have said: Let his God be with him and let him go up [Ezra 1:3]! And the sixteenth approached and said: Wine says: I have girded myself with strength [Ps 93:1],",
+    "and when I dwell alone [Num 23:9]—my heart trusts and I am helped [Ps 28:7];",
+    "waters flowed over my head—I said: I am cut off [Lam 3:54]! And the seventeenth approached and said: Wine says: Blessed is the man who brought tidings of my birth [Jer 20:15];",
+    "by right I should be head and prince in the world,",
+    "for water destroyed all flesh [Gen 6:17]. And the eighteenth approached and said: Wine says: Behold, I swear by my pride [Amos 8:7]",
+    "that whoever makes water flow over my head—robs a soul [Prov 22:23],",
+    "and my blood will be upon his head [Josh 2:19] if I drown. And the nineteenth approached and said: Wine says: As for water, its way is in whirlwind and storm [Nah 1:3], and from fear of it men are terrified [Isa 44:8];",
+    "and the driving is like the driving of Jehu [2 Kings 9:20]—",
+    "by God, I hate it [b. Ketubbot 105a]!"
+   ]
+  },
+  {
+   "b": 108,
+   "kind": "prose",
+   "en": [
+    "And the twentieth approached and said: Wine says to water: Had God rained me down in those times",
+    "upon the men of the Flood, as He did you—I would not have put them to death;",
+    "I would have strengthened them, yea, I would have helped them [Isa 41:10]."
+   ]
+  },
+  {
+   "b": 109,
+   "kind": "prose",
+   "en": [
+    "And the twenty-first approached and said: Wine says: I make the tongue of the dumb sing for joy [Isa 35:6],",
+    "and if the dead should drink me—I would deliver them,",
+    "I would ransom them from the power of Sheol, I would redeem them from death [Hos 13:14]. And the twenty-second approached and said: Wine says: Though men tread me with their feet—this is my comfort [Ps 119:50],",
+    "that I will take my vengeance upon them:",
+    "I will trample peoples in my anger and tread them in my wrath [Isa 63:6]."
+   ]
+  },
+  {
+   "b": 110,
+   "kind": "prose",
+   "en": [
+    "And the twenty-third approached and said: Wine says: Though men run me naked into the pit,",
+    "I break the heads of sea-monsters [Ps 74:13];",
+    "the swift shall not flee away, nor shall the mighty man escape [Jer 46:6]. And the twenty-fourth approached and said: Wine says: It is of my precious excellence",
+    "that when men of might and dominion grow old,",
+    "they return to suck the breasts of the vine-branch. And the twenty-fifth approached and said: Wine says: Who would not tremble at the glitter of my spear [Hab 3:11]?",
+    "For since I came into being they bound me up until the time of my full vigor [Job 5:26],",
+    "yet my eye has not grown dim, nor has my natural force fled [Deut 34:7]. And the twenty-sixth approached and said: Wine says: If you shut up a man [Job 12:14] for a year in a prison house,",
+    "distress will come upon him and his soul will grow weary;",
+    "yet shut me up for two years—and I will do wonders [Exod 3:20]. And the twenty-seventh approached and said: Wine says: By my excellence I am a seal upon the hearts [Song 8:6];",
+    "princes bring me into their courts and into their castles [Gen 25:16],",
+    "and beautiful virgins into their chambers of imagery [Ezek 8:12]."
+   ]
+  },
+  {
+   "b": 111,
+   "kind": "prose",
+   "en": [
+    "And the twenty-eighth approached and said: Wine says: Those who make my word naught [Job 24:25]",
+    "and see that the fire-offering of the Lord asks for wine—",
+    "will they say that the table of the Lord is defiled [Mal 1:12]? And the twenty-ninth approached and said: Wine says: Infants and sucklings suck the breasts of the lady,",
+    "and there is no Tanna and no Amora",
+    "who does not suck the breasts of the vine-branch."
+   ]
+  },
+  {
+   "b": 112,
+   "kind": "prose",
+   "en": [
+    "And the thirtieth approached and said: Wine says: I see lovers seeking occasions [Judg 14:4] against their beloveds,",
+    "and laying snares for him who reproves in the gate [Isa 29:21],",
+    "yet they seek me day by day [Isa 58:2]."
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "לא יסך את רגליו",
+   "note": "Plays on two senses of יָסֵךְ: 'anoint' (סו\"ך, forbidden by rabbinic decree on fast days) and the biblical idiom מֵסִיךְ אֶת רַגְלָיו, 'covering one's feet', a euphemism for relieving oneself [Judg 3:24, 1 Sam 24:4]."
+  },
+  "2": {
+   "he": "פדיום לפיד יום",
+   "note": "Wordplay between פִּדְיוֹם ('ransom') and פִּיד יוֹם ('calamity of the day')."
+  },
+  "3": {
+   "he": "לבעל",
+   "note": "Pun on בַּעַל: the god Baal [1 Kings 19:18] and 'husband' or 'master/lover'."
+  }
+ }
+}

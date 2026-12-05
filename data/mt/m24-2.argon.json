@@ -1,0 +1,323 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 69.4,
+ "cost": 0.14502,
+ "usage": {
+  "prompt_tokens": 9890,
+  "completion_tokens": 5273,
+  "total_tokens": 15163,
+  "cost": 0.14502,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.14502,
+   "upstream_inference_prompt_cost": 0.03956,
+   "upstream_inference_completions_cost": 0.10546
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  10,
+  17
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 10,
+   "kind": "prose",
+   "en": [
+    "Who is able to straighten what the days have made crooked [Eccl 7:13]?",
+    "Who is he that will divide the spoil [Isa 53:12] when Time marches in terrors [Job 20:25]?",
+    "Awake, O shining one, son of the dawn [Isa 14:12]! For I know that you can do all things [Job 42:2];",
+    "why should you become food for the arrows of worries?",
+    "How much have you spoken against Time—and now it has terrified you!",
+    "You who rode upon it all your life long [Gen 48:15]",
+    "and ascended upon the heights of its clouds [Isa 14:14]—and now it has set you up as a target for its arrows [Lam 3:12]!",
+    "Gird up now your loins like a man [Job 38:3],",
+    "O king against whom there is no rising up [Prov 30:31]! ⚠1",
+    "For who will rise up for us [Ps 94:16] against Time, if you do not rise up?",
+    "My father! What will all existence do?",
+    "It will not be able to rise [Isa 24:20]!",
+    "Awake, O captain of the host of gazelles,",
+    "to revive the spirit of the lowly, and to revive the heart of the contrite [Isa 57:15]!",
+    "Stretch out your hand with the javelin [Josh 8:18] of your pleasantness,",
+    "and after you the gazelles among your peoples [Judg 5:14]!",
+    "Disguise yourself and put on garments [1 Sam 28:8] of endurance;",
+    "awake, my glory; awake, O harp [Ps 57:9]!",
+    "And go out as at other times [Judg 16:20], O star who stepped forth out of Jacob [Num 24:17],",
+    "O anointed covering cherub; and you walked among stones of fire [Ezek 28:14]!",
+    "Why should you be like a man astonished [Jer 14:9]?",
+    "Have the stars of your intellect withdrawn their shining [Joel 2:10]?",
+    "And how will the sun shine for us when it goes forth [Judg 5:31],",
+    "if we do not see your light opposite the brightness of its splendor?",
+    "Will the mandrakes give forth fragrance [Song 7:14] for us,",
+    "or will the moon shine for us,",
+    "if your brightness is not shining opposite us?",
+    "Will the stars shine from their courses [Judg 5:20],",
+    "if the kneading-troughs of your brightness are not bound up in their garments [Exod 12:34]? ⚠2",
+    "And now, behold, we are by the sea of hardships—who will split it?",
+    "Behold, the young lion of worries is roaring toward us [Judg 14:5]—who will tear it in pieces [Judg 14:6]?",
+    "Behold, the waters of sorrow are trickling [Ezek 47:2];",
+    "behold, the eyes of desire are weeping—",
+    "who will draw up their drops [Job 36:27]?",
+    "Behold, the sacks of understanding are full—who will untie their bundles of silver [Gen 42:35]?",
+    "Behold, the hosts of gazelles are faint with hunger [Lam 2:19]—who will put food to their mouth?",
+    "What will the men of your peace [Jer 20:10] do,",
+    "who suck the breast of your consolations [Isa 66:11],",
+    "who delight in your righteousness [Ps 35:27] and drink your waters,",
+    "if you do not scatter the overflows of your anger [Job 40:11] and the cloud of your indignation?",
+    "And what will those who desire do according to their nations [Gen 10:5], ⚠3",
+    "whose life is in the light of the countenance of your intellect [Prov 16:15],",
+    "and all whose cravings are for the honeycomb of your words [Prov 16:24],",
+    "if you withhold your manna from their mouth [Neh 9:20]?",
+    "Cast forth the lightning [Ps 144:6] of your intellect and gladden the souls you have afflicted [Ps 90:15],",
+    "and make your face shine upon them [Num 6:25] and turn to them [Lev 26:9],",
+    "until the people pass over whom you have acquired [Exod 15:16]!",
+    "O servant of the Lord [Deut 34:5]! Let not the times terrify you,",
+    "and let not sorrows make you afraid,",
+    "lest those who murmur learn [Deut 20:18] from you.",
+    "Behold, you have instructed many [Job 4:3],",
+    "and to the bitter of soul [1 Sam 1:10] you have heralded salvations [Isa 52:7]—",
+    "will you not do as you have spoken [Gen 21:1]?",
+    "Yesterday you would strengthen weak hands [Job 4:3] and an embittered heart [Ps 73:21],",
+    "and you would make firm tottering knees [Job 4:4].",
+    "Why is it that you are dismayed at Time and at its happenings?",
+    "Upon whom should Time load the weight of its hardships,",
+    "if not upon him who is known for his mighty deeds?",
+    "Does a man load his heavy vessels",
+    "except upon the finest camels?",
+    "Can a bow of bronze be bent [Ps 18:35]",
+    "by a man of weak spirit?",
+    "And I know that the secrets of Time and its happenings have been revealed to you,",
+    "and you have entered into the treasuries [Job 38:22] of its troubles",
+    "and into the chambers of its terrors,",
+    "and you have seen the continual dripping [Prov 27:15] of its bothers",
+    "that comes down upon the collar of its garments [Ps 133:2]. ⚠4",
+    "Have you not prepared the provision of endurance for a time of trouble [Job 38:23] and turmoil,",
+    "and the bread of consolations [Jer 16:7] for such a time as this [Esth 4:14]?",
+    "Are the happenings of Time hidden from you,",
+    "that you tremble if the manna ceases [Josh 5:12]?",
+    "This is the way of Time and this is its custom,",
+    "and the covenant of the days—thus is its expectation.",
+    "My father, see, yes, see [1 Sam 24:12]! Is it the virtue of the wise",
+    "to rejoice in the light of the countenance of the days,",
+    "and to be anxious when it marches in terrors [Job 20:25]?",
+    "Not so, my father [Gen 48:18]! For the virtue of the wise man is to light up the dark Time,",
+    "and to renew brightness in the thick darkness,",
+    "and to be Abraham in the days of Amraphel [Gen 14:1],",
+    "and in the days of the watchtower—a stronghold [Isa 32:14]; ⚠5",
+    "exalt that which is low, and abase that which is high [Ezek 21:31]!",
+    "And I know that my words cannot raise up him who stumbles [Job 4:4],",
+    "much less a chief, an officer, or a ruler [Prov 6:7],",
+    "forasmuch as your iron crushes and shatters all things [Dan 2:40].",
+    "For the elephant—none can raise him up except the elephants;",
+    "and the giant—none can raise him up except the Nephilim;",
+    "and so the noble man—none can raise him up except the noble;",
+    "and the man of understanding—none can comfort him except the eminent.",
+    "Indeed I have cleared the highway [Isa 62:10]",
+    "before those of great rank",
+    "and the heads of praise,",
+    "through whom hope will grow strong,",
+    "and through the thoughts of whose counsel desire and longing will be fulfilled.",
+    "By the life of the covenant! The lives of those who desire have not been pleasant,",
+    "nor have the souls cleaving to you been at ease,",
+    "from the day Time stretched out its hand against those at peace with you [Ps 55:21]; ⚠6",
+    "and this bitter herb that we eat [m. Pesahim 10:5] is on your account,",
+    "because the days have embittered [Exod 1:14] your taste [m. Pesahim 10:5]",
+    "and their rains have extinguished the wood of the arrangement of your desire,",
+    "by changing the state of the wife of your bosom [Deut 13:7], ⚠7",
+    "O prince's daughter [Song 7:2], lady of praises,",
+    "known for the perfection of virtues and deeds—",
+    "she has borne our sicknesses and carried our pains [Isa 53:4]!",
+    "Or perhaps Time desired to show us thus",
+    "in order to humble us",
+    "and in order to test us [Deut 8:2],",
+    "to do us good in our latter end [Deut 8:16],",
+    "so that we might recognize your rank, O Prince, and your pleasantness,",
+    "when the Lord restores your fortunes and has compassion on you [Deut 30:3];",
+    "just as we do not recognize the virtue of the sun except when the clouds cover it,",
+    "and the sweetness of peace—only when the times overturn.",
+    "Be pleased now, O gazelle of gazelles, preeminent among ten thousand [Song 5:10],",
+    "and take now my offering [Gen 33:11] and uphold it with a generous spirit [Ps 51:14],",
+    "and give it a hand [2 Kings 10:15] and bring it up into the chariot [1 Kings 20:33];",
+    "and if there is not in its mouth all that is in its heart,",
+    "its interior is inlaid with love [Song 3:10].",
+    "And may the Merciful One bring forth your righteousness as the light [Ps 37:6],",
+    "and may you obtain from Him [Prov 8:35] the favor of your desire,",
+    "to restore the fortunes of the wife of your bosom [Deut 13:7];",
+    "and though your beginning was small, yet your latter end will greatly increase [Job 8:7], and He will make whole the habitation of your righteousness [Job 8:6]."
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: How pleasant",
+    "is this consolation,",
+    "and how greatly you have excelled in speaking with wisdom!",
+    "And now, tell me, please, whether you spoke concerning the pleasant lady",
+    "when the Lord restored her fortunes and had compassion on her [Deut 30:3]."
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life, O Prince! I spoke,",
+    "and I was the first who brought the good news to the husband of her bosom [Deut 28:56],",
+    "with sweet words through which I became precious in his eyes [1 Sam 26:21]."
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: O that my request before you might be granted, to make known to me the epistle of good news,",
+    "that it may go well with me on its account [Gen 12:13]!",
+    "Then my tongue spoke to my palate,",
+    "and I said to the Prince my king: This is the epistle",
+    "which I sent to the man of joy:"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "prose",
+   "en": [
+    "Awake, my glory [Ps 57:9]! For behold, the winter is past, and the rain is over and gone [Song 2:11],",
+    "and Time has returned that which was robbed, which it had robbed [Lev 5:23].",
+    "I heard the words and I did not believe them, for the abundance of my sorrows,",
+    "until I came and my eyes saw [1 Kings 10:7]",
+    "the pleasant and glorious lady [Ps 45:14],",
+    "the treasure of all delight,",
+    "the perfection of beauty, the joy of the whole earth [Lam 2:15], the flower of the gazelles,",
+    "and the blossom of the joyous and fair ones!",
+    "Your hind, O gazelle, passes before me in a dance,",
+    "sending you blessings like the sand;",
+    "and whenever she passes [2 Kings 4:8], she stirs up loves [Song 2:7]",
+    "and draws hearts after her",
+    "and hurls flames into them,",
+    "until they say among the peoples: Peace to the queen of heaven [Jer 7:18], peace!",
+    "And the former days shall fall void [Num 6:12], for what has passed is a dream.",
+    "And in truth, she is not worthy",
+    "except for the young hart [Song 2:9]",
+    "and the captain of the host of the armies;",
+    "for she is the queen of the gazelles",
+    "and the glory of the lionesses.",
+    "And were it not that you are the greatest man among the Anakim [Josh 14:15],",
+    "and in you both the near and the far [Isa 57:19] glory,",
+    "those who desire her would not have left her to you!",
+    "Blessed be the storm, after it has guided us to our desired haven [Ps 107:30]",
+    "and has not made our arrow miss!",
+    "By the life of the covenant! Were it not that Time made you taste the venom of its cobras [Job 20:14],",
+    "you would not have recognized its nectar and its honeycomb [Song 5:1] and its cinnamon [Song 4:14].",
+    "Let my beloved come into his garden",
+    "and eat its precious fruits [Song 4:16] which have sprouted for your name;",
+    "for who can eat or who can enjoy apart from you [Eccl 2:25]?",
+    "My father! Do you marvel that the days have wronged you,",
+    "and do you not marvel how they wrong the sun in the heights,",
+    "so that it turns, after its brightness was shining, dark,",
+    "and after its being revealed, hidden and retiring into its chamber?",
+    "And they rob from the moon its splendor",
+    "and the honor of the majesty of its greatness [Esth 1:4]!",
+    "And just as the shining bodies return after their eclipse,",
+    "and hearts rejoice when they return to their former state [Ezek 16:55],",
+    "so did hearts rejoice at the return of your hind, and they wrapped her as in a robe [Isa 59:17] of honor and lengthened the hems of praise,",
+    "and they rejoice in her as they rejoice when they divide the spoil [Isa 9:2].",
+    "And because I know my rank in your eyes from your rank in my eyes, and I know that you will believe the words of the trusted one of your house [Num 12:7]",
+    "who turns to your bidding [1 Sam 22:14],",
+    "I have come to you with a joyous soul to bring you good news: for I have seen your pleasant delight",
+    "crowned with all intellect and wisdom,",
+    "and I gave praise to Him who has wondrously shown His kindness [Ps 31:22] to her.",
+    "And therefore, O sweet and compassionate beloved,",
+    "stand with a trusting and faithful heart,",
+    "for she has returned to her former state [Ezek 16:55],",
+    "to her beauty and to her pleasantness!",
+    "And may He whose hand is not too short to save [Isa 59:1], save you,",
+    "and multiply your seed as the sand [Gen 22:17],",
+    "and extend to you His peace like a river,",
+    "and like an overflowing stream His glory [Isa 66:12] and His pleasantness,",
+    "according to the desire of Menahem, who restores my soul [Ps 23:3] with the sweetness of his speech, ⚠8",
+    "and the desire of your servant, Immanuel son of the honorable Rabbi Solomon, may the memory of the righteous be for a blessing [Prov 10:7]!"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: In truth, the man and the woman were the delight of your heart,",
+    "inasmuch as you composed a new song [Ps 33:3] about them!"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "prose",
+   "en": [
+    "And I answered and said: By your life! Both of them were the delight of my heart,",
+    "for the man is the western lamp [b. Menahot 86b],",
+    "and the woman was the flower of the gazelles of old [Gen 6:4],",
+    "and both of them surpassed all the people of their generation in their intellect.",
+    "And if you had heard the happenings that befell me [Gen 42:29]",
+    "and the evils that found me [Deut 31:17]",
+    "when my desire enticed me to see the face of their splendor,",
+    "and had seen then my eyes flowing with their tears [Jer 9:17],",
+    "and had seen the sweet song and its pleasant words",
+    "which I sent to them after some days,",
+    "then you would say that I fell sick with their love, a grievous sickness of desire,",
+    "and its end is unto destruction [Num 24:20]."
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "prose",
+   "en": [
+    "And the Prince said: By your life, I will not depart from here [Judg 6:18]",
+    "until I behold the song with my own eyes!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "מלך אל קום",
+   "note": "In Prov 30:31, a king with his army (alkum) whom none can withstand; here also read as two words: O king, do not fail to rise!"
+  },
+  "2": {
+   "he": "משארות זהרך",
+   "note": "Punning on מִשְׁאֲרֹתָם (their kneading-troughs, Exod 12:34) and שְׁאֵרִית (remnants): if the remnants of your brightness are not bound up in their garments."
+  },
+  "3": {
+   "he": "לגוייהם",
+   "note": "Literally 'according to their nations' (Gen 10:5), or from גְּוִיָּה: 'as to their bodies'."
+  },
+  "4": {
+   "he": "על פי מדותיו",
+   "note": "Literally 'upon the collar of his garments' (Ps 133:2), used here in the sense of 'according to its measures / nature'."
+  },
+  "5": {
+   "he": "ובימי בחן עפל",
+   "note": "In Isa 32:14 עֹפֶל וָבַחַן are 'stronghold and watchtower'; here בַחַן is used as 'trial, testing': in days of testing, a stronghold."
+  },
+  "6": {
+   "he": "בשלומך",
+   "note": "Literally 'in your peace / well-being', or as in Ps 55:21 'against those at peace with you'."
+  },
+  "7": {
+   "he": "בשנותם טעם",
+   "note": "Idiom from Ps 34:1 ('when he changed his demeanor / feigned madness'), here meaning 'by impairing the health / state of'."
+  },
+  "8": {
+   "he": "כנפש מנחם",
+   "note": "Either a proper name (Menahem) or 'according to the soul of a comforter'."
+  }
+ }
+}

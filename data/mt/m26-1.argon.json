@@ -1,0 +1,574 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 90.0,
+ "cost": 0.182028,
+ "usage": {
+  "prompt_tokens": 11387,
+  "completion_tokens": 6824,
+  "total_tokens": 18211,
+  "cost": 0.182028,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.182028,
+   "upstream_inference_prompt_cost": 0.045548,
+   "upstream_inference_completions_cost": 0.13648
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  1,
+  40
+ ],
+ "title_en": "The Twenty-Sixth Maḥberet: The Maḥberet of the Old Women",
+ "short_en": "Immanuel and the Prince meet old women whom they loved in their youth.",
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 1,
+   "kind": "prose",
+   "en": [
+    "Said Immanuel the author: I went out with the Prince in the days of old age",
+    "to see whether the vine had budded, whether the pomegranates were in bloom [Song 6:11].",
+    "And as we went out through the gate to the city [Job 29:7], speaking of the events that befall",
+    "and finding grievances against Time [Num 14:34],",
+    "because it casts down ten thousands",
+    "and lifts up its steps to bring ruin [Ps 74:3],",
+    "we looked, and behold, a company of old women coming,",
+    "weary and exhausted,",
+    "in worn-out and patched garments [Josh 9:5],",
+    "limping and cast far off [Mic 4:7];",
+    "old age had turned them into dung-heaps [2 Kings 10:27].",
+    "And when we saw them from afar, we were dismayed at the sight [Isa 21:3];",
+    "and when they drew near to us, we recognized that they were the wives of captains of hosts,",
+    "who in their youth had been borne upon the wings of the eagles of Time [Exod 19:4],",
+    "fair of form and well-favored [Gen 41:2],",
+    "and in the firmament of beauty Time had set thrones for them.",
+    "In days gone by, our soul's desire was for their name and their remembrance [Isa 26:8];",
+    "we bound them as crowns upon our heads [Job 31:36];",
+    "they were our moons and our suns,",
+    "who put ornaments of gold upon our apparel [2 Sam 1:24],",
+    "keeping our brotherhood",
+    "and sick with love for us [Song 2:5];",
+    "and upon the willows in their midst we hung our harps [Ps 137:2].",
+    "We greeted them in peace with a faint lip,",
+    "and they answered with bowed head and with an angry soul;",
+    "and when they saw that we were appalled at their desolation,",
+    "they sighed a sigh from their hearts",
+    "and said to us: Yesterday, when we dwelt in a covenant of love,",
+    "and you hearkened to our commandments and to your commandments we hearkened,",
+    "you did not think and we did not think",
+    "that old age would bring us back as we have come back.",
+    "And if as for us, our flesh has grown lean of fatness [Ps 109:24] and we go about in mourning [Mal 3:14],",
+    "you too have grown old and gray [1 Sam 12:2], and old age has turned your shoulder backward,",
+    "and upon your backs it has plowed and made long its furrow [Ps 129:3],",
+    "and has drawn out after you the sword [Lev 26:33] and the glittering spear [Hab 3:11].",
+    "And the Prince said: We have enough [Gen 33:9]! ⚠1",
+    "For your company is not pleasing to us,",
+    "because the river of friendship has dried up,",
+    "and the pool of desire has become a mirage [Isa 35:7];",
+    "if you go to the east, we go to the west.",
+    "When the ladies heard this, they commended us to God,",
+    "while we marveled at their old age and their decay,",
+    "and for fear lest we reach the same state, we trembled and were afraid [Isa 44:8]."
+   ]
+  },
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "And it came to pass, when they had gone from us, that we remembered their beauty and their splendor in their youth,",
+    "and how we had rejoiced with them",
+    "in their encampments and in their courts [Gen 25:16];",
+    "and we saw that old age had laid them waste,",
+    "and its hand was against them to confound them",
+    "from the midst of the camp until they were consumed [Deut 2:15],",
+    "and their skin shriveled upon their bones [Lam 4:8];",
+    "we trembled and feared and were afraid,",
+    "and we knew that as it happened to them, so it would happen to us [Eccl 2:15]."
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "prose",
+   "en": [
+    "And the Prince said to me: Speak now, father of counsel,",
+    "and chief father [m. Kelim 1:1] of songs and of eloquence,",
+    "will you not raise aJohnny-piercing lamentation",
+    "over this counsel that is counseled [Isa 14:26],",
+    "which old age has counseled",
+    "to profane the pride of all glory [Isa 23:9],",
+    "in giving the sons of desire as fugitives and its daughters into captivity [Num 21:29]?",
+    "And now, gird up your loins [2 Kings 4:29]",
+    "and set your face to fight with old age,",
+    "and terrify it and all its multitude [Ezek 32:12],",
+    "and make it a target for the arrows of your parables, and make ready your bowstrings against its face [Ps 21:13]."
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "prose",
+   "en": [
+    "And I said to the Prince: Here I am!",
+    "And incline me to whatever you desire!",
+    "And I lamented over old age at the command of the Prince, and I said: How has old age in its anger beclouded the gazelles [Lam 2:1]!",
+    "It has cast down from heaven to earth the splendor of [Lam 2:1] the lionesses,",
+    "and has not remembered in the day of its anger [Lam 2:1] the beauty of the doves of the valleys [Ezek 7:16],",
+    "and has led them away like captives.",
+    "Old age has swallowed up and has not pitied [Lam 2:2];",
+    "it has shamed the beauty of the gazelles, it has withered [Isa 33:9];",
+    "like a flower it came forth and was cut down [Job 14:2].",
+    "What shall we say and how shall we clear ourselves [Gen 44:16], seeing that the beloved does",
+    "have become oppressed by the hand of Time,",
+    "and those who walked with outstretched necks and wanton eyes [Isa 3:16]",
+    "are accounted as a drop from a bucket and as the small dust of the balance [Isa 40:15]?",
+    "And the joyous daughters,",
+    "who were the glory of all lands [Ezek 20:6],",
+    "have become like shattered chalkstones [Isa 27:9]; their visage is blacker than coal, they are not recognized in the streets [Lam 4:8];",
+    "and the lovely faces have become",
+    "withered, thin, and blasted [Gen 41:23];",
+    "Time hunts them to overthrow them [Ps 140:12],",
+    "some to everlasting abhorrence and some to reproaches [Dan 12:2],",
+    "and some at the Dung Gate [Neh 2:13].",
+    "For old age stretched forth its hand through the hole [Song 5:4]",
+    "and turned the doves of the valleys backward;",
+    "and the hail of the teeth has grown blacker than coal [Lam 4:8],",
+    "and the wanton eyes [Isa 3:16] have grown dim,",
+    "and the locks of the head like purple [Song 7:6] are swept away, consumed by terrors [Ps 73:19];",
+    "and the lips of lilies wail a wailing of lamentation [Mic 2:4],",
+    "for their honey is turned to wormwood;",
+    "and the pleasant breasts [Isa 32:12] have bowed their heads to the ground [Lam 2:10];",
+    "and the nose like the tower of Lebanon [Song 7:5] snorts and smokes,",
+    "and its smoke goes up like the smoke of a furnace [Exod 19:18];",
+    "and she who in days gone by [Eccl 2:16] was fit for royalty [Ezek 16:13]",
+    "and stood upon Mount Gerizim to bless [Deut 27:12]—",
+    "great tumults are within her [Amos 3:9].",
+    "Who would have believed [Isa 53:1] that we would see the gazelles as we see them,",
+    "and that the hatred with which we hate them would be greater",
+    "than the love with which we loved them [2 Sam 13:15] and sought them,",
+    "and set them as a seal upon our heart and as a seal upon our arm [Song 8:6],",
+    "and bound them as a necklace upon our necks?",
+    "We did not believe that old age would subdue desire,",
+    "and that desire would strip off the robe of splendor and put on sackcloth,",
+    "and lift up its hand on that day, saying: I will not be a healer [Isa 3:7],",
+    "and that the river of friendship would be parched and dry up [Isa 19:5].",
+    "Who would have believed that the gazelles, whose excellency mounted up to the heavens [Job 20:6]",
+    "and who set their throne above the stars of God [Isa 14:13]—",
+    "so that the lover said: This is God's camp! when he saw them [Gen 32:3]—",
+    "old age would find them as it has found them,",
+    "and would no longer change their prison garments [2 Kings 25:29]?",
+    "Who would have believed that the head like Carmel [Song 7:6],",
+    "which gave life to the bitter in soul and light to the sufferer [Job 3:20],",
+    "would wither like reed and rush [Isa 19:6],",
+    "and that in place of the neck like an ivory tower [Song 7:5],",
+    "which was fat and sleek [Isa 30:23],",
+    "and the belly like a heap of ivory [Song 5:14],",
+    "we would see the thunderings and the lightnings and the mountain smoking [Exod 20:18]?",
+    "And the very fair daughters [Jer 46:20], who were like corner-pillars of a palace [Ps 144:12],",
+    "whose majesty no man could recount,",
+    "have crossed the brook [2 Sam 17:20] of old age;",
+    "gray hair has become their possession [Gen 23:18];",
+    "and Time has changed their sense into folly,",
+    "and their knowledge into madness,",
+    "and their glory into baseness,",
+    "and their generosity into stinginess and churlishness,",
+    "and their breaking is like the breaking of a potter's vessel [Isa 30:14],",
+    "and it has turned their joy into mourning [Lam 5:15].",
+    "Who would have believed that faithful desire would become a widower,",
+    "and that the ladies, the work of a master's hands [Song 7:2],",
+    "by whose name lovers blessed themselves—",
+    "Time would exalt itself against them [Exod 9:17] and silence them [Jer 8:14],",
+    "and put the leprosy of Naaman [2 Kings 5:27] upon their pleasantness,",
+    "changing their taste [Ps 34:1],",
+    "so that the children of Israel had manna no more [Josh 5:12]?",
+    "Who would have believed that the does, whom when the ear heard, it called them happy [Job 29:11],",
+    "and whom every lover glorified",
+    "and bound for a sign upon his hands and for a memorial between his eyes [Exod 13:9, 13:16]—",
+    "old age would pour them out by the hands of death,",
+    "visiting and utterly destroying [Jer 50:21]?",
+    "Who would have believed that the does, whom we desired in the days of youth,",
+    "going after them, weeping as we went, as far as Bahurim [2 Sam 3:16], ⚠2",
+    "as one hunts a partridge in the mountains [1 Sam 26:20],",
+    "in the dens of lions and in the mountains of leopards [Song 4:8]—",
+    "our eyes would turn blind from seeing them,",
+    "and the does with whose love we were intoxicated [Prov 5:19],",
+    "we would flee today from their presence?",
+    "Woe for the stature like a palm tree [Song 7:8],",
+    "with whom the Almighty has dealt very bitterly [Ruth 1:20]! ⚠3",
+    "How has their taste not remained in them, and their scent is changed [Jer 48:11],",
+    "and their skin is black like an oven [Lam 5:10],",
+    "and their flesh bristles [Job 4:15, Ps 119:120]!",
+    "Would that we had never known them,",
+    "since we have seen them in such an evil plight!",
+    "Alas, terrifying old age,",
+    "who separates lovers and beloveds,",
+    "and brings down the mighty inhabitants [Isa 10:13],",
+    "so that in the day of your anger there was neither fugitive nor survivor [Lam 2:22]!",
+    "How greatly have you oppressed us and crushed us [1 Sam 12:4],",
+    "and filled us with bitterness [Job 9:18],",
+    "in that you have made us hear such things [Song 5:9]!",
+    "Is it a small thing that you have taken the gazelles, the delight of our eyes [Ezek 24:16],",
+    "in whom we rejoiced in the days of our youth,",
+    "that you also take from our desire",
+    "the gazelles, the crown of our time,",
+    "and have made our scent odious in their eyes [Exod 5:21] and their scent in our eyes,",
+    "until even if a wolf of the steppes should ravage them [Jer 5:6]",
+    "and bring them down like lambs to the slaughter [Jer 51:40],",
+    "we would not ransom them from the power of Sheol [Hos 13:14]?",
+    "For from the day that you crowned us with the crown of glory of gray hair [Prov 16:31], the oppressor desire has ceased, the golden city has ceased [Isa 14:4];",
+    "and in place of desire and love,",
+    "great is the forsaking in the midst of the land [Isa 6:12],",
+    "and enmity has sprung up between us and the gazelles,",
+    "until even if Tamar the sister of Absalom [2 Sam 13:1] should cry out from her pain,",
+    "we would not deliver her soul from the power of the flame [Isa 47:14];",
+    "and if Esther were in our time,",
+    "and I were Mordecai, I would hide myself from seeing her;",
+    "and out of my hatred for the cows of Bashan [Amos 4:1],",
+    "if I were Jarha, I would not take for myself the daughter of Sheshan [1 Chr 2:34-35]. ⚠4",
+    "How greatly have you sinned, cruel old age,",
+    "in that you have made desire estranged from us!",
+    "And if you did not take us forth from evil to evil [Jer 9:2],",
+    "we would not fear the absence of desire and the arrows of gray hair,",
+    "and we would bless you in our going out and in our coming in,",
+    "and we would say: He shall surely come with ringing cry, bearing the sheaves [Ps 126:6] of gray hair, our prince—",
+    "you are a prince of God among us [Gen 23:6]!",
+    "Yet truly our heart trembles and turns about [Ruth 3:8],",
+    "because the arrows of gray hair are a sign and a portent",
+    "that soon you will lay us in the dust of death [Ps 22:16],",
+    "and there you will make our bridal canopy,",
+    "and my outcasts shall dwell with you [Isa 16:4].",
+    "And were it not for this, we would have said: Long live [1 Sam 25:6]!",
+    "But my roaring [Job 3:24] and the bitterness of my complaint [Job 23:2]",
+    "are because I know death and the house appointed for all living [Job 30:23]."
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "prose",
+   "en": [
+    "And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "verse",
+   "en": [
+    "Woe, because the cows of Bashan [Amos 4:1]",
+    "have bowed their heads to the ground [Lam 2:10]!"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "verse",
+   "en": [
+    "We rejoiced in them in our youth—",
+    "today we eat the old, long-stored [Lev 26:10]."
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "verse",
+   "en": [
+    "How has the head like Carmel [Song 7:6] grown languid [Isa 16:8];",
+    "the locks of the head [Song 7:6]—only a fifth of them remain!"
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "The eyes of the doves of the valleys [Ezek 7:16]",
+    "rain down today their late rain."
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "verse",
+   "en": [
+    "Where is the nose through which I breathed myrrh—",
+    "for the soot of the furnace [Exod 9:8] goes up from it?"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "verse",
+   "en": [
+    "Woe for the hail of the teeth,",
+    "how it has turned to become Cushan [Hab 3:7]!"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "Where is the neck like an ivory tower [Song 7:5],",
+    "and the lip of scarlet [Song 4:3], the lily flower?"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "Where are the bracelets and the veils [Isa 3:19],",
+    "where is their jasper, where is their beryl [Exod 28:20]?"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "Where is their jewelry [Hos 2:15], where are the rings",
+    "of the nose [Isa 3:21], where are their precious garments [Ezek 27:20]?"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "Where are the desired does,",
+    "where is the garden, where is their new moon [Hos 2:13]? ⚠5"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "The fair and plump of flesh [Gen 41:2]—",
+    "in place of their beauty, their leanness is seen [Job 16:8]!"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "What has happened to those of outstretched neck [Isa 3:16],",
+    "what is it with old age that it has shaken them?"
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "I trusted in the might of their heart—",
+    "today their weakness is seen from them!"
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "There is no trusting in them, for after",
+    "their mowing you will no longer see their aftermath [Amos 7:1]!"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "They have become fit to eat of the heave-offering,",
+    "for their sun has set today [m. Negaim 14:3];"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "had they brought their atonement-offering,",
+    "they would be worthy to eat of their holy flesh [m. Negaim 14:3]."
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "I did not believe in the days of their prime [Job 29:4]",
+    "that they would cease to yield their new wine [Judg 9:13],"
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "verse",
+   "en": [
+    "or that their stock would die in the dust",
+    "if their root grew old in the earth [Job 14:8]."
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "I remember my desire in my youth,",
+    "the day I was jealous of their flea,"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "verse",
+   "en": [
+    "when my heart willingly offered, in the days",
+    "of my prime [Job 29:4], to be a ransom for their soul."
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "verse",
+   "en": [
+    "Who thought then that I would covet",
+    "their garment more than their beauty,"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "verse",
+   "en": [
+    "or who thought that the wrath of God",
+    "would not turn back until He had dispossessed them?"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "verse",
+   "en": [
+    "What is this that has happened to the daughters of grace,",
+    "that their honey is turned to wormwood?"
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "verse",
+   "en": [
+    "Their voice today has become like that of a ghost [Isa 29:4]—",
+    "though yesterday their tumult was heard like the sea!"
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "verse",
+   "en": [
+    "Their terror, their horror, and their distress remain;",
+    "their pleasantness is lost, their threshing is forgotten. ⚠6"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "After their old age and their decay [Gen 18:12]—",
+    "what is it to me to come into their sanctuary?"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "As I live! Were I Jarha—",
+    "I would not take for myself the daughter of Sheshan [1 Chr 2:34-35]."
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "verse",
+   "en": [
+    "Woe to the trained heifers [Hos 10:11]:",
+    "in place of their song, their snare remains! ⚠7"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "They have no portion in understanding;",
+    "perhaps God has made them forget wisdom [Job 39:17]."
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "verse",
+   "en": [
+    "They do not hear my words; perhaps",
+    "it is because old age has deafened them."
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "verse",
+   "en": [
+    "Were you to plead with them, then their anger",
+    "would not subside, for then it would smoke [Ps 74:1],"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "verse",
+   "en": [
+    "because they have hardened their heart today;",
+    "perhaps God has stiffened their spirit [Deut 2:30]."
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "verse",
+   "en": [
+    "How should I let myself be sought by the daughters of Zeresh,",
+    "how should I hearken to the voice of their charm [Ps 58:6]?"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "verse",
+   "en": [
+    "Were they hanged upon the gallows—then",
+    "the city of Shushan would shout and rejoice [Esth 8:15]!"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "I marvel at Him who graces the forms,",
+    "when He clothed them with skin and flesh [Job 10:11]:"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "יש לנו רב",
+   "note": "Can also mean 'We have a master' or 'We have a quarrel' (ריב)."
+  },
+  "2": {
+   "he": "עד בחורים",
+   "note": "Play on the place name Bahurim and בחורים, 'the days of youth'."
+  },
+  "3": {
+   "he": "אשר שדי להם המר",
+   "note": "שדי (the Almighty) can also be read as a play on שדים, 'breasts'."
+  },
+  "4": {
+   "he": "בת ששן",
+   "note": "Play on the biblical name Sheshan and שושן, 'lily' (i.e., even a lily-like maiden)."
+  },
+  "5": {
+   "he": "איה חדשן",
+   "note": "חדשן can mean 'their new moon' (menstrual cycle), 'their renewal', or 'their novelty'."
+  },
+  "6": {
+   "he": "בלתן זעון ועקן ... דישן",
+   "note": "Play on the Edomite names Bilhan, Zaavan, Akan, and Dishan [Gen 36:27-28]; דישן ('their threshing') is a rabbinic euphemism for cohabitation."
+  },
+  "7": {
+   "he": "זמרן יקשן",
+   "note": "Play on the names of Abraham's sons by Keturah, Zimran and Jokshan [Gen 25:2]."
+  }
+ }
+}

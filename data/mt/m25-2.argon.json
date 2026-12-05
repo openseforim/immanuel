@@ -1,0 +1,684 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "medium",
+ "seconds": 79.5,
+ "cost": 0.169308,
+ "usage": {
+  "prompt_tokens": 11552,
+  "completion_tokens": 6155,
+  "total_tokens": 17707,
+  "cost": 0.169308,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.169308,
+   "upstream_inference_prompt_cost": 0.046208,
+   "upstream_inference_completions_cost": 0.1231
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "finish_reason": "stop",
+ "block_range": [
+  2,
+  60
+ ],
+ "format": "line ids",
+ "blocks": [
+  {
+   "b": 2,
+   "kind": "prose",
+   "en": [
+    "Then an assembly of men gathered against me,",
+    "officers of tens and officers of fifties [Exod 18:21],",
+    "elders and aged men,",
+    "apart from the rural Jews, who dwell in the unwalled towns [Esth 9:19],",
+    "and they said: As He lives who made us this soul [Jer 38:16],",
+    "indeed your words are words of prophecy,",
+    "and we will not depart from this place until you let us hear about your companion,",
+    "and inform us of his drunkenness and his delusions. And I answered and said: Since your desire decrees to tell of him—who would not prophesy? [Amos 3:8]",
+    "Behold, I will not hide myself from doing your command.",
+    "By your lives! I had as a companion a man who was a glutton and a drunkard [Deut 21:20],",
+    "and to the voice of his teachers he would not listen and would not consent [Deut 21:18, Deut 13:9],",
+    "and day by day he would get drunk,",
+    "until he could not distinguish between good and bad [Lev 27:33],",
+    "and would deal falsely with his faith [Ps 44:18],",
+    "and in the time of his drunkenness he kills everyone who comes before him and uproots;",
+    "everyone who is found is thrust through [Isa 13:15].",
+    "He puts his mouth to the cask when he is thirsty,",
+    "and everything that is inside it becomes unclean [Lev 11:33];",
+    "thus he does day by day, none is clean;",
+    "and on a day when he does not vomit,",
+    "he fears lest the land vomit him out [Lev 18:28].",
+    "He stands at the watch of the wine permanently,",
+    "and in his hatred of water, he breaks the pitcher at the fountain [Eccl 12:6],",
+    "and makes Purim every week.",
+    "And when they ask him about himself,",
+    "he says that thus he received from his masters,",
+    "and thus his fathers and his fathers' fathers used to practice.",
+    "He says: How greatly did the cursed glassmaker sin!",
+    "His sin is stored up and his iniquity is bound up [Hos 13:12],",
+    "in that he did not make the cups in the likeness of the pot and the cauldron;",
+    "for then we would have gone out from bondage to freedom [m. Pesahim 10:5]!",
+    "For by his making the cups small—he has made us desolate and wearied us;",
+    "when he showed us the like of this,",
+    "he made us sick and terrified us;",
+    "and had he made them like chamber pots, then it would have been well with us.",
+    "And concerning the matters of the fasts [Esth 9:31],",
+    "he girds on mighty wraths;",
+    "he says that because of them the bones cannot live [Ezek 37:3].",
+    "And when he sees in Elul women fasting and completing fasts,",
+    "and young men and old men [Ps 148:12]",
+    "coming with weeping and with supplications [Jer 31:9],",
+    "he makes a wailing like the jackals",
+    "and a mourning like the ostriches [Mic 1:8],",
+    "and says that because in his days he fasted,",
+    "his end is bitter as wormwood [Prov 5:4],",
+    "and he fell sick with a severe illness",
+    "in the spleen and in the liver,",
+    "and if he fasts anymore—his end shall be that he perishes forever [Num 24:20].",
+    "And regarding the Fast of Gedaliah,",
+    "he said that his blood was upon his own head [Josh 2:19],",
+    "because he did not save his own life",
+    "when he did not guard himself from Ishmael son of Nethaniah [Jer 40:15].",
+    "And on the Day of Atonement he stores up a wicked thought,",
+    "and loads a criminal iniquity upon himself [Job 31:28];",
+    "he says that ravenous hunger has seized him [m. Yoma 8:6],",
+    "and if he does not eat honey and all kinds of sweets until his eyes light up [m. Yoma 8:6], according to the custom,",
+    "his illness will trample his life to the ground [Ps 7:6].",
+    "And on the Tenth of Tevet he says that if he fasts—the cold will destroy him,",
+    "and lay him in the dust of death [Ps 22:16].",
+    "And on the Fast of Esther he acts with subtlety [1 Sam 23:22],",
+    "and makes up baseless pretexts for himself [Deut 22:14];",
+    "he says that if he fasts—he will not be able to trouble himself with the Purim meal.",
+    "And in Tammuz he spends his days in prosperity [Job 21:13],",
+    "and sets about filling his belly [Job 20:23];",
+    "he says that he is sick,",
+    "and his loins are filled with burning [Ps 38:8],",
+    "joined to this is that 'women weeping for Tammuz' [Ezek 8:14] is an explicit verse,",
+    "and none were obligated to fast on it",
+    "except the old women",
+    "and the bound widows.",
+    "And in the month of Av",
+    "he says that his heart aches and languishes,",
+    "and he swears by the soul of his fathers",
+    "that he will not eat on that day anything but bread and water,",
+    "over the destruction of the Temple in it twice. ⚠1",
+    "And once Adar enters, he renews his strength, he mounts up with wings as eagles [Isa 40:31],",
+    "and bolts through on all sides,",
+    "and says: 'Let the Hebrews hear [1 Sam 13:3]",
+    "that such-and-such a day is Purim!",
+    "And let every man make his wine mulled,",
+    "and buy honey and spices and pepper,",
+    "and abide satisfied [Prov 19:23],",
+    "and get drunk and shout for joy,",
+    "and cry aloud with the throat [Isa 58:1]!",
+    "And thus the anger and wrath of the Lord will turn away from him,",
+    "for all who come into the world pass before Him like sheep [m. Rosh Hashanah 1:2],",
+    "and the man who does not get drunk, even if he is of the sons of Aaron,",
+    "shall be struck with madness and with blindness [Deut 28:28]!",
+    "And I shall be the first among the drunkards,",
+    "and I am also the last [Isa 48:12]!'",
+    "And to perform the commandment of the four cups on Passover in the choicest way,",
+    "he did not delay [Gen 34:19],",
+    "for he chooses a bowl for nobles [Judg 5:25],",
+    "and to his fellow he says: Attend and do, do not delay [Dan 9:19],",
+    "and tomorrow shall be as this day [Isa 56:12]!",
+    "And whoever has not seen him drunk in the midst of his people,",
+    "acting madly in their hands [1 Sam 21:14] and walking in hiselts [Ps 68:22],",
+    "when his heavens grow dark for him [1 Kings 18:45],",
+    "has never seen joy in his days [m. Sukkah 5:1].",
+    "And when he awakes from his wine [Gen 9:24],",
+    "he says that a fire has fallen into his throat,",
+    "and his sorrow has grown great,",
+    "and his soul knows it well, and she could no longer hide him [Exod 2:3];",
+    "he becomes food for the arrows of worries,",
+    "and is like the troubled sea, for it cannot be quiet [Isa 57:20];",
+    "he is not silent and is not quiet, and he entices all his acquaintances,",
+    "until they bring him wine and he drinks.",
+    "And when he is sated with the wine, he says: This is my resting place forever [Ps 132:14]!",
+    "May the good Lord pardon [2 Chr 30:18]",
+    "everyone who saw the distress of his soul [Gen 42:21],",
+    "to save him from the snare of his fowler [Ps 91:3].",
+    "And when the wine fortifies itself upon the vault of his head,",
+    "he forgets his toil and his poverty [Prov 31:7],",
+    "and begins to wink with his eyes [Prov 6:13],",
+    "and to reveal the secrets of his hidden things,",
+    "and the nakedness of his whoredoms [Ezek 23:29],",
+    "and Satan dances between his horns [b. Pesahim 112b],",
+    "and he raves within the house [1 Sam 18:10] and propounds riddles [Judg 14:12],",
+    "and intends to speak in mysteries,",
+    "and thinks that he is speaking words of prophecy,",
+    "while his tongue is as though bound in chains,",
+    "and he cannot articulate a letter.",
+    "And while he thinks that he is the king at his banquet [Song 1:12],",
+    "equal to six hundred thousand,",
+    "the wine thrusts him down from his station [Isa 22:19],",
+    "and the world appears to him overturning around him.",
+    "And then he cries out from his pain,",
+    "and says that the walls of his dwelling house,",
+    "and everything that is in it,",
+    "are ascending and descending upon it [Gen 28:12].",
+    "And then his head falls upon his legs and upon his innards [Exod 12:9],",
+    "as one falls before the wicked [2 Sam 3:34], and he becomes a horror [Deut 28:25],",
+    "and before those who see him he becomes a spectacle [Nah 3:6].",
+    "And his kinsmen and his companions hurry him away,",
+    "they lift him upon the shoulder, they carry him [Isa 46:7],",
+    "and lay him down in torment [Isa 50:11].",
+    "And then he swallowed riches and vomits them up;",
+    "God casts them out of his belly [Job 20:15].",
+    "And when his wives and his concubines see",
+    "that his senses have fallen silent,",
+    "they search between his thighs",
+    "to find his testicles,",
+    "and they find that he has relieved himself.",
+    "And to dispel his drunkenness, to save him from the snare of his fowlers,",
+    "they wash his member and his privy parts",
+    "in cold water,",
+    "while they flow, pierced through [Lam 4:9],",
+    "and his eyes are smeared from seeing [Isa 32:3],",
+    "and he does not recognize their works [Job 34:25] and what they are doing.",
+    "And many such things are with him [Job 23:14],",
+    "by thousands and tens of thousands [Ps 144:13];",
+    "day and night he does not cease [Gen 8:22].",
+    "And were it not that there is no frequent vision in my mouth now [1 Sam 3:1],",
+    "I would have composed a forceful poem about him [Job 6:25],",
+    "which every prince and ruler wouldbe eager to see. And the Prince said: By myself I have sworn [Gen 22:16] that here shall be our encampment,",
+    "and we shall not return to our house,",
+    "and we shall not go up onto the couch of our bed [Ps 132:3],",
+    "until you let us hear the freewill offerings of your mouth [Ps 119:108],",
+    "and from the stream of your delights you give us drink [Ps 36:9] and satisfy us!",
+    "And all the people will say: Long live our mighty one and our shepherd,",
+    "our honored one and our nobleman,",
+    "our chariot and our horseman [2 Kings 2:12],",
+    "who satisfies our soul in parched places [Isa 58:11],",
+    "who puts ornaments of gold upon our apparel [2 Sam 1:24]! And it came to pass, when my ears heard the command of the Prince,",
+    "I stirred up my thoughts,",
+    "and girded up my loins [1 Kings 18:46],",
+    "and set my face toward the front of the work,",
+    "and the spirit of the Lord rushed upon me [1 Sam 10:6]. And I took up my parable and said [Num 23:7]:"
+   ]
+  },
+  {
+   "b": 3,
+   "kind": "verse",
+   "en": [
+    "Hear, O mountains [Mic 6:2], the Song of Songs [Song 1:1],",
+    "composed about the chief of the drunkards,"
+   ]
+  },
+  {
+   "b": 4,
+   "kind": "verse",
+   "en": [
+    "Ephron the prince, he who forbade",
+    "the young men to drink water,"
+   ]
+  },
+  {
+   "b": 5,
+   "kind": "verse",
+   "en": [
+    "who drinks day by day for his thirst,",
+    "before he eats, twenty cups."
+   ]
+  },
+  {
+   "b": 6,
+   "kind": "verse",
+   "en": [
+    "He is the glutton, who boasts",
+    "that he eats flesh like leopards;"
+   ]
+  },
+  {
+   "b": 7,
+   "kind": "verse",
+   "en": [
+    "he mingles with the dead,",
+    "cut off from the land of the living [Isa 53:8],"
+   ]
+  },
+  {
+   "b": 8,
+   "kind": "verse",
+   "en": [
+    "to sleep till the heavens are no more [Job 14:12],",
+    "or until their soul returns to the corpses."
+   ]
+  },
+  {
+   "b": 9,
+   "kind": "verse",
+   "en": [
+    "Against the fasts he girds on wraths,",
+    "he feigns illness, for he acts with subtlety [1 Sam 23:22];"
+   ]
+  },
+  {
+   "b": 10,
+   "kind": "verse",
+   "en": [
+    "his heart aches over the month of Av,",
+    "and he also languishes over the Day of Atonement;"
+   ]
+  },
+  {
+   "b": 11,
+   "kind": "verse",
+   "en": [
+    "weeping and beweeping Tammuz,",
+    "he calls the farmers to mourning [Amos 5:16];"
+   ]
+  },
+  {
+   "b": 12,
+   "kind": "verse",
+   "en": [
+    "and in Tevet his soul is grieved,",
+    "and in Elul he mourns bitterly [Jer 6:26];"
+   ]
+  },
+  {
+   "b": 13,
+   "kind": "verse",
+   "en": [
+    "yet he is at ease when Kislev comes,",
+    "and in every month he makes Purim,"
+   ]
+  },
+  {
+   "b": 14,
+   "kind": "verse",
+   "en": [
+    "and in order to drink four cups—he makes every night a night of vigil [Exod 12:42];"
+   ]
+  },
+  {
+   "b": 15,
+   "kind": "verse",
+   "en": [
+    "and on the New Moon a holy convocation",
+    "he proclaims [Lev 23:2], and on the Day of Atonement;"
+   ]
+  },
+  {
+   "b": 16,
+   "kind": "verse",
+   "en": [
+    "and on the Festival of Sukkot he says: What",
+    "have we to do with the flesh of sheep and oxen?"
+   ]
+  },
+  {
+   "b": 17,
+   "kind": "verse",
+   "en": [
+    "We have turtledoves and young pigeons,",
+    "and a cage full of fowl [Jer 5:27],"
+   ]
+  },
+  {
+   "b": 18,
+   "kind": "verse",
+   "en": [
+    "for who would hasten or who would eat [Eccl 2:25],",
+    "besides us, those that are left over?"
+   ]
+  },
+  {
+   "b": 19,
+   "kind": "verse",
+   "en": [
+    "Of a despised cup he says: What is this?",
+    "Bring near a bowl of the mighty [Judg 5:25]!"
+   ]
+  },
+  {
+   "b": 20,
+   "kind": "verse",
+   "en": [
+    "Why does the glassmaker make",
+    "the cups narrow and short?"
+   ]
+  },
+  {
+   "b": 21,
+   "kind": "verse",
+   "en": [
+    "If they were like chamber pots—",
+    "then they would be comely and splendid!"
+   ]
+  },
+  {
+   "b": 22,
+   "kind": "verse",
+   "en": [
+    "He also swears that all who drink",
+    "water—have been struck with blinding light [Gen 19:11]."
+   ]
+  },
+  {
+   "b": 23,
+   "kind": "verse",
+   "en": [
+    "He says: Behold, with the waters of the flood",
+    "God destroyed all creatures;"
+   ]
+  },
+  {
+   "b": 24,
+   "kind": "verse",
+   "en": [
+    "behold, every son that was born",
+    "the Egyptians cast into the Nile [Exod 1:22];"
+   ]
+  },
+  {
+   "b": 25,
+   "kind": "verse",
+   "en": [
+    "behold, Pharaoh with all his host",
+    "sank in the mighty waters [Exod 15:10];"
+   ]
+  },
+  {
+   "b": 26,
+   "kind": "verse",
+   "en": [
+    "behold, Moses at the waters",
+    "said: Hear now, you rebels [Num 20:10]!"
+   ]
+  },
+  {
+   "b": 27,
+   "kind": "verse",
+   "en": [
+    "Behold, when a woman goes astray",
+    "and takes strangers instead of her husband—"
+   ]
+  },
+  {
+   "b": 28,
+   "kind": "verse",
+   "en": [
+    "to make the belly swell, to make the thigh fall away [Num 5:22],",
+    "God commanded to drink bitter waters [Num 5:18]."
+   ]
+  },
+  {
+   "b": 29,
+   "kind": "verse",
+   "en": [
+    "Had God made the flood",
+    "out of a torrent of mighty wines—"
+   ]
+  },
+  {
+   "b": 30,
+   "kind": "verse",
+   "en": [
+    "Noah would not have made an ark of gopher",
+    "wood [Gen 6:14], to be shut up in it;"
+   ]
+  },
+  {
+   "b": 31,
+   "kind": "verse",
+   "en": [
+    "nor would the living have been shaken out,",
+    "rather, those shaken out would have lived!"
+   ]
+  },
+  {
+   "b": 32,
+   "kind": "verse",
+   "en": [
+    "He wakes morning by morning [Isa 50:4],",
+    "he rises at the voice of the birds [Eccl 12:4],"
+   ]
+  },
+  {
+   "b": 33,
+   "kind": "verse",
+   "en": [
+    "he says: A fire has fallen into my throat,",
+    "I am warm, I have seen the fire [Isa 44:16]!"
+   ]
+  },
+  {
+   "b": 34,
+   "kind": "verse",
+   "en": [
+    "My palate is dry [Ps 22:16], and my worth has sunk low,",
+    "for all the pipes have dried up;"
+   ]
+  },
+  {
+   "b": 35,
+   "kind": "verse",
+   "en": [
+    "I am weary of enduring, I cannot [Jer 20:9],",
+    "I have fallen into the hands of cruel ones;"
+   ]
+  },
+  {
+   "b": 36,
+   "kind": "verse",
+   "en": [
+    "draw near to me, companions, for with",
+    "thirst I have a dispute and a quarrel;"
+   ]
+  },
+  {
+   "b": 37,
+   "kind": "verse",
+   "en": [
+    "hurry, hasten now, for my thresholds",
+    "have quaked, the capitals have been struck [Amos 9:1];"
+   ]
+  },
+  {
+   "b": 38,
+   "kind": "verse",
+   "en": [
+    "let me swallow some wine of Helbon [Ezek 27:18],",
+    "for it is a healing of pang and a cure;"
+   ]
+  },
+  {
+   "b": 39,
+   "kind": "verse",
+   "en": [
+    "if I have wine, that gives its color",
+    "in the cup, that goes down smoothly [Prov 23:31]—"
+   ]
+  },
+  {
+   "b": 40,
+   "kind": "verse",
+   "en": [
+    "I shall rejoice that my wealth is great [Job 31:25], and be like a man",
+    "who came out of prison to reign [Eccl 4:14]."
+   ]
+  },
+  {
+   "b": 41,
+   "kind": "verse",
+   "en": [
+    "Then his companions bring near to him",
+    "wine, a healing for heart and flesh [Prov 14:30];"
+   ]
+  },
+  {
+   "b": 42,
+   "kind": "verse",
+   "en": [
+    "he drinks, gets drunk, and even prevails,",
+    "he makes for himself knives of flint [Josh 5:2],"
+   ]
+  },
+  {
+   "b": 43,
+   "kind": "verse",
+   "en": [
+    "and like a lion so he longs to tear,",
+    "like a young lion lurking in secret places [Ps 17:12];"
+   ]
+  },
+  {
+   "b": 44,
+   "kind": "verse",
+   "en": [
+    "he forgets his poverty [Prov 31:7], when his new wine",
+    "sets its nest on high [Hab 2:9] upon the height of his head;"
+   ]
+  },
+  {
+   "b": 45,
+   "kind": "verse",
+   "en": [
+    "he rejoices and is glad, joy sprouts for him,",
+    "instead of his weeping he sings songs;"
+   ]
+  },
+  {
+   "b": 46,
+   "kind": "verse",
+   "en": [
+    "and when he thinks that he is speaking",
+    "then pleasant and pure words [Prov 15:26]—"
+   ]
+  },
+  {
+   "b": 47,
+   "kind": "verse",
+   "en": [
+    "if you are a man of understanding, you will hear",
+    "instead of the song the crackling of thorns [Eccl 7:6]; ⚠2"
+   ]
+  },
+  {
+   "b": 48,
+   "kind": "verse",
+   "en": [
+    "now he sways to and fro, now he gashes himself,",
+    "he shouts 'Hooray!', not the echo of the mountains [Ezek 7:7];"
+   ]
+  },
+  {
+   "b": 49,
+   "kind": "verse",
+   "en": [
+    "and like a vision of the night he is chased away [Job 20:8],",
+    "he sits alone [Lam 3:28], he has spurned the cities;"
+   ]
+  },
+  {
+   "b": 50,
+   "kind": "verse",
+   "en": [
+    "and like a man who lies on the top of a mast [Prov 23:34]—",
+    "so he mourns, he curses his day [Job 3:1]."
+   ]
+  },
+  {
+   "b": 51,
+   "kind": "verse",
+   "en": [
+    "And in a sudden instant [Num 6:9] he declares",
+    "that he will capture a fortified city;"
+   ]
+  },
+  {
+   "b": 52,
+   "kind": "verse",
+   "en": [
+    "and over nothing he acts the mighty man,",
+    "he says: I will divide the sea into parts [Ps 136:13],"
+   ]
+  },
+  {
+   "b": 53,
+   "kind": "verse",
+   "en": [
+    "and I will scatter wealth [Dan 11:24], I will lament a wound,",
+    "I will help men—and they are helped;"
+   ]
+  },
+  {
+   "b": 54,
+   "kind": "verse",
+   "en": [
+    "I will lead the blind [Isa 42:16], together I will cast",
+    "into disgrace the makers of idols [Isa 45:16]!"
+   ]
+  },
+  {
+   "b": 55,
+   "kind": "verse",
+   "en": [
+    "With every questioner he defiles himself,",
+    "he says: I have understood in the books [Dan 9:2];"
+   ]
+  },
+  {
+   "b": 56,
+   "kind": "verse",
+   "en": [
+    "he says: Would that the clouds were",
+    "raining wine or strong drink,"
+   ]
+  },
+  {
+   "b": 57,
+   "kind": "verse",
+   "en": [
+    "or that the seas were wines—",
+    "the breakers would not frighten us,"
+   ]
+  },
+  {
+   "b": 58,
+   "kind": "verse",
+   "en": [
+    "nor would we hope for the Garden of Eden,",
+    "only to be buried in the sea!"
+   ]
+  },
+  {
+   "b": 59,
+   "kind": "verse",
+   "en": [
+    "Why was I not a fish",
+    "with scales and fins [Lev 11:9],"
+   ]
+  },
+  {
+   "b": 60,
+   "kind": "verse",
+   "en": [
+    "and the days of my life would have been, like the days",
+    "of the sea, forever and for all generations!"
+   ]
+  }
+ ],
+ "notes": {
+  "1": {
+   "he": "ביום ההוא... פעמים",
+   "note": "A double meaning: he swears he will eat only bread and water on Tisha B'Av because the Temple was destroyed twice on it; or he will eat only bread and water twice on that day (breaking the fast), leaving room for wine."
+  },
+  "2": {
+   "he": "תחת השיר קול הסירים",
+   "note": "Wordplay on Eccl 7:6 ('under the pot the crackling of thorns'): here 'instead of the song (hashir) the sound of thorns (hasirim)'."
+  }
+ }
+}
