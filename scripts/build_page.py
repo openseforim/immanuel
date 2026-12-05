@@ -122,12 +122,12 @@ def main() -> None:
 <p class="title-he" lang="he" dir="rtl">{html.escape(he["title"])}</p>
 <h1>{html.escape(title)}</h1>
 <p class="sub">{html.escape(subtitle)}</p>
+<p class="meta source">Hebrew text: <a href="https://benyehuda.org/read/36886#heading-{num}">Project Ben-Yehuda (this maḥberet)</a>, from the edition of Dov Yarden (1957).</p>
 <details class="about"><summary>About this text</summary>
 <p class="meta">{line_no} lines. One row is one rhyme unit of the Hebrew rhymed prose, or one line of verse.
 References in <span class="ref">[gray brackets]</span> are the translator's identifications.
 <a class="warn" href="#notes">⚠</a> marks an uncertain rendering.
-Each line number is a link to that line.
-Hebrew text: <a href="https://benyehuda.org/read/36886#heading-{num}">Project Ben-Yehuda (this maḥberet)</a>, from the edition of Dov Yarden (1957).</p>{mt_note}
+Each line number is a link to that line.</p>{mt_note}
 </details>
 </header>
 <main>
