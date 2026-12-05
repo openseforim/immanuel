@@ -1,5 +1,8 @@
 """Machine translation of Immanuel's Maḥberot with Gemini 4 Argon on OpenRouter, line by line (05-Dec-2026).
 
+  py -3.13 scripts/mt_argon.py partition 21 ...     -> data/mt/partition.json: the block ranges of each piece, saved
+                                                       once and never recomputed (3-20: 16,000 letters, frozen)
+  py -3.13 scripts/mt_argon.py check 3 ...          -> the saved answers against the present checks (no API call)
   py -3.13 scripts/mt_argon.py prep 3 ...           -> data/mt/mNN-K.prompt.txt (no API call)
   py -3.13 scripts/mt_argon.py run 3 4 ... [--workers=3] [--budget=20]
                                                     -> data/mt/mNN-K.argon.json, one call per piece; a piece that
@@ -29,8 +32,13 @@ MT = DATA / "mt"
 DUMP = ROOT / "source" / "m36886.txt"
 KEY_FILE = Path(os.environ.get("OPENROUTER_KEY_FILE", ROOT.parent / "openseforim-key.txt"))
 MODEL, EFFORT = "google/gemini-4-argon", "medium"
-PIECE_LETTERS = 16000      # Hebrew letters (no vowels) per call, cut at block boundaries
-WORKERS = next((int(a[10:]) for a in sys.argv if a.startswith("--workers=")), 3)
+PIECE_LETTERS = 5000       # Hebrew letters (no vowels) per call for a NEW partition, cut at block boundaries
+OLD_PIECE_LETTERS = 16000  # the size used for maḥberot 3-20 (05-Dec-2026); their boundaries are frozen
+PARTITION = MT / "partition.json"   # maḥberet -> [[first block, last block], ...] (0-based); never recomputed
+CONTEXT_LINES = 3          # Hebrew lines of the previous piece shown as context (no output for them)
+MAX_TOKENS = 24000         # OpenRouter reserves credit for max_tokens; a 5,000-letter piece needs about 7,000
+LOOSE = "--loose" in sys.argv       # do not require a provider that supports the JSON schema
+WORKERS = next((int(a[10:]) for a in sys.argv if a.startswith("--workers=")), 1)
 BUDGET = next((float(a[9:]) for a in sys.argv if a.startswith("--budget=")), 20.0)
 NIQQUD = re.compile(r"[֑-ׇ]")
 KINDS = ("prose", "verse", "saying")
@@ -65,8 +73,11 @@ Rules:
   "saying" (a short set saying or inscription).
 {titles}
 Return ONLY a JSON object:
-{{{title_key}"blocks": [{{"b": 12, "kind": "prose", "en": ["English of 12.1", "English of 12.2", ...]}}, ...],
- "notes": {{"1": {{"he": "the Hebrew words", "note": "the note"}}, ...}}}}
+{{{title_key}"blocks": [{{"b": 12, "kind": "prose", "lines": [{{"id": "12.1", "en": "English of 12.1"}},
+   {{"id": "12.2", "en": "English of 12.2"}}, ...]}}, ...],
+ "notes": [{{"n": 1, "he": "the Hebrew words", "note": "the note"}}, ...]}}
+Give every line id of the input exactly once, in the order of the input, each with its English. "notes" is an
+empty list when there is no ⚠.
 
 The Hebrew text:
 {text}"""
@@ -92,17 +103,60 @@ def hebrew(n):
     return json.loads(p.read_text(encoding="utf-8"))
 
 
+_partition = None
+
+
 def pieces(n):
-    """Lists of block indexes (0-based), each piece at most PIECE_LETTERS letters (a longer block stands alone)."""
+    """Lists of block indexes (0-based) of each piece, from the saved partition (data/mt/partition.json). The
+    boundaries are data, not a result of the present PIECE_LETTERS: the answer files are named by piece number, so
+    a new size must never move the pieces of a maḥberet that has answers."""
+    global _partition
+    if _partition is None:
+        _partition = json.loads(PARTITION.read_text(encoding="utf-8")) if PARTITION.exists() else {}
+    if str(n) not in _partition:
+        sys.exit(f"maḥberet {n} has no saved partition: run  py -3.13 scripts/mt_argon.py partition {n}")
+    return [list(range(a, b + 1)) for a, b in _partition[str(n)]]
+
+
+def make_partition(nums):
+    """Save the piece boundaries of maḥberot that have none yet. A maḥberet with answer files keeps the old size
+    (and the answers must fit it); a maḥberet without answers gets PIECE_LETTERS. A saved entry is never changed."""
+    global _partition
+    part = json.loads(PARTITION.read_text(encoding="utf-8")) if PARTITION.exists() else {}
+    for n in nums:
+        if str(n) in part:
+            print(f"maḥberet {n}: partition kept ({len(part[str(n)])} pieces)")
+            continue
+        old = sorted(MT.glob(f"m{n:02d}-*.argon.json"))
+        ps = cut(n, OLD_PIECE_LETTERS if old else PIECE_LETTERS)
+        if old:
+            for k, idx in enumerate(ps):
+                d = json.loads((MT / f"{name(n, k)}.argon.json").read_text(encoding="utf-8"))
+                if [int(b["b"]) for b in d["blocks"]] != [i + 1 for i in idx]:
+                    sys.exit(f"{name(n, k)}: the saved answer does not fit the {OLD_PIECE_LETTERS}-letter partition")
+            if len(old) != len(ps):
+                sys.exit(f"maḥberet {n}: {len(old)} answer files for {len(ps)} pieces")
+        part[str(n)] = [[idx[0], idx[-1]] for idx in ps]
+        he = hebrew(n)
+        sizes = [sum(letters(x) for i in idx for x in he["blocks"][i]) for idx in ps]
+        print(f"maḥberet {n}: {len(ps)} pieces ({'frozen, answers fit' if old else 'new'}); letters per piece: "
+              f"largest {max(sizes)}, mean {sum(sizes) // len(sizes)}, total {sum(sizes)}")
+    PARTITION.write_text(json.dumps(part, indent=0).replace("\n", " ").replace("] ,", "],").replace('], "', '],\n"')
+                         + "\n", encoding="utf-8")
+    _partition = part
+
+
+def cut(n, size):
+    """Lists of block indexes (0-based), each piece at most `size` letters (a longer block stands alone)."""
     he = hebrew(n)
-    out, cur, size = [], [], 0
+    out, cur, size_now = [], [], 0
     for i, b in enumerate(he["blocks"]):
         L = sum(letters(s) for s in b)
-        if cur and size + L > PIECE_LETTERS:
+        if cur and size_now + L > size:
             out.append(cur)
-            cur, size = [], 0
+            cur, size_now = [], 0
         cur.append(i)
-        size += L
+        size_now += L
     if cur:
         out.append(cur)
     return out
@@ -116,6 +170,10 @@ def prompt(n, k):
     he, ps = hebrew(n), pieces(n)
     idx = ps[k]
     text = []
+    if k > 0 and CONTEXT_LINES:
+        prev = [x for i in ps[k - 1] for x in he["blocks"][i]][-CONTEXT_LINES:]
+        text += ["Context only: the last lines of the previous piece. Do not translate them; give no output for "
+                 "them.", *prev, "", "Translate from here:"]
     for i in idx:
         b = he["blocks"][i]
         text.append(f"B{i + 1} ({len(b)} lines)")
@@ -247,6 +305,8 @@ def check(n, k, d):
             bad.append(f"B{i + 1}: {len(b.get('en', []))} English lines for {len(he['blocks'][i])} Hebrew")
         elif b.get("kind") not in KINDS:
             bad.append(f"B{i + 1}: kind {b.get('kind')!r}")
+    if [int(b.get("b", 0)) for b in d.get("blocks", [])] != [i + 1 for i in idx]:
+        bad.append("the block list is not the block list of this piece (a block twice, or a block of another piece)")
     junk = [b.get("b") for b in d.get("blocks", []) for s in b.get("en", [])
             if not isinstance(s, str) or "\n" in s or re.search(r'"(?:b|kind|en)"\s*:|\]\s*\}|^\s*en"\s*:', s)]
     if junk:   # the quote repair swallowed JSON into a string (m13-1, 05-Dec-2026)
@@ -257,6 +317,70 @@ def check(n, k, d):
     return bad
 
 
+def schema(first):
+    """Strict JSON schema of an answer (OpenRouter structured output). The first piece also gives the titles."""
+    def obj(props):
+        return {"type": "object", "properties": props, "required": list(props), "additionalProperties": False}
+    line = obj({"id": {"type": "string"}, "en": {"type": "string"}})
+    props = {"blocks": {"type": "array", "items": obj({"b": {"type": "integer"},
+                                                         "kind": {"type": "string", "enum": list(KINDS)},
+                                                         "lines": {"type": "array", "items": line}})},
+             "notes": {"type": "array", "items": obj({"n": {"type": "integer"}, "he": {"type": "string"},
+                                                       "note": {"type": "string"}})}}
+    if first:
+        props = {"title_en": {"type": "string"}, "short_en": {"type": "string"}, **props}
+    return obj(props)
+
+
+def from_ids(n, k, d):
+    """An answer with line ids -> (answer in the stored form, problems). The whole ordered list of ids must be the
+    list of the input, and every line must have English. The blocks are then rebuilt from the ids, so a wrong
+    grouping by the model does no harm, and a line that is left out or given twice is always seen."""
+    he, idx = hebrew(n), pieces(n)[k]
+    want = [f"{i + 1}.{j + 1}" for i in idx for j in range(len(he["blocks"][i]))]
+    got, kind = [], {}
+    for b in d.get("blocks", []):
+        for ln in (b.get("lines") or []) if isinstance(b, dict) else []:
+            got.append((str(ln.get("id", "")).strip(), ln.get("en")))
+            kind.setdefault(got[-1][0].split(".")[0], b.get("kind"))
+    ids, bad = [g[0] for g in got], []
+    if ids != want:
+        seen = set(ids)
+        missing = [x for x in want if x not in seen]
+        extra = [x for x in ids if x not in set(want)]
+        twice = sorted({x for x in ids if ids.count(x) > 1})
+        bad.append(f"line ids differ from the input ({len(ids)} for {len(want)}): missing {missing[:5]}, not in the "
+                   f"input {extra[:5]}, twice {twice[:5]}" + ("" if missing or extra or twice else "; order differs"))
+    blank = [i for i, e in got if not isinstance(e, str) or not e.strip()]
+    if blank:
+        bad.append(f"no English for {blank[:5]}")
+    if bad:
+        return None, bad
+    en = dict(got)
+    blocks = [{"b": i + 1, "kind": kind.get(str(i + 1)),
+               "en": [en[f"{i + 1}.{j + 1}"] for j in range(len(he["blocks"][i]))]} for i in idx]
+    notes = {str(x.get("n")): {"he": x.get("he", ""), "note": x.get("note", "")} for x in d.get("notes") or []}
+    return {**{t: d[t] for t in ("title_en", "short_en") if t in d}, "format": "line ids",
+            "blocks": blocks, "notes": notes}, []
+
+
+def accept(n, k, raw):
+    """A raw answer -> (answer, problems). Answers with line ids (from 06-Dec-2026) and the older answers with
+    lists of English lines are both read."""
+    d = parse(raw)
+    if not d:
+        return None, ["no JSON"]
+    if any(isinstance(b, dict) and "lines" in b for b in d["blocks"]):
+        ans, bad = from_ids(n, k, d)
+        if bad:
+            return None, bad
+    else:
+        ans = regroup(n, k, d)
+    bad = check(n, k, ans)
+    return (None, bad) if bad else (ans, [])
+
+
+LOCK, RESERVED = threading.Lock(), [0.0]     # money reserved for the calls that are in flight
 STOP = threading.Event()     # set when the key refuses a call (HTTP 401/402/403): no new calls are started
 
 
@@ -288,9 +412,8 @@ def salvage(n, k):
     """Re-parse saved raw answers of rejected attempts with the current parser; keep the first one that passes."""
     for p in sorted(MT.glob(f"{name(n, k)}.rejected-*.json")):
         r = json.loads(p.read_text(encoding="utf-8"))
-        ans = parse(r.get("raw_answer") or "")
-        ans = regroup(n, k, ans) if ans else ans
-        if ans and not check(n, k, ans):
+        ans, _ = accept(n, k, r.get("raw_answer") or "")
+        if ans:
             (MT / f"{name(n, k)}.argon.json").write_text(json.dumps(
                 {"model": MODEL, "effort": EFFORT, "cost": 0, "salvaged_from": p.name, "usage": r.get("usage"), **ans},
                 ensure_ascii=False, indent=1), encoding="utf-8")
@@ -307,16 +430,37 @@ def run_one(n, k, key):
     if STOP.is_set():
         print(f"{name(n, k)}: not started (the key refused a call)", flush=True)
         return
-    if spent() >= BUDGET:
-        print(f"{name(n, k)}: budget ${BUDGET:.2f} reached (spent ${spent():.2f}); not started", flush=True)
-        return
+    he = hebrew(n)
+    size = sum(letters(x) for i in pieces(n)[k] for x in he["blocks"][i])
+    est = 0.02 + 0.06 * size / 1000      # dollars; above the measured $0.030-0.042 per 1,000 letters
+    with LOCK:                            # the check and the reservation are one step: workers cannot overrun
+        if spent() + RESERVED[0] + est > BUDGET:
+            print(f"{name(n, k)}: not started: budget ${BUDGET:.2f}, spent ${spent():.2f}, in flight "
+                  f"${RESERVED[0]:.2f}, this piece up to ${est:.2f}", flush=True)
+            return
+        RESERVED[0] += est
+    try:
+        call_piece(n, k, key, out)
+    finally:
+        with LOCK:
+            RESERVED[0] -= est
+
+
+def call_piece(n, k, key, out):
+    import requests
     p = prompt(n, k)
-    body = {"model": MODEL, "max_tokens": 60000, "messages": [{"role": "user", "content": p}],
-            "reasoning": {"effort": EFFORT}, "usage": {"include": True}}
-    cost, t, err = 0.0, time.time(), ""
+    body = {"model": MODEL, "max_tokens": MAX_TOKENS, "messages": [{"role": "user", "content": p}],
+            "reasoning": {"effort": EFFORT}, "usage": {"include": True},
+            "response_format": {"type": "json_schema",
+                                "json_schema": {"name": "piece", "strict": True, "schema": schema(k == 0)}}}
+    if not LOOSE:
+        body["provider"] = {"require_parameters": True}
+    cost, t, err, rejected = 0.0, time.time(), "", 0
     for attempt in range(3):
         if STOP.is_set():
             return
+        if rejected >= 2:      # at most one paid retry after an answer that failed the checks
+            break
         print(f"{name(n, k)}: calling {MODEL} (attempt {attempt + 1}) ...", flush=True)
         try:
             r = requests.post("https://openrouter.ai/api/v1/chat/completions",
@@ -342,17 +486,20 @@ def run_one(n, k, key):
         cost += u.get("cost") or 0
         raw = d["choices"][0]["message"]["content"] or ""
         finish = d["choices"][0].get("finish_reason")
-        ans = parse(raw)
-        ans = regroup(n, k, ans) if ans else ans
-        bad = check(n, k, ans) if ans else ["no JSON"]
+        ans, bad = accept(n, k, raw)
+        if finish == "length":
+            bad = [f"cut off at max_tokens {MAX_TOKENS} (finish_reason length)"] + bad
         if not bad:
+            idx = pieces(n)[k]
             out.write_text(json.dumps({"model": MODEL, "effort": EFFORT, "seconds": round(time.time() - t, 1),
-                                       "cost": cost, "usage": u, **ans}, ensure_ascii=False, indent=1),
-                           encoding="utf-8")
+                                       "cost": cost, "usage": u, "finish_reason": finish,
+                                       "block_range": [idx[0] + 1, idx[-1] + 1], **ans},
+                                      ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"{name(n, k)}: ok, {len(ans['blocks'])} blocks, {len(ans.get('notes', {}))} notes, "
                   f"{time.time() - t:.0f} s, ${cost:.3f}", flush=True)
             return
         print(f"{name(n, k)}: answer rejected: {'; '.join(bad[:5])}", flush=True)
+        rejected += 1
         j = 1 + max([int(m.group(1)) for q in MT.glob(f"{name(n, k)}.rejected-*.json")
                      if (m := re.search(r"rejected-(\d+)", q.name))] or [0])
         (MT / f"{name(n, k)}.rejected-{j}.json").write_text(
@@ -360,7 +507,7 @@ def run_one(n, k, key):
                         "raw_answer": raw}, ensure_ascii=False, indent=1), encoding="utf-8")
     # a failed piece still cost money: record it so the budget counts it
     (MT / f"{name(n, k)}.failed.json").write_text(json.dumps({"cost": cost, "last_error": err}), encoding="utf-8")
-    print(f"{name(n, k)}: FAILED after 3 attempts (${cost:.3f})", flush=True)
+    print(f"{name(n, k)}: FAILED (${cost:.3f}); last error: {err or 'answer rejected'}", flush=True)
 
 
 def review_refs(n, lines):
@@ -386,6 +533,10 @@ def assemble(n):
     he = hebrew(n)
     ps = pieces(n)
     answers = [json.loads((MT / f"{name(n, k)}.argon.json").read_text(encoding="utf-8")) for k in range(len(ps))]
+    for k, a in enumerate(answers):     # a saved answer must be the answer for this piece's blocks
+        if [int(b["b"]) for b in a["blocks"]] != [i + 1 for i in ps[k]]:
+            sys.exit(f"{name(n, k)}: the saved answer has other blocks than the piece (B{ps[k][0] + 1}-"
+                     f"B{ps[k][-1] + 1}); not assembled")
     lines, notes, kind, nn = [], {}, None, 0
     blocks = {}
     for a in answers:
@@ -422,7 +573,15 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     nums = [int(a) for a in sys.argv[2:] if a.isdigit()]
     MT.mkdir(parents=True, exist_ok=True)
-    if cmd == "prep":
+    if cmd == "partition":
+        make_partition(nums)
+    elif cmd == "check":      # the saved answers against the present checks (no API call)
+        for n in nums:
+            for k in range(len(pieces(n))):
+                f = MT / f"{name(n, k)}.argon.json"
+                bad = check(n, k, json.loads(f.read_text(encoding="utf-8"))) if f.exists() else ["no answer file"]
+                print(f"{name(n, k)}: {'ok' if not bad else '; '.join(bad[:4])}")
+    elif cmd == "prep":
         for n in nums:
             for k in range(len(pieces(n))):
                 p = prompt(n, k)
