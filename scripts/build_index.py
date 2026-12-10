@@ -10,7 +10,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import toc  # noqa: E402
+import oslib  # noqa: E402  (the shared build library)
 
 # number: short title (HTML); the full subject is on each maḥberet's page
 MAHBEROT = {
@@ -26,8 +26,8 @@ def main():
         if n not in MAHBEROT and (ROOT / "docs" / f"mahberet-{n:02d}.html").exists():
             MAHBEROT[n] = json.loads(p.read_text(encoding="utf-8")).get("short_en") or f"Maḥberet {n}"
     items =[{"href": f"mahberet-{n:02d}.html", "n": n, "title": t} for n, t in sorted(MAHBEROT.items())]
-    block = toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
-                       note=(f"Not yet translated: maḥberot {', '.join(str(n) for n in range(1, 29) if n not in MAHBEROT)}."
+    block = oslib.toc_flat(items,
+                           note=(f"Not yet translated: maḥberot {', '.join(str(n) for n in range(1, 29) if n not in MAHBEROT)}."
                              if len(MAHBEROT) < 28 else ""))
     idx = ROOT / "docs" / "index.html"
     t = idx.read_text(encoding="utf-8")
@@ -39,6 +39,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    import subprocess
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    subprocess.run([sys.executable, str(tool), "immanuel", str(ROOT / "docs")], check=True)
+    oslib.postbuild("immanuel", ROOT / "docs")

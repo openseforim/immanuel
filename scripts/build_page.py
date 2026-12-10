@@ -1,6 +1,9 @@
-"""Build the side-by-side page for one mahberet.
+"""Build the side-by-side pages of the maḥberot.
 
-Usage: py -3.13 scripts/build_page.py 2 "The Second Maḥberet" "Tamar and Beriah"
+Usage: py -3.13 scripts/build_page.py        every maḥberet of data/titles.json, then the contents (build_index.py)
+       py -3.13 scripts/build_page.py 2      one maḥberet, with its title and subtitle from data/titles.json
+       py -3.13 scripts/build_page.py 2 "The Second Maḥberet" "Tamar and Beriah"
+                                             one maḥberet with a new title and subtitle (written to data/titles.json)
 
 Inputs (in data/):
   mahberet-NN.he.json     from extract_hebrew.py
@@ -18,6 +21,9 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+TITLES = ROOT / "data" / "titles.json"   # number -> [English title, subtitle]; the pages are built from it
 
 
 def read_english(path: Path):
@@ -47,29 +53,17 @@ def read_english(path: Path):
 
 
 def fmt_en(text: str) -> str:
-    text = html.escape(text, quote=False)
-    text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
-    text = re.sub(r"\s*⚠(\d+)", r'<a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
-    return text
+    return oslib.fmt_warn(oslib.fmt_ref(text))
 
 
-def main() -> None:
-    num = int(sys.argv[1])
-    title, subtitle = sys.argv[2], sys.argv[3]
+def page(num: int, title: str, subtitle: str) -> None:
     stem = f"mahberet-{num:02d}"
     he = json.loads((ROOT / "data" / f"{stem}.he.json").read_text(encoding="utf-8"))
     en = read_english(ROOT / "data" / f"{stem}.en.txt")
     notes = json.loads((ROOT / "data" / f"{stem}.notes.json").read_text(encoding="utf-8"))
 
     hb = he["blocks"]
-    if len(hb) != len(en):
-        print(f"block count: Hebrew {len(hb)}, English {len(en)}")
-    bad = 0
-    for i, (h, e) in enumerate(zip(hb, en)):
-        if len(h) != len(e[2]):
-            bad += 1
-            print(f"block {i}: Hebrew {len(h)} lines, English {len(e[2])} lines: {e[2][0][:50]}")
-    if bad or len(hb) != len(en):
+    if oslib.count_check(hb, [x[2] for x in en]):
         sys.exit("alignment errors; no page written")
 
     rows, line_no, saying_no = [], 0, 0
@@ -89,11 +83,7 @@ def main() -> None:
             )
         rows.append("</section>")
 
-    note_rows = "\n".join(
-        f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{html.escape(v["he"])}</span>'
-        f' — {html.escape(v["note"], quote=False)}</li>'
-        for k, v in notes.items()
-    )
+    note_rows = oslib.warn_rows(notes)
 
     done = lambda k: k == num or (ROOT / "docs" / f"mahberet-{k:02d}.html").exists()
     prev = f'<a href="mahberet-{num - 1:02d}.html" rel="prev">← Maḥberet {num - 1}</a>' if num > 1 and done(num - 1) else ""
@@ -149,22 +139,20 @@ Each line number is a link to that line.</p>{mt_note}
     print(f"wrote {out}: {len(hb)} blocks, {line_no} lines, {saying_no} sayings")
 
 
+def main() -> None:
+    titles = json.loads(TITLES.read_text(encoding="utf-8"))
+    if len(sys.argv) > 3:      # a new or changed title: keep it, so that the build of all pages gives the same page
+        titles[str(int(sys.argv[1]))] = [sys.argv[2], sys.argv[3]]
+        ordered = {k: titles[k] for k in sorted(titles, key=int)}
+        TITLES.write_text(json.dumps(ordered, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    nums = [int(sys.argv[1])] if len(sys.argv) > 1 else sorted(map(int, titles))
+    for n in nums:
+        page(n, *titles[str(n)])
+    if len(sys.argv) == 1:     # the build of the whole reader: the contents of the home page too
+        import build_index
+        build_index.main()
+    oslib.postbuild("immanuel", ROOT / "docs")   # head tags, footer, downloads
+
+
 if __name__ == "__main__":
     main()
-
-
-# --- Open Seforim post-build: canonical and social tags, descriptions, lang, CSS/JS version stamps.
-# The tool lives in the org site clone (openseforim-site/tools/postbuild.py); the build stops if it is missing or fails.
-def _os_postbuild():
-    import subprocess
-    from pathlib import Path as _P
-    claude = _P(__file__).resolve().parents[2]
-    tool = claude / "openseforim-site" / "tools" / "postbuild.py"
-    if not tool.exists():
-        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
-    subprocess.run([sys.executable, str(tool), "immanuel", str(claude / "immanuel-mahberot/docs")], check=True)
-
-
-if __name__ == "__main__":
-    import sys
-    _os_postbuild()

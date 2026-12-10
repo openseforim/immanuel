@@ -50,7 +50,9 @@ The dump file is not in the repository. Download `txt/p156/m36886.txt` to `sourc
 
 ```
 py -3.13 scripts/extract_hebrew.py source/m36886.txt 2 data/mahberet-02.he.json
-py -3.13 scripts/build_page.py 2 "The Second Maḥberet" "Tamar and Beriah: a contest of praise and dispraise"
+py -3.13 scripts/build_page.py        # every maḥberet (titles in data/titles.json), then the contents
+py -3.13 scripts/build_page.py 2      # one maḥberet
+py -3.13 scripts/build_page.py 2 "The Second Maḥberet" "Tamar and Beriah"   # one, with a new title (kept in data/titles.json)
 ```
 
 `build_page.py` stops if the Hebrew and English line counts do not agree.
