@@ -15,7 +15,6 @@ The script stops if the English and Hebrew block or line counts do not agree.
 """
 import html
 import json
-import re
 import sys
 from pathlib import Path
 
