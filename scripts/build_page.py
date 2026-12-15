@@ -20,8 +20,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 TITLES = ROOT / "data" / "titles.json"   # number -> [English title, subtitle]; the pages are built from it
 
 

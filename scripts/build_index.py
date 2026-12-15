@@ -1,5 +1,5 @@
 """Rewrite the contents block of docs/index.html (between <!--toc--> and <!--/toc-->) in the shared layout
-(openseforim-site/tools/toc.py). Add a line to MAHBEROT when a maḥberet is translated, then run:
+(oskit.toc, the build kit). Add a line to MAHBEROT when a maḥberet is translated, then run:
 
   py -3.13 -I scripts/build_index.py
 """
@@ -9,8 +9,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 
 # number: short title (HTML); the full subject is on each maḥberet's page
 MAHBEROT = {
