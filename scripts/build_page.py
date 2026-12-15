@@ -83,7 +83,9 @@ def page(num: int, title: str, subtitle: str) -> None:
 
     note_rows = oslib.warn_rows(notes)
 
-    done = lambda k: k == num or (ROOT / "docs" / f"mahberet-{k:02d}.html").exists()
+    # a maḥberet has a page when it is in data/titles.json (not when its file exists: CI builds from an empty docs/)
+    built = set(json.loads(TITLES.read_text(encoding="utf-8")))
+    done = lambda k: k == num or str(k) in built
     prev = f'<a href="mahberet-{num - 1:02d}.html" rel="prev">← Maḥberet {num - 1}</a>' if num > 1 and done(num - 1) else ""
     nxt = f'<a href="mahberet-{num + 1:02d}.html" rel="next">Maḥberet {num + 1} →</a>' if num < 28 and done(num + 1) else ""
     pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
