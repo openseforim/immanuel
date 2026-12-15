@@ -17,10 +17,10 @@ on:
         default: false
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.5.2
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.6.0
     with:
       slug: immanuel
-      kit-ref: v0.5.2
+      kit-ref: v0.6.0
       build: python scripts/build_page.py
       deploy: true
       compare: false
