@@ -1,12 +1,14 @@
 # Immanuel of Rome, *Maḥberot*: an English translation in progress
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/mahberet-*.html` is not committed. To preview locally: `py -3.13 scripts/build_page.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/immanuel/>
-
-Cite as: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24458133.svg)](https://doi.org/10.5281/zenodo.24458133) (Zenodo; this DOI always points to the newest release)
-
 Immanuel ben Solomon of Rome (about 1261 to about 1335) wrote 28 *maḥberot* in Hebrew rhymed prose with poems set into it. No complete translation exists in any language. This repository holds a line-aligned Hebrew and English text and the scripts that build the side-by-side pages.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/immanuel](https://openseforim.org/immanuel/)**
+
+- **Status:** Complete · 28 maḥberot
+- **Cite:** Immanuel of Rome, *Maḥberot*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/immanuel/>. DOI: [10.5281/zenodo.24458133](https://doi.org/10.5281/zenodo.24458133)
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/immanuel/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -72,3 +74,7 @@ The English of maḥberot 1–2 is by Claude (Anthropic); the English of maḥbe
 ## Licence
 
 The English translation, the notes, the aligned text files and the build scripts: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `LICENSE`), © 2026 Ezra Brand. The Hebrew text is Dov Yarden's edition as published by Project Ben-Yehuda, marked public domain there.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/mahberet-*.html` is not committed. To preview locally: `py -3.13 scripts/build_page.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
