@@ -11,3 +11,6 @@ HANDOFF-*.md
 logs/
 REVIEW-PLAN-*.md
 data/mt/*.raw.txt
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/mahberet-*.html
