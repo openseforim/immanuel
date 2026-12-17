@@ -74,6 +74,9 @@ def page(num: int, title: str, subtitle: str) -> None:
         rows.append(f'<section class="{cls}">{label}')
         for hl, el in zip(h, e):
             line_no += 1
+            # a section heading inside a maḥberet (28: "# הַתֹּפֶת", "# הָעֵדֶן") keeps its mark in the data files;
+            # the page shows the words without it
+            hl, el = (x[2:] if x.startswith("# ") else x for x in (hl, el))
             rows.append(
                 f'<div class="row" id="l{line_no}"><a class="ln" href="#l{line_no}">{line_no}</a>'
                 f'<p class="en">{fmt_en(el)}</p>'
