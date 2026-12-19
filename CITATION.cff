@@ -9,10 +9,18 @@ abstract: "The Hebrew rhymed-prose maḥberot, with an English translation line 
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/immanuel/"
 repository-code: "https://github.com/openseforim/immanuel"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Immanuel of Rome"
+  - "maqama"
+  - "rhymed prose"
+  - "medieval Hebrew poetry"
+  - "Italian Jewry"
 doi: "10.5281/zenodo.24458133"
